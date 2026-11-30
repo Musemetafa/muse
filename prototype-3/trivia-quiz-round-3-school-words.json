@@ -1,0 +1,821 @@
+{
+  "id": "trivia-quiz-round-3-school",
+  "model": "tiny.en",
+  "load_seconds": 2.402406692504883,
+  "transcribe_seconds": 4.559461832046509,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "This is a school subject's quiz five questions  from math, science, history, and geography.  One of them catches almost everyone,  so see how many you can get right.  Question one, a warm-up from math.  What is seven times eight?  56, seven times eight is 56.  Question two, from science.  What gas do plants take in from the air?  carbon dioxide, plants take it in and give out oxygen.  Question three, from history.  Who was the first president of the United States?  George Washington, he was the first president  of the United States.  Question four, and this one catches almost everyone.  What is the capital of Australia?  Canberra, not Sydney, Canberra is Australia's capital.  Question five, the last one, and the hardest.  What is the longest river in the world?  The Nile, about 4,100 miles long.  That is your score out of five.  Did the capital question catch you?  Tell me in the comments and follow for the next round.",
+  "reference_words": 165,
+  "hypothesis_words": 161,
+  "wer": 0.05454545454545454,
+  "wer_edits": 9,
+  "words": [
+    {
+      "word": " This",
+      "start": 0.0,
+      "end": 0.26
+    },
+    {
+      "word": " is",
+      "start": 0.26,
+      "end": 0.48
+    },
+    {
+      "word": " a",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "word": " school",
+      "start": 0.64,
+      "end": 0.92
+    },
+    {
+      "word": " subject's",
+      "start": 0.92,
+      "end": 1.78
+    },
+    {
+      "word": " quiz",
+      "start": 1.78,
+      "end": 1.96
+    },
+    {
+      "word": " five",
+      "start": 1.96,
+      "end": 2.3
+    },
+    {
+      "word": " questions",
+      "start": 2.3,
+      "end": 2.74
+    },
+    {
+      "word": " from",
+      "start": 2.74,
+      "end": 3.1
+    },
+    {
+      "word": " math,",
+      "start": 3.1,
+      "end": 3.76
+    },
+    {
+      "word": " science,",
+      "start": 3.8,
+      "end": 4.32
+    },
+    {
+      "word": " history,",
+      "start": 4.74,
+      "end": 5.12
+    },
+    {
+      "word": " and",
+      "start": 5.16,
+      "end": 5.4
+    },
+    {
+      "word": " geography.",
+      "start": 5.4,
+      "end": 5.88
+    },
+    {
+      "word": " One",
+      "start": 6.76,
+      "end": 6.82
+    },
+    {
+      "word": " of",
+      "start": 6.82,
+      "end": 6.92
+    },
+    {
+      "word": " them",
+      "start": 6.92,
+      "end": 7.12
+    },
+    {
+      "word": " catches",
+      "start": 7.12,
+      "end": 7.4
+    },
+    {
+      "word": " almost",
+      "start": 7.4,
+      "end": 8.0
+    },
+    {
+      "word": " everyone,",
+      "start": 8.0,
+      "end": 8.66
+    },
+    {
+      "word": " so",
+      "start": 8.84,
+      "end": 9.02
+    },
+    {
+      "word": " see",
+      "start": 9.02,
+      "end": 9.22
+    },
+    {
+      "word": " how",
+      "start": 9.22,
+      "end": 9.44
+    },
+    {
+      "word": " many",
+      "start": 9.44,
+      "end": 9.58
+    },
+    {
+      "word": " you",
+      "start": 9.58,
+      "end": 9.78
+    },
+    {
+      "word": " can",
+      "start": 9.78,
+      "end": 9.92
+    },
+    {
+      "word": " get",
+      "start": 9.92,
+      "end": 10.12
+    },
+    {
+      "word": " right.",
+      "start": 10.12,
+      "end": 10.5
+    },
+    {
+      "word": " Question",
+      "start": 11.02,
+      "end": 11.14
+    },
+    {
+      "word": " one,",
+      "start": 11.14,
+      "end": 11.68
+    },
+    {
+      "word": " a",
+      "start": 11.8,
+      "end": 11.92
+    },
+    {
+      "word": " warm",
+      "start": 11.92,
+      "end": 12.06
+    },
+    {
+      "word": "-up",
+      "start": 12.06,
+      "end": 12.24
+    },
+    {
+      "word": " from",
+      "start": 12.24,
+      "end": 12.46
+    },
+    {
+      "word": " math.",
+      "start": 12.46,
+      "end": 12.84
+    },
+    {
+      "word": " What",
+      "start": 13.18,
+      "end": 13.26
+    },
+    {
+      "word": " is",
+      "start": 13.26,
+      "end": 13.46
+    },
+    {
+      "word": " seven",
+      "start": 13.46,
+      "end": 13.76
+    },
+    {
+      "word": " times",
+      "start": 13.76,
+      "end": 14.08
+    },
+    {
+      "word": " eight?",
+      "start": 14.08,
+      "end": 14.56
+    },
+    {
+      "word": " 56,",
+      "start": 20.16,
+      "end": 20.72
+    },
+    {
+      "word": " seven",
+      "start": 21.3,
+      "end": 21.64
+    },
+    {
+      "word": " times",
+      "start": 21.64,
+      "end": 21.94
+    },
+    {
+      "word": " eight",
+      "start": 21.94,
+      "end": 22.26
+    },
+    {
+      "word": " is",
+      "start": 22.26,
+      "end": 22.44
+    },
+    {
+      "word": " 56.",
+      "start": 22.44,
+      "end": 23.2
+    },
+    {
+      "word": " Question",
+      "start": 25.18,
+      "end": 25.48
+    },
+    {
+      "word": " two,",
+      "start": 25.48,
+      "end": 26.04
+    },
+    {
+      "word": " from",
+      "start": 26.1,
+      "end": 26.34
+    },
+    {
+      "word": " science.",
+      "start": 26.34,
+      "end": 26.86
+    },
+    {
+      "word": " What",
+      "start": 27.22,
+      "end": 27.44
+    },
+    {
+      "word": " gas",
+      "start": 27.44,
+      "end": 27.74
+    },
+    {
+      "word": " do",
+      "start": 27.74,
+      "end": 27.96
+    },
+    {
+      "word": " plants",
+      "start": 27.96,
+      "end": 28.2
+    },
+    {
+      "word": " take",
+      "start": 28.2,
+      "end": 28.46
+    },
+    {
+      "word": " in",
+      "start": 28.46,
+      "end": 28.62
+    },
+    {
+      "word": " from",
+      "start": 28.62,
+      "end": 28.8
+    },
+    {
+      "word": " the",
+      "start": 28.8,
+      "end": 28.98
+    },
+    {
+      "word": " air?",
+      "start": 28.98,
+      "end": 29.28
+    },
+    {
+      "word": " carbon",
+      "start": 35.10000000000001,
+      "end": 35.620000000000005
+    },
+    {
+      "word": " dioxide,",
+      "start": 35.620000000000005,
+      "end": 36.14
+    },
+    {
+      "word": " plants",
+      "start": 36.72,
+      "end": 36.94
+    },
+    {
+      "word": " take",
+      "start": 36.94,
+      "end": 37.14
+    },
+    {
+      "word": " it",
+      "start": 37.14,
+      "end": 37.28
+    },
+    {
+      "word": " in",
+      "start": 37.28,
+      "end": 37.48
+    },
+    {
+      "word": " and",
+      "start": 37.48,
+      "end": 37.58
+    },
+    {
+      "word": " give",
+      "start": 37.58,
+      "end": 37.74
+    },
+    {
+      "word": " out",
+      "start": 37.74,
+      "end": 38.0
+    },
+    {
+      "word": " oxygen.",
+      "start": 38.0,
+      "end": 38.64
+    },
+    {
+      "word": " Question",
+      "start": 40.72,
+      "end": 40.82
+    },
+    {
+      "word": " three,",
+      "start": 40.82,
+      "end": 41.46
+    },
+    {
+      "word": " from",
+      "start": 41.54,
+      "end": 41.7
+    },
+    {
+      "word": " history.",
+      "start": 41.7,
+      "end": 42.16
+    },
+    {
+      "word": " Who",
+      "start": 42.68,
+      "end": 42.74
+    },
+    {
+      "word": " was",
+      "start": 42.74,
+      "end": 42.92
+    },
+    {
+      "word": " the",
+      "start": 42.92,
+      "end": 43.08
+    },
+    {
+      "word": " first",
+      "start": 43.08,
+      "end": 43.4
+    },
+    {
+      "word": " president",
+      "start": 43.4,
+      "end": 43.74
+    },
+    {
+      "word": " of",
+      "start": 43.74,
+      "end": 43.98
+    },
+    {
+      "word": " the",
+      "start": 43.98,
+      "end": 44.14
+    },
+    {
+      "word": " United",
+      "start": 44.14,
+      "end": 44.4
+    },
+    {
+      "word": " States?",
+      "start": 44.4,
+      "end": 45.16
+    },
+    {
+      "word": " George",
+      "start": 50.8,
+      "end": 51.16
+    },
+    {
+      "word": " Washington,",
+      "start": 51.16,
+      "end": 51.76
+    },
+    {
+      "word": " he",
+      "start": 52.46,
+      "end": 52.48
+    },
+    {
+      "word": " was",
+      "start": 52.48,
+      "end": 52.68
+    },
+    {
+      "word": " the",
+      "start": 52.68,
+      "end": 52.82
+    },
+    {
+      "word": " first",
+      "start": 52.82,
+      "end": 53.14
+    },
+    {
+      "word": " president",
+      "start": 53.14,
+      "end": 53.5
+    },
+    {
+      "word": " of",
+      "start": 53.5,
+      "end": 53.7
+    },
+    {
+      "word": " the",
+      "start": 53.7,
+      "end": 53.86
+    },
+    {
+      "word": " United",
+      "start": 53.86,
+      "end": 54.14
+    },
+    {
+      "word": " States.",
+      "start": 54.14,
+      "end": 55.34
+    },
+    {
+      "word": " Question",
+      "start": 56.540000000000006,
+      "end": 57.06
+    },
+    {
+      "word": " four,",
+      "start": 57.06,
+      "end": 57.58
+    },
+    {
+      "word": " and",
+      "start": 57.72,
+      "end": 57.9
+    },
+    {
+      "word": " this",
+      "start": 57.9,
+      "end": 58.08
+    },
+    {
+      "word": " one",
+      "start": 58.08,
+      "end": 58.3
+    },
+    {
+      "word": " catches",
+      "start": 58.3,
+      "end": 58.64
+    },
+    {
+      "word": " almost",
+      "start": 58.64,
+      "end": 59.24
+    },
+    {
+      "word": " everyone.",
+      "start": 59.24,
+      "end": 59.82
+    },
+    {
+      "word": " What",
+      "start": 60.0,
+      "end": 60.26
+    },
+    {
+      "word": " is",
+      "start": 60.26,
+      "end": 60.44
+    },
+    {
+      "word": " the",
+      "start": 60.44,
+      "end": 60.64
+    },
+    {
+      "word": " capital",
+      "start": 60.64,
+      "end": 60.92
+    },
+    {
+      "word": " of",
+      "start": 60.92,
+      "end": 61.2
+    },
+    {
+      "word": " Australia?",
+      "start": 61.2,
+      "end": 62.0
+    },
+    {
+      "word": " Canberra,",
+      "start": 67.58,
+      "end": 68.04
+    },
+    {
+      "word": " not",
+      "start": 68.48,
+      "end": 68.7
+    },
+    {
+      "word": " Sydney,",
+      "start": 68.7,
+      "end": 69.06
+    },
+    {
+      "word": " Canberra",
+      "start": 69.56,
+      "end": 69.66
+    },
+    {
+      "word": " is",
+      "start": 69.66,
+      "end": 69.92
+    },
+    {
+      "word": " Australia's",
+      "start": 69.92,
+      "end": 72.08
+    },
+    {
+      "word": " capital.",
+      "start": 72.08,
+      "end": 72.08
+    },
+    {
+      "word": " Question",
+      "start": 73.24,
+      "end": 73.32
+    },
+    {
+      "word": " five,",
+      "start": 73.32,
+      "end": 74.0
+    },
+    {
+      "word": " the",
+      "start": 74.06,
+      "end": 74.2
+    },
+    {
+      "word": " last",
+      "start": 74.2,
+      "end": 74.52
+    },
+    {
+      "word": " one,",
+      "start": 74.52,
+      "end": 74.84
+    },
+    {
+      "word": " and",
+      "start": 75.02,
+      "end": 75.04
+    },
+    {
+      "word": " the",
+      "start": 75.04,
+      "end": 75.2
+    },
+    {
+      "word": " hardest.",
+      "start": 75.2,
+      "end": 75.52
+    },
+    {
+      "word": " What",
+      "start": 76.1,
+      "end": 76.18
+    },
+    {
+      "word": " is",
+      "start": 76.18,
+      "end": 76.36
+    },
+    {
+      "word": " the",
+      "start": 76.36,
+      "end": 76.54
+    },
+    {
+      "word": " longest",
+      "start": 76.54,
+      "end": 76.88
+    },
+    {
+      "word": " river",
+      "start": 76.88,
+      "end": 77.2
+    },
+    {
+      "word": " in",
+      "start": 77.2,
+      "end": 77.36
+    },
+    {
+      "word": " the",
+      "start": 77.36,
+      "end": 77.5
+    },
+    {
+      "word": " world?",
+      "start": 77.5,
+      "end": 77.96000000000001
+    },
+    {
+      "word": " The",
+      "start": 83.56,
+      "end": 83.84
+    },
+    {
+      "word": " Nile,",
+      "start": 83.84,
+      "end": 84.14
+    },
+    {
+      "word": " about",
+      "start": 84.5,
+      "end": 84.84
+    },
+    {
+      "word": " 4",
+      "start": 84.84,
+      "end": 85.28
+    },
+    {
+      "word": ",100",
+      "start": 85.28,
+      "end": 85.74
+    },
+    {
+      "word": " miles",
+      "start": 85.74,
+      "end": 86.12
+    },
+    {
+      "word": " long.",
+      "start": 86.12,
+      "end": 86.62
+    },
+    {
+      "word": " That",
+      "start": 88.2,
+      "end": 88.68
+    },
+    {
+      "word": " is",
+      "start": 88.68,
+      "end": 88.84
+    },
+    {
+      "word": " your",
+      "start": 88.84,
+      "end": 89.12
+    },
+    {
+      "word": " score",
+      "start": 89.12,
+      "end": 89.38
+    },
+    {
+      "word": " out",
+      "start": 89.38,
+      "end": 89.58
+    },
+    {
+      "word": " of",
+      "start": 89.58,
+      "end": 89.7
+    },
+    {
+      "word": " five.",
+      "start": 89.7,
+      "end": 90.06
+    },
+    {
+      "word": " Did",
+      "start": 90.38,
+      "end": 90.52
+    },
+    {
+      "word": " the",
+      "start": 90.52,
+      "end": 90.8
+    },
+    {
+      "word": " capital",
+      "start": 90.8,
+      "end": 90.96
+    },
+    {
+      "word": " question",
+      "start": 90.96,
+      "end": 91.44
+    },
+    {
+      "word": " catch",
+      "start": 91.44,
+      "end": 91.76
+    },
+    {
+      "word": " you?",
+      "start": 91.76,
+      "end": 92.42
+    },
+    {
+      "word": " Tell",
+      "start": 92.44,
+      "end": 92.6
+    },
+    {
+      "word": " me",
+      "start": 92.6,
+      "end": 92.76
+    },
+    {
+      "word": " in",
+      "start": 92.76,
+      "end": 92.84
+    },
+    {
+      "word": " the",
+      "start": 92.84,
+      "end": 93.06
+    },
+    {
+      "word": " comments",
+      "start": 93.06,
+      "end": 93.32
+    },
+    {
+      "word": " and",
+      "start": 93.32,
+      "end": 93.78
+    },
+    {
+      "word": " follow",
+      "start": 93.78,
+      "end": 94.0
+    },
+    {
+      "word": " for",
+      "start": 94.0,
+      "end": 94.28
+    },
+    {
+      "word": " the",
+      "start": 94.28,
+      "end": 94.38
+    },
+    {
+      "word": " next",
+      "start": 94.38,
+      "end": 94.62
+    },
+    {
+      "word": " round.",
+      "start": 94.62,
+      "end": 94.92
+    }
+  ],
+  "peak_rss_mb": 298.6484375
+}

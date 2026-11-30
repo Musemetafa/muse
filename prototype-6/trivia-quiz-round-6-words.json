@@ -1,0 +1,946 @@
+{
+  "id": "trivia-quiz-round-6",
+  "model": "tiny.en",
+  "load_seconds": 10.28498125076294,
+  "transcribe_seconds": 16.900391817092896,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "This is a general knowledge quiz, five questions.  Pause the video on each one, and try it before I reveal the answer.  Question one, and this one is a warm-up.  What is the largest planet in our solar system?  Jupiter, it is about 11 times wider than Earth.  Question two, which ocean is the smallest in the world.  The Arctic Ocean, it is about one and a half times the size of the United States.  Question three, and this one catches almost everyone.  What is the capital of the United States?  Washington, D.C. New York City is the biggest city, but it is not the capital.  Question four, the hardest one so far, which lake is the deepest in the world.  Lake Backel, the deepest lake on Earth, and it holds about a fifth of the world's freshwater.  Question five, the last one and the hardest, which planet spins backwards.  Venus, it spins backwards, the sun rises in the west there.  That is your score out of five.  Did the capital question catch you?  Tell me in the comments and follow for round seven.",
+  "reference_words": 187,
+  "hypothesis_words": 186,
+  "wer": 0.016042780748663103,
+  "wer_edits": 3,
+  "words": [
+    {
+      "word": " This",
+      "start": 0.0,
+      "end": 0.3
+    },
+    {
+      "word": " is",
+      "start": 0.3,
+      "end": 0.52
+    },
+    {
+      "word": " a",
+      "start": 0.52,
+      "end": 0.78
+    },
+    {
+      "word": " general",
+      "start": 0.78,
+      "end": 1.02
+    },
+    {
+      "word": " knowledge",
+      "start": 1.02,
+      "end": 1.38
+    },
+    {
+      "word": " quiz,",
+      "start": 1.38,
+      "end": 1.88
+    },
+    {
+      "word": " five",
+      "start": 2.06,
+      "end": 2.4
+    },
+    {
+      "word": " questions.",
+      "start": 2.4,
+      "end": 2.96
+    },
+    {
+      "word": " Pause",
+      "start": 3.54,
+      "end": 3.78
+    },
+    {
+      "word": " the",
+      "start": 3.78,
+      "end": 4.0
+    },
+    {
+      "word": " video",
+      "start": 4.0,
+      "end": 4.24
+    },
+    {
+      "word": " on",
+      "start": 4.24,
+      "end": 4.46
+    },
+    {
+      "word": " each",
+      "start": 4.46,
+      "end": 4.74
+    },
+    {
+      "word": " one,",
+      "start": 4.74,
+      "end": 5.22
+    },
+    {
+      "word": " and",
+      "start": 5.22,
+      "end": 5.48
+    },
+    {
+      "word": " try",
+      "start": 5.48,
+      "end": 5.7
+    },
+    {
+      "word": " it",
+      "start": 5.7,
+      "end": 5.9
+    },
+    {
+      "word": " before",
+      "start": 5.9,
+      "end": 6.22
+    },
+    {
+      "word": " I",
+      "start": 6.22,
+      "end": 6.5
+    },
+    {
+      "word": " reveal",
+      "start": 6.5,
+      "end": 6.7
+    },
+    {
+      "word": " the",
+      "start": 6.7,
+      "end": 7.0
+    },
+    {
+      "word": " answer.",
+      "start": 7.0,
+      "end": 7.28
+    },
+    {
+      "word": " Question",
+      "start": 8.08,
+      "end": 8.18
+    },
+    {
+      "word": " one,",
+      "start": 8.18,
+      "end": 8.68
+    },
+    {
+      "word": " and",
+      "start": 8.84,
+      "end": 9.02
+    },
+    {
+      "word": " this",
+      "start": 9.02,
+      "end": 9.26
+    },
+    {
+      "word": " one",
+      "start": 9.26,
+      "end": 9.5
+    },
+    {
+      "word": " is",
+      "start": 9.5,
+      "end": 9.74
+    },
+    {
+      "word": " a",
+      "start": 9.74,
+      "end": 9.88
+    },
+    {
+      "word": " warm",
+      "start": 9.88,
+      "end": 10.04
+    },
+    {
+      "word": "-up.",
+      "start": 10.04,
+      "end": 10.32
+    },
+    {
+      "word": " What",
+      "start": 10.72,
+      "end": 10.88
+    },
+    {
+      "word": " is",
+      "start": 10.88,
+      "end": 11.04
+    },
+    {
+      "word": " the",
+      "start": 11.04,
+      "end": 11.3
+    },
+    {
+      "word": " largest",
+      "start": 11.3,
+      "end": 11.6
+    },
+    {
+      "word": " planet",
+      "start": 11.6,
+      "end": 12.0
+    },
+    {
+      "word": " in",
+      "start": 12.0,
+      "end": 12.18
+    },
+    {
+      "word": " our",
+      "start": 12.18,
+      "end": 12.44
+    },
+    {
+      "word": " solar",
+      "start": 12.44,
+      "end": 12.6
+    },
+    {
+      "word": " system?",
+      "start": 12.6,
+      "end": 13.38
+    },
+    {
+      "word": " Jupiter,",
+      "start": 18.8,
+      "end": 19.26
+    },
+    {
+      "word": " it",
+      "start": 19.7,
+      "end": 19.78
+    },
+    {
+      "word": " is",
+      "start": 19.78,
+      "end": 19.92
+    },
+    {
+      "word": " about",
+      "start": 19.92,
+      "end": 20.18
+    },
+    {
+      "word": " 11",
+      "start": 20.18,
+      "end": 20.44
+    },
+    {
+      "word": " times",
+      "start": 20.44,
+      "end": 20.94
+    },
+    {
+      "word": " wider",
+      "start": 20.94,
+      "end": 21.22
+    },
+    {
+      "word": " than",
+      "start": 21.22,
+      "end": 21.46
+    },
+    {
+      "word": " Earth.",
+      "start": 21.46,
+      "end": 22.16
+    },
+    {
+      "word": " Question",
+      "start": 23.78,
+      "end": 24.1
+    },
+    {
+      "word": " two,",
+      "start": 24.1,
+      "end": 24.62
+    },
+    {
+      "word": " which",
+      "start": 24.88,
+      "end": 25.12
+    },
+    {
+      "word": " ocean",
+      "start": 25.12,
+      "end": 25.4
+    },
+    {
+      "word": " is",
+      "start": 25.4,
+      "end": 25.68
+    },
+    {
+      "word": " the",
+      "start": 25.68,
+      "end": 25.92
+    },
+    {
+      "word": " smallest",
+      "start": 25.92,
+      "end": 26.22
+    },
+    {
+      "word": " in",
+      "start": 26.22,
+      "end": 26.4
+    },
+    {
+      "word": " the",
+      "start": 26.4,
+      "end": 26.52
+    },
+    {
+      "word": " world.",
+      "start": 26.52,
+      "end": 26.8
+    },
+    {
+      "word": " The",
+      "start": 32.3,
+      "end": 32.82
+    },
+    {
+      "word": " Arctic",
+      "start": 32.82,
+      "end": 33.18
+    },
+    {
+      "word": " Ocean,",
+      "start": 33.18,
+      "end": 33.68
+    },
+    {
+      "word": " it",
+      "start": 34.2,
+      "end": 34.28
+    },
+    {
+      "word": " is",
+      "start": 34.28,
+      "end": 34.44
+    },
+    {
+      "word": " about",
+      "start": 34.44,
+      "end": 34.7
+    },
+    {
+      "word": " one",
+      "start": 34.7,
+      "end": 34.98
+    },
+    {
+      "word": " and",
+      "start": 34.98,
+      "end": 34.98
+    },
+    {
+      "word": " a",
+      "start": 34.98,
+      "end": 35.02
+    },
+    {
+      "word": " half",
+      "start": 35.02,
+      "end": 35.18
+    },
+    {
+      "word": " times",
+      "start": 35.18,
+      "end": 35.6
+    },
+    {
+      "word": " the",
+      "start": 35.6,
+      "end": 35.86
+    },
+    {
+      "word": " size",
+      "start": 35.86,
+      "end": 36.14
+    },
+    {
+      "word": " of",
+      "start": 36.14,
+      "end": 36.28
+    },
+    {
+      "word": " the",
+      "start": 36.28,
+      "end": 36.42
+    },
+    {
+      "word": " United",
+      "start": 36.42,
+      "end": 36.66
+    },
+    {
+      "word": " States.",
+      "start": 36.66,
+      "end": 38.34
+    },
+    {
+      "word": " Question",
+      "start": 39.5,
+      "end": 39.58
+    },
+    {
+      "word": " three,",
+      "start": 39.58,
+      "end": 40.2
+    },
+    {
+      "word": " and",
+      "start": 40.4,
+      "end": 40.52
+    },
+    {
+      "word": " this",
+      "start": 40.52,
+      "end": 40.74
+    },
+    {
+      "word": " one",
+      "start": 40.74,
+      "end": 40.96
+    },
+    {
+      "word": " catches",
+      "start": 40.96,
+      "end": 41.34
+    },
+    {
+      "word": " almost",
+      "start": 41.34,
+      "end": 41.94
+    },
+    {
+      "word": " everyone.",
+      "start": 41.94,
+      "end": 42.54
+    },
+    {
+      "word": " What",
+      "start": 42.92,
+      "end": 43.06
+    },
+    {
+      "word": " is",
+      "start": 43.06,
+      "end": 43.24
+    },
+    {
+      "word": " the",
+      "start": 43.24,
+      "end": 43.54
+    },
+    {
+      "word": " capital",
+      "start": 43.54,
+      "end": 43.7
+    },
+    {
+      "word": " of",
+      "start": 43.7,
+      "end": 43.96
+    },
+    {
+      "word": " the",
+      "start": 43.96,
+      "end": 44.12
+    },
+    {
+      "word": " United",
+      "start": 44.12,
+      "end": 44.38
+    },
+    {
+      "word": " States?",
+      "start": 44.38,
+      "end": 45.72
+    },
+    {
+      "word": " Washington,",
+      "start": 50.8,
+      "end": 51.32
+    },
+    {
+      "word": " D",
+      "start": 51.72,
+      "end": 52.02
+    },
+    {
+      "word": ".C.",
+      "start": 52.02,
+      "end": 52.38
+    },
+    {
+      "word": " New",
+      "start": 52.76,
+      "end": 53.0
+    },
+    {
+      "word": " York",
+      "start": 53.0,
+      "end": 53.26
+    },
+    {
+      "word": " City",
+      "start": 53.26,
+      "end": 53.48
+    },
+    {
+      "word": " is",
+      "start": 53.48,
+      "end": 53.7
+    },
+    {
+      "word": " the",
+      "start": 53.7,
+      "end": 53.92
+    },
+    {
+      "word": " biggest",
+      "start": 53.92,
+      "end": 54.18
+    },
+    {
+      "word": " city,",
+      "start": 54.18,
+      "end": 54.48
+    },
+    {
+      "word": " but",
+      "start": 54.72,
+      "end": 54.9
+    },
+    {
+      "word": " it",
+      "start": 54.9,
+      "end": 55.1
+    },
+    {
+      "word": " is",
+      "start": 55.1,
+      "end": 55.2
+    },
+    {
+      "word": " not",
+      "start": 55.2,
+      "end": 55.42
+    },
+    {
+      "word": " the",
+      "start": 55.42,
+      "end": 56.14
+    },
+    {
+      "word": " capital.",
+      "start": 56.14,
+      "end": 56.14
+    },
+    {
+      "word": " Question",
+      "start": 57.84,
+      "end": 58.36
+    },
+    {
+      "word": " four,",
+      "start": 58.36,
+      "end": 58.88
+    },
+    {
+      "word": " the",
+      "start": 59.06,
+      "end": 59.2
+    },
+    {
+      "word": " hardest",
+      "start": 59.2,
+      "end": 59.46
+    },
+    {
+      "word": " one",
+      "start": 59.46,
+      "end": 59.76
+    },
+    {
+      "word": " so",
+      "start": 59.76,
+      "end": 60.02
+    },
+    {
+      "word": " far,",
+      "start": 60.02,
+      "end": 60.42
+    },
+    {
+      "word": " which",
+      "start": 60.74,
+      "end": 60.98
+    },
+    {
+      "word": " lake",
+      "start": 60.98,
+      "end": 61.18
+    },
+    {
+      "word": " is",
+      "start": 61.18,
+      "end": 61.4
+    },
+    {
+      "word": " the",
+      "start": 61.4,
+      "end": 61.6
+    },
+    {
+      "word": " deepest",
+      "start": 61.6,
+      "end": 61.94
+    },
+    {
+      "word": " in",
+      "start": 61.94,
+      "end": 62.12
+    },
+    {
+      "word": " the",
+      "start": 62.12,
+      "end": 62.26
+    },
+    {
+      "word": " world.",
+      "start": 62.26,
+      "end": 63.14
+    },
+    {
+      "word": " Lake",
+      "start": 68.10000000000001,
+      "end": 68.62
+    },
+    {
+      "word": " Backel,",
+      "start": 68.62,
+      "end": 69.06
+    },
+    {
+      "word": " the",
+      "start": 69.48,
+      "end": 69.6
+    },
+    {
+      "word": " deepest",
+      "start": 69.6,
+      "end": 69.92
+    },
+    {
+      "word": " lake",
+      "start": 69.92,
+      "end": 70.14
+    },
+    {
+      "word": " on",
+      "start": 70.14,
+      "end": 70.34
+    },
+    {
+      "word": " Earth,",
+      "start": 70.34,
+      "end": 70.74
+    },
+    {
+      "word": " and",
+      "start": 70.98,
+      "end": 71.08
+    },
+    {
+      "word": " it",
+      "start": 71.08,
+      "end": 71.22
+    },
+    {
+      "word": " holds",
+      "start": 71.22,
+      "end": 71.44
+    },
+    {
+      "word": " about",
+      "start": 71.44,
+      "end": 71.7
+    },
+    {
+      "word": " a",
+      "start": 71.7,
+      "end": 71.9
+    },
+    {
+      "word": " fifth",
+      "start": 71.9,
+      "end": 72.06
+    },
+    {
+      "word": " of",
+      "start": 72.06,
+      "end": 72.24
+    },
+    {
+      "word": " the",
+      "start": 72.24,
+      "end": 72.34
+    },
+    {
+      "word": " world's",
+      "start": 72.34,
+      "end": 72.7
+    },
+    {
+      "word": " freshwater.",
+      "start": 72.7,
+      "end": 73.2
+    },
+    {
+      "word": " Question",
+      "start": 75.4,
+      "end": 75.78
+    },
+    {
+      "word": " five,",
+      "start": 75.78,
+      "end": 76.26
+    },
+    {
+      "word": " the",
+      "start": 76.36,
+      "end": 76.46
+    },
+    {
+      "word": " last",
+      "start": 76.46,
+      "end": 76.78
+    },
+    {
+      "word": " one",
+      "start": 76.78,
+      "end": 77.0
+    },
+    {
+      "word": " and",
+      "start": 77.0,
+      "end": 77.18
+    },
+    {
+      "word": " the",
+      "start": 77.18,
+      "end": 77.34
+    },
+    {
+      "word": " hardest,",
+      "start": 77.34,
+      "end": 77.66
+    },
+    {
+      "word": " which",
+      "start": 78.12,
+      "end": 78.38
+    },
+    {
+      "word": " planet",
+      "start": 78.38,
+      "end": 78.62
+    },
+    {
+      "word": " spins",
+      "start": 78.62,
+      "end": 79.02
+    },
+    {
+      "word": " backwards.",
+      "start": 79.02,
+      "end": 79.76
+    },
+    {
+      "word": " Venus,",
+      "start": 85.36000000000001,
+      "end": 85.9
+    },
+    {
+      "word": " it",
+      "start": 86.3,
+      "end": 86.48
+    },
+    {
+      "word": " spins",
+      "start": 86.48,
+      "end": 86.7
+    },
+    {
+      "word": " backwards,",
+      "start": 86.7,
+      "end": 87.16
+    },
+    {
+      "word": " the",
+      "start": 87.72,
+      "end": 87.76
+    },
+    {
+      "word": " sun",
+      "start": 87.76,
+      "end": 88.1
+    },
+    {
+      "word": " rises",
+      "start": 88.1,
+      "end": 88.44
+    },
+    {
+      "word": " in",
+      "start": 88.44,
+      "end": 88.72
+    },
+    {
+      "word": " the",
+      "start": 88.72,
+      "end": 88.82
+    },
+    {
+      "word": " west",
+      "start": 88.82,
+      "end": 89.04
+    },
+    {
+      "word": " there.",
+      "start": 89.04,
+      "end": 90.14
+    },
+    {
+      "word": " That",
+      "start": 91.34,
+      "end": 91.52
+    },
+    {
+      "word": " is",
+      "start": 91.52,
+      "end": 91.68
+    },
+    {
+      "word": " your",
+      "start": 91.68,
+      "end": 91.96
+    },
+    {
+      "word": " score",
+      "start": 91.96,
+      "end": 92.22
+    },
+    {
+      "word": " out",
+      "start": 92.22,
+      "end": 92.42
+    },
+    {
+      "word": " of",
+      "start": 92.42,
+      "end": 92.54
+    },
+    {
+      "word": " five.",
+      "start": 92.54,
+      "end": 92.86
+    },
+    {
+      "word": " Did",
+      "start": 93.22,
+      "end": 93.36
+    },
+    {
+      "word": " the",
+      "start": 93.36,
+      "end": 93.64
+    },
+    {
+      "word": " capital",
+      "start": 93.64,
+      "end": 93.82
+    },
+    {
+      "word": " question",
+      "start": 93.82,
+      "end": 94.28
+    },
+    {
+      "word": " catch",
+      "start": 94.28,
+      "end": 94.58
+    },
+    {
+      "word": " you?",
+      "start": 94.58,
+      "end": 95.04
+    },
+    {
+      "word": " Tell",
+      "start": 95.24,
+      "end": 95.42
+    },
+    {
+      "word": " me",
+      "start": 95.42,
+      "end": 95.56
+    },
+    {
+      "word": " in",
+      "start": 95.56,
+      "end": 95.64
+    },
+    {
+      "word": " the",
+      "start": 95.64,
+      "end": 95.86
+    },
+    {
+      "word": " comments",
+      "start": 95.86,
+      "end": 96.16
+    },
+    {
+      "word": " and",
+      "start": 96.16,
+      "end": 96.62
+    },
+    {
+      "word": " follow",
+      "start": 96.62,
+      "end": 96.88
+    },
+    {
+      "word": " for",
+      "start": 96.88,
+      "end": 97.16
+    },
+    {
+      "word": " round",
+      "start": 97.16,
+      "end": 97.38
+    },
+    {
+      "word": " seven.",
+      "start": 97.38,
+      "end": 97.66
+    }
+  ],
+  "peak_rss_mb": 300.76953125
+}

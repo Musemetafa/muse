@@ -1,0 +1,312 @@
+{
+  "id": "twotruths-round-1",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 145.7563333333333,
+  "total_synth_seconds": 264.7310781478882,
+  "total_words": 336,
+  "mix_peak": 0.5588041543960571,
+  "mix_rms": 0.053862862288951874,
+  "peak_rss_mb": 685.71875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Two truths and a lie. In each round I give you three statements \u2014 two are true, and one is a lie. Spot the lie before I reveal it.",
+          "dur": 8.183791666666666,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 8.183791666666666
+        }
+      ],
+      "start": 0.0,
+      "end": 8.183791666666666
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Statement one: a group of flamingos is called a flamboyance.",
+          "dur": 3.639875,
+          "seg": "beat01_part0.wav",
+          "start": 8.533791666666666,
+          "end": 12.173666666666666
+        },
+        {
+          "speak": "Statement two: bananas grow on trees.",
+          "dur": 2.46225,
+          "seg": "beat01_part1.wav",
+          "start": 12.423666666666666,
+          "end": 14.885916666666667
+        },
+        {
+          "speak": "Statement three: the Moon has moonquakes. Five seconds \u2014 which one is the lie?",
+          "dur": 4.569,
+          "seg": "beat01_part2.wav",
+          "start": 15.135916666666667,
+          "end": 19.704916666666666
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 8.533791666666666,
+      "end": 19.704916666666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 20.054916666666667,
+      "end": 25.054916666666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Number two is the lie. A banana plant is a giant herb \u2014 it has no wood, so it is not a tree.",
+          "dur": 5.967458333333333,
+          "seg": "beat03_part0.wav",
+          "start": 25.40491666666667,
+          "end": 31.372375
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 25.40491666666667,
+      "end": 32.872375000000005,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Statement one: there are more trees on Earth than stars in the Milky Way.",
+          "dur": 3.993333333333333,
+          "seg": "beat04_part0.wav",
+          "start": 33.22237500000001,
+          "end": 37.21570833333334
+        },
+        {
+          "speak": "Statement two: the Great Wall can be seen from space with the naked eye.",
+          "dur": 4.133291666666667,
+          "seg": "beat04_part1.wav",
+          "start": 37.46570833333334,
+          "end": 41.599000000000004
+        },
+        {
+          "speak": "Statement three: a day on Mars lasts 24 hours and 37 minutes. Five seconds \u2014 which one is the lie?",
+          "dur": 7.1085416666666665,
+          "seg": "beat04_part2.wav",
+          "start": 41.849000000000004,
+          "end": 48.95754166666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 33.22237500000001,
+      "end": 48.95754166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 49.30754166666667,
+      "end": 54.30754166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Number two is the lie. The Great Wall is too narrow to spot with the naked eye from orbit.",
+          "dur": 5.533791666666667,
+          "seg": "beat06_part0.wav",
+          "start": 54.657541666666674,
+          "end": 60.19133333333334
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 54.657541666666674,
+      "end": 61.69133333333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Statement one: sea otters hold hands while they sleep.",
+          "dur": 3.075083333333333,
+          "seg": "beat07_part0.wav",
+          "start": 62.04133333333334,
+          "end": 65.11641666666668
+        },
+        {
+          "speak": "Statement two: a lightning bolt is hotter than the surface of the Sun.",
+          "dur": 3.9964166666666667,
+          "seg": "beat07_part1.wav",
+          "start": 65.36641666666668,
+          "end": 69.36283333333334
+        },
+        {
+          "speak": "Statement three: penguins can fly short distances. Five seconds \u2014 which one is the lie?",
+          "dur": 5.394333333333333,
+          "seg": "beat07_part2.wav",
+          "start": 69.61283333333334,
+          "end": 75.00716666666668
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 62.04133333333334,
+      "end": 75.00716666666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 75.35716666666667,
+      "end": 80.35716666666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Number three is the lie. Penguins are flightless \u2014 their wings are flippers for swimming.",
+          "dur": 4.972583333333334,
+          "seg": "beat09_part0.wav",
+          "start": 80.70716666666667,
+          "end": 85.67975
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 80.70716666666667,
+      "end": 87.17975,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Statement one: on one faraway planet, it rains glass.",
+          "dur": 3.631,
+          "seg": "beat10_part0.wav",
+          "start": 87.52974999999999,
+          "end": 91.16075
+        },
+        {
+          "speak": "Statement two: humans use only 10 percent of their brains.",
+          "dur": 3.54475,
+          "seg": "beat10_part1.wav",
+          "start": 91.41075,
+          "end": 94.95549999999999
+        },
+        {
+          "speak": "Statement three: the dot over the letters i and j is called a tittle. Five seconds \u2014 which one is the lie?",
+          "dur": 6.4835416666666665,
+          "seg": "beat10_part2.wav",
+          "start": 95.20549999999999,
+          "end": 101.68904166666665
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 87.52974999999999,
+      "end": 101.68904166666665
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 102.03904166666665,
+      "end": 107.03904166666665
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Number two is the lie. We use virtually every part of the brain \u2014 the 10 percent claim is a myth.",
+          "dur": 5.807708333333333,
+          "seg": "beat12_part0.wav",
+          "start": 107.38904166666664,
+          "end": 113.19674999999998
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 107.38904166666664,
+      "end": 114.69674999999998,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Statement one: Saturn would float in water.",
+          "dur": 2.5625833333333334,
+          "seg": "beat13_part0.wav",
+          "start": 115.04674999999997,
+          "end": 117.60933333333331
+        },
+        {
+          "speak": "Statement two: the Moon is drifting away from Earth.",
+          "dur": 2.8438333333333334,
+          "seg": "beat13_part1.wav",
+          "start": 117.85933333333331,
+          "end": 120.70316666666665
+        },
+        {
+          "speak": "Statement three: the Sun is the largest star in the universe. Five seconds \u2014 which one is the lie?",
+          "dur": 6.0585,
+          "seg": "beat13_part2.wav",
+          "start": 120.95316666666665,
+          "end": 127.01166666666664
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 115.04674999999997,
+      "end": 127.01166666666664
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 127.36166666666664,
+      "end": 132.36166666666662
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Number three is the lie. The Sun is a medium-sized star \u2014 far bigger stars exist.",
+          "dur": 5.537833333333333,
+          "seg": "beat15_part0.wav",
+          "start": 132.71166666666662,
+          "end": 138.24949999999995
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 132.71166666666662,
+      "end": 139.74949999999995,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Which lie fooled you? Tell me in the comments \u2014 and follow for round two.",
+          "dur": 5.656833333333333,
+          "seg": "beat16_part0.wav",
+          "start": 140.09949999999995,
+          "end": 145.7563333333333
+        }
+      ],
+      "start": 140.09949999999995,
+      "end": 145.7563333333333
+    }
+  ]
+}

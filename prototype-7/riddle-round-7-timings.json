@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-7",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 88.72074999999997,
+  "total_synth_seconds": 177.48860263824463,
+  "total_words": 175,
+  "mix_peak": 0.5129729509353638,
+  "mix_rms": 0.04833383858203888,
+  "peak_rss_mb": 577.921875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Three riddles \u2014 and the answers are not what you think. Can you solve all three before the answers?",
+          "dur": 5.43725,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 5.43725
+        }
+      ],
+      "start": 0.0,
+      "end": 5.43725
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I have bristles, but I never paint.",
+          "dur": 3.258166666666667,
+          "seg": "beat01_part0.wav",
+          "start": 5.787249999999999,
+          "end": 9.045416666666666
+        },
+        {
+          "speak": "Clue two: I go in your mouth twice a day.",
+          "dur": 2.208083333333333,
+          "seg": "beat01_part1.wav",
+          "start": 9.295416666666666,
+          "end": 11.503499999999999
+        },
+        {
+          "speak": "Clue three: you hold me in the morning and at night. Ten seconds, go.",
+          "dur": 4.061833333333333,
+          "seg": "beat01_part2.wav",
+          "start": 11.753499999999999,
+          "end": 15.815333333333331
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 5.787249999999999,
+      "end": 15.815333333333331
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 16.165333333333333,
+      "end": 26.165333333333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A toothbrush. It has bristles, but it never paints.",
+          "dur": 2.947,
+          "seg": "beat03_part0.wav",
+          "start": 26.515333333333334,
+          "end": 29.462333333333333
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 26.515333333333334,
+      "end": 30.962333333333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two. Clue one: I have a tongue, but I never taste.",
+          "dur": 3.2979583333333333,
+          "seg": "beat04_part0.wav",
+          "start": 31.312333333333335,
+          "end": 34.61029166666667
+        },
+        {
+          "speak": "Clue two: I ring, but I am not a phone.",
+          "dur": 2.2786666666666666,
+          "seg": "beat04_part1.wav",
+          "start": 34.86029166666667,
+          "end": 37.138958333333335
+        },
+        {
+          "speak": "Clue three: you hear me when class begins. Ten seconds, go.",
+          "dur": 3.5868333333333333,
+          "seg": "beat04_part2.wav",
+          "start": 37.388958333333335,
+          "end": 40.975791666666666
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 31.312333333333335,
+      "end": 40.975791666666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 41.32579166666667,
+      "end": 51.32579166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A bell. It rings, but it never calls anyone.",
+          "dur": 2.907208333333333,
+          "seg": "beat06_part0.wav",
+          "start": 51.67579166666667,
+          "end": 54.583
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 51.67579166666667,
+      "end": 56.083,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: I have an eye, but I never see.",
+          "dur": 5.542083333333333,
+          "seg": "beat07_part0.wav",
+          "start": 56.433,
+          "end": 61.97508333333333
+        },
+        {
+          "speak": "Clue two: I have a point, but I never argue.",
+          "dur": 2.6580833333333334,
+          "seg": "beat07_part1.wav",
+          "start": 62.22508333333333,
+          "end": 64.88316666666667
+        },
+        {
+          "speak": "Clue three: follow the thread, and you will find me. Ten seconds, go.",
+          "dur": 3.99175,
+          "seg": "beat07_part2.wav",
+          "start": 65.13316666666667,
+          "end": 69.12491666666666
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 56.433,
+      "end": 69.12491666666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 69.47491666666666,
+      "end": 79.47491666666666
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A needle. It has an eye, but it never sees.",
+          "dur": 2.642333333333333,
+          "seg": "beat09_part0.wav",
+          "start": 79.82491666666665,
+          "end": 82.46724999999998
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 79.82491666666665,
+      "end": 83.96724999999998,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you solve? Drop your score in the comments, and follow for round eight.",
+          "dur": 4.4035,
+          "seg": "beat10_part0.wav",
+          "start": 84.31724999999997,
+          "end": 88.72074999999997
+        }
+      ],
+      "start": 84.31724999999997,
+      "end": 88.72074999999997
+    }
+  ]
+}

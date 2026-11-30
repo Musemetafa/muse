@@ -1,0 +1,881 @@
+{
+  "id": "riddle-round-7",
+  "model": "tiny.en",
+  "load_seconds": 9.596097469329834,
+  "transcribe_seconds": 37.012208223342896,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Three riddles, and the answers are not what you think.  Can you solve all three before the answers?  Riddle one, clue one, I have bristles, but I never paint.  clue two, I go in your mouth twice a day.  clue three, you hold me in the morning and at night.  10 seconds go.  A toothbrush, it has bristles, but it never paints.  Riddle two, clue one, I have a tongue, but I never taste.  clue two, I ring, but I am not a phone.  clue three, you hear me when class begins.  10 seconds go.  A bell, it rings, but it never calls anyone.  Riddle three, the last one, the trickiest of the three.  clue one, I have an eye, but I never see.  clue two, I have a point, but I never argue.  clue three, follow the thread and you will find me.  10 seconds go.  A needle, it has an eye, but it never sees.  How many did you solve?  Drop your score in the comments and follow for round eight.",
+  "reference_words": 173,
+  "hypothesis_words": 173,
+  "wer": 0.017341040462427744,
+  "wer_edits": 3,
+  "words": [
+    {
+      "word": " Three",
+      "start": 0.0,
+      "end": 0.38
+    },
+    {
+      "word": " riddles,",
+      "start": 0.38,
+      "end": 0.76
+    },
+    {
+      "word": " and",
+      "start": 1.16,
+      "end": 1.26
+    },
+    {
+      "word": " the",
+      "start": 1.26,
+      "end": 1.42
+    },
+    {
+      "word": " answers",
+      "start": 1.42,
+      "end": 1.68
+    },
+    {
+      "word": " are",
+      "start": 1.68,
+      "end": 2.02
+    },
+    {
+      "word": " not",
+      "start": 2.02,
+      "end": 2.26
+    },
+    {
+      "word": " what",
+      "start": 2.26,
+      "end": 2.42
+    },
+    {
+      "word": " you",
+      "start": 2.42,
+      "end": 2.58
+    },
+    {
+      "word": " think.",
+      "start": 2.58,
+      "end": 2.92
+    },
+    {
+      "word": " Can",
+      "start": 3.42,
+      "end": 3.46
+    },
+    {
+      "word": " you",
+      "start": 3.46,
+      "end": 3.68
+    },
+    {
+      "word": " solve",
+      "start": 3.68,
+      "end": 3.86
+    },
+    {
+      "word": " all",
+      "start": 3.86,
+      "end": 4.26
+    },
+    {
+      "word": " three",
+      "start": 4.26,
+      "end": 4.4
+    },
+    {
+      "word": " before",
+      "start": 4.4,
+      "end": 4.68
+    },
+    {
+      "word": " the",
+      "start": 4.68,
+      "end": 4.92
+    },
+    {
+      "word": " answers?",
+      "start": 4.92,
+      "end": 5.24
+    },
+    {
+      "word": " Riddle",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "word": " one,",
+      "start": 6.12,
+      "end": 6.5
+    },
+    {
+      "word": " clue",
+      "start": 6.72,
+      "end": 6.9
+    },
+    {
+      "word": " one,",
+      "start": 6.9,
+      "end": 7.12
+    },
+    {
+      "word": " I",
+      "start": 7.32,
+      "end": 7.42
+    },
+    {
+      "word": " have",
+      "start": 7.42,
+      "end": 7.58
+    },
+    {
+      "word": " bristles,",
+      "start": 7.58,
+      "end": 7.96
+    },
+    {
+      "word": " but",
+      "start": 8.12,
+      "end": 8.24
+    },
+    {
+      "word": " I",
+      "start": 8.24,
+      "end": 8.38
+    },
+    {
+      "word": " never",
+      "start": 8.38,
+      "end": 8.62
+    },
+    {
+      "word": " paint.",
+      "start": 8.62,
+      "end": 8.94
+    },
+    {
+      "word": " clue",
+      "start": 9.48,
+      "end": 9.58
+    },
+    {
+      "word": " two,",
+      "start": 9.58,
+      "end": 10.06
+    },
+    {
+      "word": " I",
+      "start": 10.1,
+      "end": 10.24
+    },
+    {
+      "word": " go",
+      "start": 10.24,
+      "end": 10.36
+    },
+    {
+      "word": " in",
+      "start": 10.36,
+      "end": 10.46
+    },
+    {
+      "word": " your",
+      "start": 10.46,
+      "end": 10.64
+    },
+    {
+      "word": " mouth",
+      "start": 10.64,
+      "end": 10.8
+    },
+    {
+      "word": " twice",
+      "start": 10.8,
+      "end": 11.1
+    },
+    {
+      "word": " a",
+      "start": 11.1,
+      "end": 11.22
+    },
+    {
+      "word": " day.",
+      "start": 11.22,
+      "end": 11.6
+    },
+    {
+      "word": " clue",
+      "start": 12.08,
+      "end": 12.08
+    },
+    {
+      "word": " three,",
+      "start": 12.08,
+      "end": 12.58
+    },
+    {
+      "word": " you",
+      "start": 12.58,
+      "end": 12.76
+    },
+    {
+      "word": " hold",
+      "start": 12.76,
+      "end": 12.94
+    },
+    {
+      "word": " me",
+      "start": 12.94,
+      "end": 13.12
+    },
+    {
+      "word": " in",
+      "start": 13.12,
+      "end": 13.24
+    },
+    {
+      "word": " the",
+      "start": 13.24,
+      "end": 13.32
+    },
+    {
+      "word": " morning",
+      "start": 13.32,
+      "end": 13.56
+    },
+    {
+      "word": " and",
+      "start": 13.56,
+      "end": 13.82
+    },
+    {
+      "word": " at",
+      "start": 13.82,
+      "end": 13.94
+    },
+    {
+      "word": " night.",
+      "start": 13.94,
+      "end": 14.3
+    },
+    {
+      "word": " 10",
+      "start": 14.66,
+      "end": 14.96
+    },
+    {
+      "word": " seconds",
+      "start": 14.96,
+      "end": 15.34
+    },
+    {
+      "word": " go.",
+      "start": 15.34,
+      "end": 15.76
+    },
+    {
+      "word": " A",
+      "start": 26.619999999999994,
+      "end": 26.979999999999997
+    },
+    {
+      "word": " toothbrush,",
+      "start": 26.979999999999997,
+      "end": 27.34
+    },
+    {
+      "word": " it",
+      "start": 27.72,
+      "end": 27.74
+    },
+    {
+      "word": " has",
+      "start": 27.74,
+      "end": 27.94
+    },
+    {
+      "word": " bristles,",
+      "start": 27.94,
+      "end": 28.4
+    },
+    {
+      "word": " but",
+      "start": 28.46,
+      "end": 28.58
+    },
+    {
+      "word": " it",
+      "start": 28.58,
+      "end": 28.74
+    },
+    {
+      "word": " never",
+      "start": 28.74,
+      "end": 28.96
+    },
+    {
+      "word": " paints.",
+      "start": 28.96,
+      "end": 29.6
+    },
+    {
+      "word": " Riddle",
+      "start": 31.46,
+      "end": 31.64
+    },
+    {
+      "word": " two,",
+      "start": 31.64,
+      "end": 32.02
+    },
+    {
+      "word": " clue",
+      "start": 32.3,
+      "end": 32.48
+    },
+    {
+      "word": " one,",
+      "start": 32.48,
+      "end": 32.76
+    },
+    {
+      "word": " I",
+      "start": 32.92,
+      "end": 33.0
+    },
+    {
+      "word": " have",
+      "start": 33.0,
+      "end": 33.16
+    },
+    {
+      "word": " a",
+      "start": 33.16,
+      "end": 33.34
+    },
+    {
+      "word": " tongue,",
+      "start": 33.34,
+      "end": 33.52
+    },
+    {
+      "word": " but",
+      "start": 33.62,
+      "end": 33.76
+    },
+    {
+      "word": " I",
+      "start": 33.76,
+      "end": 34.04
+    },
+    {
+      "word": " never",
+      "start": 34.04,
+      "end": 34.08
+    },
+    {
+      "word": " taste.",
+      "start": 34.08,
+      "end": 34.5
+    },
+    {
+      "word": " clue",
+      "start": 35.16,
+      "end": 35.16
+    },
+    {
+      "word": " two,",
+      "start": 35.16,
+      "end": 35.6
+    },
+    {
+      "word": " I",
+      "start": 35.74,
+      "end": 35.84
+    },
+    {
+      "word": " ring,",
+      "start": 35.84,
+      "end": 36.06
+    },
+    {
+      "word": " but",
+      "start": 36.1,
+      "end": 36.22
+    },
+    {
+      "word": " I",
+      "start": 36.22,
+      "end": 36.38
+    },
+    {
+      "word": " am",
+      "start": 36.38,
+      "end": 36.46
+    },
+    {
+      "word": " not",
+      "start": 36.46,
+      "end": 36.6
+    },
+    {
+      "word": " a",
+      "start": 36.6,
+      "end": 36.8
+    },
+    {
+      "word": " phone.",
+      "start": 36.8,
+      "end": 37.06
+    },
+    {
+      "word": " clue",
+      "start": 37.72,
+      "end": 37.72
+    },
+    {
+      "word": " three,",
+      "start": 37.72,
+      "end": 38.1
+    },
+    {
+      "word": " you",
+      "start": 38.14,
+      "end": 38.28
+    },
+    {
+      "word": " hear",
+      "start": 38.28,
+      "end": 38.38
+    },
+    {
+      "word": " me",
+      "start": 38.38,
+      "end": 38.52
+    },
+    {
+      "word": " when",
+      "start": 38.52,
+      "end": 38.68
+    },
+    {
+      "word": " class",
+      "start": 38.68,
+      "end": 38.92
+    },
+    {
+      "word": " begins.",
+      "start": 38.92,
+      "end": 39.36
+    },
+    {
+      "word": " 10",
+      "start": 39.36,
+      "end": 40.06
+    },
+    {
+      "word": " seconds",
+      "start": 40.06,
+      "end": 40.52
+    },
+    {
+      "word": " go.",
+      "start": 40.52,
+      "end": 42.8
+    },
+    {
+      "word": " A",
+      "start": 51.44,
+      "end": 51.88
+    },
+    {
+      "word": " bell,",
+      "start": 51.88,
+      "end": 52.26
+    },
+    {
+      "word": " it",
+      "start": 52.52,
+      "end": 52.66
+    },
+    {
+      "word": " rings,",
+      "start": 52.66,
+      "end": 53.02
+    },
+    {
+      "word": " but",
+      "start": 53.24,
+      "end": 53.4
+    },
+    {
+      "word": " it",
+      "start": 53.4,
+      "end": 53.56
+    },
+    {
+      "word": " never",
+      "start": 53.56,
+      "end": 53.8
+    },
+    {
+      "word": " calls",
+      "start": 53.8,
+      "end": 54.06
+    },
+    {
+      "word": " anyone.",
+      "start": 54.06,
+      "end": 54.82
+    },
+    {
+      "word": " Riddle",
+      "start": 56.56,
+      "end": 56.78
+    },
+    {
+      "word": " three,",
+      "start": 56.78,
+      "end": 57.16
+    },
+    {
+      "word": " the",
+      "start": 57.26,
+      "end": 57.36
+    },
+    {
+      "word": " last",
+      "start": 57.36,
+      "end": 57.64
+    },
+    {
+      "word": " one,",
+      "start": 57.64,
+      "end": 57.84
+    },
+    {
+      "word": " the",
+      "start": 57.98,
+      "end": 58.08
+    },
+    {
+      "word": " trickiest",
+      "start": 58.08,
+      "end": 58.42
+    },
+    {
+      "word": " of",
+      "start": 58.42,
+      "end": 58.58
+    },
+    {
+      "word": " the",
+      "start": 58.58,
+      "end": 58.82
+    },
+    {
+      "word": " three.",
+      "start": 58.82,
+      "end": 59.22
+    },
+    {
+      "word": " clue",
+      "start": 59.6,
+      "end": 59.78
+    },
+    {
+      "word": " one,",
+      "start": 59.78,
+      "end": 60.08
+    },
+    {
+      "word": " I",
+      "start": 60.3,
+      "end": 60.46
+    },
+    {
+      "word": " have",
+      "start": 60.46,
+      "end": 60.6
+    },
+    {
+      "word": " an",
+      "start": 60.6,
+      "end": 60.74
+    },
+    {
+      "word": " eye,",
+      "start": 60.74,
+      "end": 60.98
+    },
+    {
+      "word": " but",
+      "start": 61.1,
+      "end": 61.24
+    },
+    {
+      "word": " I",
+      "start": 61.24,
+      "end": 61.36
+    },
+    {
+      "word": " never",
+      "start": 61.36,
+      "end": 61.6
+    },
+    {
+      "word": " see.",
+      "start": 61.6,
+      "end": 62.02
+    },
+    {
+      "word": " clue",
+      "start": 62.4,
+      "end": 62.52
+    },
+    {
+      "word": " two,",
+      "start": 62.52,
+      "end": 62.96
+    },
+    {
+      "word": " I",
+      "start": 63.04,
+      "end": 63.16
+    },
+    {
+      "word": " have",
+      "start": 63.16,
+      "end": 63.3
+    },
+    {
+      "word": " a",
+      "start": 63.3,
+      "end": 63.42
+    },
+    {
+      "word": " point,",
+      "start": 63.42,
+      "end": 63.66
+    },
+    {
+      "word": " but",
+      "start": 63.82,
+      "end": 63.96
+    },
+    {
+      "word": " I",
+      "start": 63.96,
+      "end": 64.12
+    },
+    {
+      "word": " never",
+      "start": 64.12,
+      "end": 64.36
+    },
+    {
+      "word": " argue.",
+      "start": 64.36,
+      "end": 64.68
+    },
+    {
+      "word": " clue",
+      "start": 65.26,
+      "end": 65.44
+    },
+    {
+      "word": " three,",
+      "start": 65.44,
+      "end": 65.9
+    },
+    {
+      "word": " follow",
+      "start": 65.98,
+      "end": 66.12
+    },
+    {
+      "word": " the",
+      "start": 66.12,
+      "end": 66.4
+    },
+    {
+      "word": " thread",
+      "start": 66.4,
+      "end": 66.64
+    },
+    {
+      "word": " and",
+      "start": 66.64,
+      "end": 66.8
+    },
+    {
+      "word": " you",
+      "start": 66.8,
+      "end": 66.92
+    },
+    {
+      "word": " will",
+      "start": 66.92,
+      "end": 67.1
+    },
+    {
+      "word": " find",
+      "start": 67.1,
+      "end": 67.28
+    },
+    {
+      "word": " me.",
+      "start": 67.28,
+      "end": 67.74
+    },
+    {
+      "word": " 10",
+      "start": 67.74,
+      "end": 68.22
+    },
+    {
+      "word": " seconds",
+      "start": 68.22,
+      "end": 68.68
+    },
+    {
+      "word": " go.",
+      "start": 68.68,
+      "end": 68.92
+    },
+    {
+      "word": " A",
+      "start": 79.56,
+      "end": 80.04
+    },
+    {
+      "word": " needle,",
+      "start": 80.04,
+      "end": 80.32
+    },
+    {
+      "word": " it",
+      "start": 80.76,
+      "end": 80.82
+    },
+    {
+      "word": " has",
+      "start": 80.82,
+      "end": 80.96
+    },
+    {
+      "word": " an",
+      "start": 80.96,
+      "end": 81.1
+    },
+    {
+      "word": " eye,",
+      "start": 81.1,
+      "end": 81.42
+    },
+    {
+      "word": " but",
+      "start": 81.52,
+      "end": 81.58
+    },
+    {
+      "word": " it",
+      "start": 81.58,
+      "end": 81.72
+    },
+    {
+      "word": " never",
+      "start": 81.72,
+      "end": 81.96
+    },
+    {
+      "word": " sees.",
+      "start": 81.96,
+      "end": 82.48
+    },
+    {
+      "word": " How",
+      "start": 84.44,
+      "end": 84.58
+    },
+    {
+      "word": " many",
+      "start": 84.58,
+      "end": 84.74
+    },
+    {
+      "word": " did",
+      "start": 84.74,
+      "end": 84.92
+    },
+    {
+      "word": " you",
+      "start": 84.92,
+      "end": 85.08
+    },
+    {
+      "word": " solve?",
+      "start": 85.08,
+      "end": 85.42
+    },
+    {
+      "word": " Drop",
+      "start": 85.86,
+      "end": 86.06
+    },
+    {
+      "word": " your",
+      "start": 86.06,
+      "end": 86.32
+    },
+    {
+      "word": " score",
+      "start": 86.32,
+      "end": 86.5
+    },
+    {
+      "word": " in",
+      "start": 86.5,
+      "end": 86.64
+    },
+    {
+      "word": " the",
+      "start": 86.64,
+      "end": 86.86
+    },
+    {
+      "word": " comments",
+      "start": 86.86,
+      "end": 87.1
+    },
+    {
+      "word": " and",
+      "start": 87.1,
+      "end": 87.58
+    },
+    {
+      "word": " follow",
+      "start": 87.58,
+      "end": 87.82
+    },
+    {
+      "word": " for",
+      "start": 87.82,
+      "end": 88.08
+    },
+    {
+      "word": " round",
+      "start": 88.08,
+      "end": 88.3
+    },
+    {
+      "word": " eight.",
+      "start": 88.3,
+      "end": 88.52
+    }
+  ],
+  "peak_rss_mb": 296.6953125
+}

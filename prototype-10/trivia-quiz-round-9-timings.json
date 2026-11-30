@@ -1,0 +1,322 @@
+{
+  "id": "trivia-quiz-round-9",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 110.46254166666662,
+  "total_synth_seconds": 57.01130127906799,
+  "total_words": 166,
+  "mix_peak": 0.6919339895248413,
+  "mix_rms": 0.049399685114622116,
+  "peak_rss_mb": 702.2109375,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Seven questions. Most people miss question five \u2014 and question seven counts double. How many can you get right?",
+          "dur": 6.6386666666666665,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 6.6386666666666665
+        }
+      ],
+      "start": 0.0,
+      "end": 6.6386666666666665
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one. How many colors are in a rainbow? Comment A, B, C, or D before the reveal.",
+          "dur": 6.365,
+          "seg": "beat01_part0.wav",
+          "start": 6.988666666666666,
+          "end": 13.353666666666665
+        }
+      ],
+      "n": 1,
+      "total": 7,
+      "start": 6.988666666666666,
+      "end": 13.353666666666665
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 13.703666666666665,
+      "end": 18.703666666666663
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Seven.",
+          "dur": 0.6975,
+          "seg": "beat03_part0.wav",
+          "start": 19.053666666666665,
+          "end": 19.751166666666666
+        }
+      ],
+      "n": 1,
+      "total": 7,
+      "start": 19.053666666666665,
+      "end": 21.251166666666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. Which organ pumps blood around your body? Comment your letter!",
+          "dur": 4.302208333333334,
+          "seg": "beat04_part0.wav",
+          "start": 21.601166666666668,
+          "end": 25.903375
+        }
+      ],
+      "n": 2,
+      "total": 7,
+      "start": 21.601166666666668,
+      "end": 25.903375
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 26.253375000000002,
+      "end": 31.253375000000002
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The heart.",
+          "dur": 0.8431666666666666,
+          "seg": "beat06_part0.wav",
+          "start": 31.603375000000003,
+          "end": 32.44654166666667
+        }
+      ],
+      "n": 2,
+      "total": 7,
+      "start": 31.603375000000003,
+      "end": 33.94654166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three. What is the chemical formula for water? Comment your letter!",
+          "dur": 4.29225,
+          "seg": "beat07_part0.wav",
+          "start": 34.29654166666667,
+          "end": 38.58879166666667
+        }
+      ],
+      "n": 3,
+      "total": 7,
+      "start": 34.29654166666667,
+      "end": 38.58879166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 38.938791666666674,
+      "end": 43.938791666666674
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "H two O.",
+          "dur": 0.986625,
+          "seg": "beat09_part0.wav",
+          "start": 44.288791666666675,
+          "end": 45.27541666666667
+        }
+      ],
+      "n": 3,
+      "total": 7,
+      "start": 44.288791666666675,
+      "end": 46.77541666666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four. Which country is home to the kangaroo? Comment your letter!",
+          "dur": 4.092208333333334,
+          "seg": "beat10_part0.wav",
+          "start": 47.12541666666667,
+          "end": 51.217625000000005
+        }
+      ],
+      "n": 4,
+      "total": 7,
+      "start": 47.12541666666667,
+      "end": 51.217625000000005
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 51.56762500000001,
+      "end": 56.56762500000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Australia.",
+          "dur": 0.9309583333333333,
+          "seg": "beat12_part0.wav",
+          "start": 56.91762500000001,
+          "end": 57.848583333333345
+        }
+      ],
+      "n": 4,
+      "total": 7,
+      "start": 56.91762500000001,
+      "end": 59.348583333333345,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five \u2014 the trap. Which planet is the hottest in our solar system? Comment your letter!",
+          "dur": 5.5605416666666665,
+          "seg": "beat13_part0.wav",
+          "start": 59.698583333333346,
+          "end": 65.25912500000001
+        }
+      ],
+      "n": 5,
+      "total": 7,
+      "start": 59.698583333333346,
+      "end": 65.25912500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 65.609125,
+      "end": 70.609125
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Venus.",
+          "dur": 0.7576666666666667,
+          "seg": "beat15_part0.wav",
+          "start": 70.959125,
+          "end": 71.71679166666667
+        }
+      ],
+      "n": 5,
+      "total": 7,
+      "start": 70.959125,
+      "end": 73.21679166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question six. In what year did the first iPhone come out? Comment your letter!",
+          "dur": 4.423958333333333,
+          "seg": "beat16_part0.wav",
+          "start": 73.56679166666666,
+          "end": 77.99074999999999
+        }
+      ],
+      "n": 6,
+      "total": 7,
+      "start": 73.56679166666666,
+      "end": 77.99074999999999
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 78.34074999999999,
+      "end": 83.34074999999999
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Two thousand seven.",
+          "dur": 1.25175,
+          "seg": "beat18_part0.wav",
+          "start": 83.69074999999998,
+          "end": 84.94249999999998
+        }
+      ],
+      "n": 6,
+      "total": 7,
+      "start": 83.69074999999998,
+      "end": 86.44249999999998,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question seven \u2014 the last one, and it counts double. Which element has the chemical symbol F E? Comment your letter!",
+          "dur": 6.857208333333333,
+          "seg": "beat19_part0.wav",
+          "start": 86.79249999999998,
+          "end": 93.64970833333331
+        }
+      ],
+      "n": 7,
+      "total": 7,
+      "start": 86.79249999999998,
+      "end": 93.64970833333331
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 93.9997083333333,
+      "end": 98.9997083333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Iron.",
+          "dur": 0.7314166666666667,
+          "seg": "beat21_part0.wav",
+          "start": 99.3497083333333,
+          "end": 100.08112499999996
+        }
+      ],
+      "n": 7,
+      "total": 7,
+      "start": 99.3497083333333,
+      "end": 101.58112499999996,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of eight \u2014 with question seven worth double. Did the Venus question catch you? Comment your letters below \u2014 and follow for round ten.",
+          "dur": 8.531416666666667,
+          "seg": "beat22_part0.wav",
+          "start": 101.93112499999995,
+          "end": 110.46254166666662
+        }
+      ],
+      "start": 101.93112499999995,
+      "end": 110.46254166666662
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+ "accent": [
+  255,
+  190,
+  60
+ ],
+ "beats": [
+  {
+   "kind": "intro",
+   "parts": [
+    {
+     "speak": "Seven questions. Most people miss question five — and question seven counts double. How many can you get right?",
+     "subtitle": "7 questions · Q5 is the trap · Q7 counts double",
+     "title": "GENERAL KNOWLEDGE QUIZ"
+    }
+   ]
+  },
+  {
+   "kind": "ask",
+   "n": 1,
+   "parts": [
+    {
+     "correct": 1,
+     "display": "How many colors are in a rainbow?",
+     "options": [
+      "Six",
+      "Seven",
+      "Five",
+      "Eight"
+     ],
+     "speak": "Question one. How many colors are in a rainbow? Comment A, B, C, or D before the reveal."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 1,
+   "parts": [
+    {
+     "answer": "SEVEN",
+     "explain": "A rainbow shows seven colors in the standard count set by Newton: red, orange, yellow, green, blue, indigo, violet. The spectrum itself is continuous, so the seven is a convention, not a count of separate bands.",
+     "speak": "Seven.",
+     "why": "Red to violet — seven colors."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 2,
+   "parts": [
+    {
+     "correct": 3,
+     "display": "Which organ pumps blood around your body?",
+     "options": [
+      "Liver",
+      "Lung",
+      "Kidney",
+      "Heart"
+     ],
+     "speak": "Question two. Which organ pumps blood around your body? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 2,
+   "parts": [
+    {
+     "answer": "THE HEART",
+     "explain": "The heart is the muscular organ that pumps blood around the body; it beats about 100,000 times a day in an adult, at 60-100 beats a minute at rest.",
+     "speak": "The heart.",
+     "why": "About 100,000 beats a day."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 3,
+   "parts": [
+    {
+     "correct": 0,
+     "display": "What is the chemical formula for water?",
+     "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+     ],
+     "speak": "Question three. What is the chemical formula for water? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 3,
+   "parts": [
+    {
+     "answer": "H2O",
+     "explain": "A water molecule is two hydrogen atoms bonded to one oxygen atom, which is exactly what the formula H2O says. CO2 is carbon dioxide, O2 is oxygen gas, NaCl is table salt.",
+     "speak": "H two O.",
+     "why": "Two hydrogen, one oxygen."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 4,
+   "parts": [
+    {
+     "correct": 2,
+     "display": "Which country is home to the kangaroo?",
+     "options": [
+      "Brazil",
+      "India",
+      "Australia",
+      "Kenya"
+     ],
+     "speak": "Question four. Which country is home to the kangaroo? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 4,
+   "parts": [
+    {
+     "answer": "AUSTRALIA",
+     "explain": "True kangaroos — the six large species — are found only in Australia. Smaller macropod relatives also reach New Guinea, which is why the on-screen why line says kangaroos, the animals in the question, live only in Australia.",
+     "speak": "Australia.",
+     "why": "Kangaroos live only in Australia."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 5,
+   "parts": [
+    {
+     "correct": 3,
+     "display": "Which planet is the hottest in our solar system?",
+     "options": [
+      "Mercury",
+      "Mars",
+      "Jupiter",
+      "Venus"
+     ],
+     "speak": "Question five — the trap. Which planet is the hottest in our solar system? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 5,
+   "parts": [
+    {
+     "answer": "VENUS",
+     "explain": "Venus is the hottest planet even though Mercury is closest to the Sun. Venus has a thick carbon dioxide atmosphere that traps heat in a runaway greenhouse effect, holding its surface around 867 degrees Fahrenheit, while Mercury has almost no atmosphere so its heat escapes.",
+     "speak": "Venus.",
+     "why": "Its thick clouds trap the heat."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 6,
+   "parts": [
+    {
+     "correct": 2,
+     "display": "In what year did the first iPhone come out?",
+     "options": [
+      "2005",
+      "2009",
+      "2007",
+      "2010"
+     ],
+     "speak": "Question six. In what year did the first iPhone come out? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 6,
+   "parts": [
+    {
+     "answer": "2007",
+     "explain": "Apple announced the first iPhone on January 9, 2007 and it went on sale on June 29, 2007, for 499 dollars for the 4 gigabyte model.",
+     "speak": "Two thousand seven.",
+     "why": "Apple launched it in June 2007."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "ask",
+   "n": 7,
+   "parts": [
+    {
+     "correct": 1,
+     "display": "Which element has the chemical symbol Fe?",
+     "options": [
+      "Fluorine",
+      "Iron",
+      "Lead",
+      "Zinc"
+     ],
+     "speak": "Question seven — the last one, and it counts double. Which element has the chemical symbol F E? Comment your letter!"
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "think",
+   "seconds": 5
+  },
+  {
+   "hold_after": 1.5,
+   "kind": "answer",
+   "n": 7,
+   "parts": [
+    {
+     "answer": "IRON",
+     "explain": "Iron's symbol Fe comes from its Latin name ferrum. Fluorine is F, lead is Pb from plumbum, zinc is Zn.",
+     "speak": "Iron.",
+     "why": "From ferrum, Latin for iron."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "kind": "outro",
+   "parts": [
+    {
+     "speak": "That is your score out of eight — with question seven worth double. Did the Venus question catch you? Comment your letters below — and follow for round ten.",
+     "subtitle": "Comment your answers below · Follow for round 10",
+     "title": "YOUR SCORE?"
+    }
+   ]
+  }
+ ],
+ "bg": [
+  [
+   14,
+   42,
+   96
+  ],
+  [
+   48,
+   24,
+   96
+  ]
+ ],
+ "caption": "General knowledge quiz round 9 — seven questions, and most people miss number five. Question seven counts double! Comment your letter answers! 🧠 #Quiz #Trivia #GeneralKnowledge #BrainTeaser #QuizTime",
+ "facts": [
+  {
+   "answer": "Seven",
+   "fact": "A rainbow shows seven colors in the standard count: red, orange, yellow, green, blue, indigo, violet.",
+   "question": "How many colors are in a rainbow?",
+   "source": "EBSCO Research Starters, 'Rainbow' — https://www.ebsco.com/research-starters/earth-and-atmospheric-sciences/rainbow/ ('The seven colors red, orange, yellow, green, blue, indigo, and violet make up the full spectrum of color') and Parade, 'Colors of the Rainbow' — https://parade.com/living/colors-of-the-rainbow"
+  },
+  {
+   "answer": "The heart",
+   "fact": "The heart pumps blood around the body and beats about 100,000 times a day in an adult.",
+   "question": "Which organ pumps blood around your body?",
+   "source": "American Heart Association via WCCH, 'Fun Facts About Your Hard-Working Heart' — https://www.wcch.org/news/2021/02/19/it-does-that-fun-facts-about-your-hard-working-heart ('Your adult heart beats about 100,000 times a day… according to the American Heart Association') and WebMD, 'How the Heart Works' — https://www.webmd.com/hypertension-high-blood-pressure/hypertension-working-heart?page=3"
+  },
+  {
+   "answer": "H2O",
+   "fact": "A water molecule consists of two hydrogen atoms and one oxygen atom — the formula H2O.",
+   "question": "What is the chemical formula for water?",
+   "source": "USGS, 'How does water from snow and rain get to the numerous hot springs in Yellowstone?' — https://www.usgs.gov/observatories/yvo/news/how-does-water-snow-and-rain-get-numerous-hot-springs-yellowstone ('A water molecule (H2O) consists of one oxygen (O) and two hydrogen (H) atoms')"
+  },
+  {
+   "answer": "Australia",
+   "fact": "True kangaroos (the six large species) are found only in Australia; smaller macropod relatives also reach New Guinea.",
+   "question": "Which country is home to the kangaroo?",
+   "source": "EBSCO Research Starters, 'Kangaroos' — https://www.ebsco.com/research-starters/zoology/kangaroos/ ('While kangaroos are only found in Australia, some smaller relatives are also found in New Guinea') and Britannica, 'Kangaroo' ('any of six large species of Australian marsupials')"
+  },
+  {
+   "answer": "Venus",
+   "fact": "Venus is the hottest planet in our solar system. Its thick atmosphere traps heat in a runaway greenhouse effect; Mercury, though closest to the Sun, is not the hottest.",
+   "question": "Which planet is the hottest in our solar system?",
+   "source": "NASA Space Place, 'All About Venus' — https://spaceplace.nasa.gov/all-about-venus/en/ ('Even though Venus isn't the closest planet to the Sun, it is still the hottest. It has a thick atmosphere… The gas traps heat') and NASA Science, 'Venus Poster' — https://science.nasa.gov/resource/venus-poster-version-a/ ('Its thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in our solar system')"
+  },
+  {
+   "answer": "2007",
+   "fact": "The first iPhone was announced January 9, 2007 and went on sale June 29, 2007.",
+   "question": "In what year did the first iPhone come out?",
+   "source": "MacRumors, '15 Years Ago Today, the iPhone Went On Sale' — https://www.macrumors.com/2022/06/29/15-years-ago-iphone-on-sale/ ('The first iPhone was announced by Steve Jobs on January 9, 2007, and went on sale on June 29, 2007')"
+  },
+  {
+   "answer": "Iron",
+   "fact": "Iron's chemical symbol is Fe, from its Latin name ferrum.",
+   "question": "Which element has the chemical symbol Fe?",
+   "source": "Britannica, 'Why is the chemical symbol for iron Fe?' — https://mendel-qa.dev-ext.britannica.com/science/Why-is-the-chemical-symbol-for-iron-Fe ('The chemical symbol for iron is Fe, because it is derived from iron's Latin name, ferrum') and Wikipedia, 'Iron' — https://en.wikipedia.org/wiki/Iron ('it has symbol Fe (from Latin ferrum) and atomic number 26')"
+  }
+ ],
+ "format": "Trivia / Quiz",
+ "fps": 30,
+ "height": 1280,
+ "id": "trivia-quiz-round-9",
+ "note": "Round 9 of trivia (EXP-022). EVOLUTION vs EXP-021 — the competitor design study's top 3 upgrades (research/facebook-competitor-design-study-2026-11-29.md §8): (1) MULTIPLE CHOICE — every question shows 4 on-screen options A/B/C/D; the reveal marks the correct option green and greys the rest; the spoken line asks the viewer to comment their letter — in full on Q1, then as the short form \"Comment your letter!\" on Q2-Q7 (the letters stay on screen every question, so the mechanic is never ambiguous). (2) QUESTION AS FRAME 0 — the intro beat shows Q1 as the big on-screen text; the format name is only the small top label 'TRIVIA / QUIZ'; no static 'GENERAL KNOWLEDGE QUIZ' title card opens the video (the title string stays in the script for the record). (3) DENSITY — 7 questions in ~100 s; the spoken one-sentence explanation after each reveal is REMOVED from the voiceover; the reveal shows the answer + a short on-screen 'why' line (<=10 words, one line). The full explanation stays in the explain field and FACTCHECK.md, never spoken. Hook keeps EXP-021's trap-by-number mechanism, honest: Q5 is the designed trap (Mercury is the obvious wrong guess — closest to the Sun; NASA explicitly contrasts Mercury vs Venus), and Q7 counts double (score out of eight: six singles + one double). All 7 questions are fresh vs EXP-001..EXP-021 (checked against the 45-question union of prototype-1..9 scripts). Difficulty rises Q1->Q7. US English only ('colors', not 'colours'); no metric-first phrasing; temperatures in Fahrenheit in the explain. Correct-option positions spread: B, D, A, C, D, C, B. All seven facts verified live 2026-11-29 (see FACTCHECK.md).",
+ "think_seconds": 5,
+ "topic_phrase": "general knowledge quiz",
+ "topic_source": "UNEVIDENCED in CSI — first CSI read still needs the logged-in browser session; do NOT claim CSI verification",
+ "voice": "af_heart",
+ "width": 720
+}

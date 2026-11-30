@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-7",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 95.28008333333334,
+  "total_synth_seconds": 182.6272406578064,
+  "total_words": 184,
+  "mix_peak": 0.5123357772827148,
+  "mix_rms": 0.05067995563149452,
+  "peak_rss_mb": 707.4921875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Most people get one of these wrong \u2014 the Sun question catches almost everyone. Five questions. Pause the video on each one, and try it before I reveal the answer.",
+          "dur": 10.182208333333334,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 10.182208333333334
+        }
+      ],
+      "start": 0.0,
+      "end": 10.182208333333334
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, and this one is a warm-up. How many legs does a spider have?",
+          "dur": 4.379666666666667,
+          "seg": "beat01_part0.wav",
+          "start": 10.532208333333333,
+          "end": 14.911875
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 10.532208333333333,
+      "end": 14.911875
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 15.261875,
+      "end": 20.261875
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Eight. Spiders are arachnids \u2014 eight legs, not six like insects.",
+          "dur": 4.380791666666667,
+          "seg": "beat03_part0.wav",
+          "start": 20.611875,
+          "end": 24.99266666666667
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 20.611875,
+      "end": 26.49266666666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. What is the largest organ in the human body?",
+          "dur": 3.587125,
+          "seg": "beat04_part0.wav",
+          "start": 26.84266666666667,
+          "end": 30.42979166666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 26.84266666666667,
+      "end": 30.42979166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 30.77979166666667,
+      "end": 35.77979166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The skin. It is your largest organ \u2014 about 22 square feet of it.",
+          "dur": 4.0757916666666665,
+          "seg": "beat06_part0.wav",
+          "start": 36.12979166666667,
+          "end": 40.20558333333334
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 36.12979166666667,
+      "end": 41.70558333333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three \u2014 and this one catches almost everyone. What color is the Sun?",
+          "dur": 4.582125,
+          "seg": "beat07_part0.wav",
+          "start": 42.05558333333334,
+          "end": 46.637708333333336
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 42.05558333333334,
+      "end": 46.637708333333336
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 46.98770833333334,
+      "end": 51.98770833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "White. It only looks yellow because our air scatters away the blue light.",
+          "dur": 3.9337916666666666,
+          "seg": "beat09_part0.wav",
+          "start": 52.33770833333334,
+          "end": 56.2715
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 52.33770833333334,
+      "end": 57.7715,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four. Which is the largest bird in the world?",
+          "dur": 3.1805,
+          "seg": "beat10_part0.wav",
+          "start": 58.121500000000005,
+          "end": 61.30200000000001
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 58.121500000000005,
+      "end": 61.30200000000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 61.65200000000001,
+      "end": 66.65200000000002
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The ostrich. The largest living bird \u2014 up to nine feet tall.",
+          "dur": 3.737375,
+          "seg": "beat12_part0.wav",
+          "start": 67.00200000000001,
+          "end": 70.73937500000001
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 67.00200000000001,
+      "end": 72.23937500000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. How long does sunlight take to reach Earth?",
+          "dur": 5.099083333333334,
+          "seg": "beat13_part0.wav",
+          "start": 72.589375,
+          "end": 77.68845833333334
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 72.589375,
+      "end": 77.68845833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 78.03845833333334,
+      "end": 83.03845833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "About eight minutes. The light you see left the Sun eight minutes ago.",
+          "dur": 3.7045416666666666,
+          "seg": "beat15_part0.wav",
+          "start": 83.38845833333333,
+          "end": 87.093
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 83.38845833333333,
+      "end": 88.593,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the Sun question catch you? Tell me in the comments \u2014 and follow for round eight.",
+          "dur": 6.337083333333333,
+          "seg": "beat16_part0.wav",
+          "start": 88.943,
+          "end": 95.28008333333334
+        }
+      ],
+      "start": 88.943,
+      "end": 95.28008333333334
+    }
+  ]
+}

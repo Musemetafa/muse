@@ -1,0 +1,796 @@
+{
+  "id": "trivia-quiz-round-9",
+  "model": "tiny.en",
+  "load_seconds": 1.7772653102874756,
+  "transcribe_seconds": 4.515535831451416,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Seven questions. Most people misquestion five and question seven counts double.  How many can you get right? Question one, how many colors are in a rainbow?  Comment A, B, C, or D before the reveal.  Seven.  Question two, which organ pumps blood around your body? Comment your letter.  The heart. Question three, what is the chemical formula for water? Comment your letter.  H2O. Question four, which country is home to the kangaroo? Comment your letter.  Question five, the trap, which planet is the hottest in our solar system. Comment your letter.  Venus. Question six, in what year did the first iPhone come out? Comment your letter.  Two thousand seven. Question seven, the last one, and it counts double.  Which element has the chemical symbol Fe? Comment your letter.  Iron.  That is your score out of eight with question seven worth double. Did the Venus question catch you?  Comment your letters below and follow for round ten.",
+  "reference_words": 161,
+  "hypothesis_words": 156,
+  "wer": 0.049689440993788817,
+  "wer_edits": 8,
+  "words": [
+    {
+      "word": " Seven",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": " questions.",
+      "start": 0.42,
+      "end": 1.04
+    },
+    {
+      "word": " Most",
+      "start": 1.5,
+      "end": 1.74
+    },
+    {
+      "word": " people",
+      "start": 1.74,
+      "end": 2.08
+    },
+    {
+      "word": " misquestion",
+      "start": 2.08,
+      "end": 2.78
+    },
+    {
+      "word": " five",
+      "start": 2.78,
+      "end": 3.26
+    },
+    {
+      "word": " and",
+      "start": 3.26,
+      "end": 3.62
+    },
+    {
+      "word": " question",
+      "start": 3.62,
+      "end": 3.94
+    },
+    {
+      "word": " seven",
+      "start": 3.94,
+      "end": 4.48
+    },
+    {
+      "word": " counts",
+      "start": 4.48,
+      "end": 4.78
+    },
+    {
+      "word": " double.",
+      "start": 4.78,
+      "end": 5.14
+    },
+    {
+      "word": " How",
+      "start": 5.58,
+      "end": 5.72
+    },
+    {
+      "word": " many",
+      "start": 5.72,
+      "end": 5.92
+    },
+    {
+      "word": " can",
+      "start": 5.92,
+      "end": 6.06
+    },
+    {
+      "word": " you",
+      "start": 6.06,
+      "end": 6.16
+    },
+    {
+      "word": " get",
+      "start": 6.16,
+      "end": 6.36
+    },
+    {
+      "word": " right?",
+      "start": 6.36,
+      "end": 6.78
+    },
+    {
+      "word": " Question",
+      "start": 7.3,
+      "end": 7.38
+    },
+    {
+      "word": " one,",
+      "start": 7.38,
+      "end": 7.92
+    },
+    {
+      "word": " how",
+      "start": 8.18,
+      "end": 8.3
+    },
+    {
+      "word": " many",
+      "start": 8.3,
+      "end": 8.52
+    },
+    {
+      "word": " colors",
+      "start": 8.52,
+      "end": 8.8
+    },
+    {
+      "word": " are",
+      "start": 8.8,
+      "end": 8.98
+    },
+    {
+      "word": " in",
+      "start": 8.98,
+      "end": 9.1
+    },
+    {
+      "word": " a",
+      "start": 9.1,
+      "end": 9.24
+    },
+    {
+      "word": " rainbow?",
+      "start": 9.24,
+      "end": 9.58
+    },
+    {
+      "word": " Comment",
+      "start": 10.4,
+      "end": 10.4
+    },
+    {
+      "word": " A,",
+      "start": 10.4,
+      "end": 10.96
+    },
+    {
+      "word": " B,",
+      "start": 10.96,
+      "end": 11.4
+    },
+    {
+      "word": " C,",
+      "start": 11.58,
+      "end": 11.9
+    },
+    {
+      "word": " or",
+      "start": 11.94,
+      "end": 12.22
+    },
+    {
+      "word": " D",
+      "start": 12.22,
+      "end": 12.48
+    },
+    {
+      "word": " before",
+      "start": 12.48,
+      "end": 12.7
+    },
+    {
+      "word": " the",
+      "start": 12.7,
+      "end": 12.96
+    },
+    {
+      "word": " reveal.",
+      "start": 12.96,
+      "end": 13.54
+    },
+    {
+      "word": " Seven.",
+      "start": 18.96,
+      "end": 19.56
+    },
+    {
+      "word": " Question",
+      "start": 21.7,
+      "end": 21.98
+    },
+    {
+      "word": " two,",
+      "start": 21.98,
+      "end": 22.5
+    },
+    {
+      "word": " which",
+      "start": 22.78,
+      "end": 22.98
+    },
+    {
+      "word": " organ",
+      "start": 22.98,
+      "end": 23.28
+    },
+    {
+      "word": " pumps",
+      "start": 23.28,
+      "end": 23.62
+    },
+    {
+      "word": " blood",
+      "start": 23.62,
+      "end": 23.9
+    },
+    {
+      "word": " around",
+      "start": 23.9,
+      "end": 24.16
+    },
+    {
+      "word": " your",
+      "start": 24.16,
+      "end": 24.38
+    },
+    {
+      "word": " body?",
+      "start": 24.38,
+      "end": 24.68
+    },
+    {
+      "word": " Comment",
+      "start": 25.28,
+      "end": 25.28
+    },
+    {
+      "word": " your",
+      "start": 25.28,
+      "end": 25.5
+    },
+    {
+      "word": " letter.",
+      "start": 25.5,
+      "end": 25.72
+    },
+    {
+      "word": " The",
+      "start": 32.08,
+      "end": 32.68
+    },
+    {
+      "word": " heart.",
+      "start": 32.68,
+      "end": 33.28
+    },
+    {
+      "word": " Question",
+      "start": 34.44,
+      "end": 34.7
+    },
+    {
+      "word": " three,",
+      "start": 34.7,
+      "end": 35.26
+    },
+    {
+      "word": " what",
+      "start": 35.5,
+      "end": 35.6
+    },
+    {
+      "word": " is",
+      "start": 35.6,
+      "end": 35.78
+    },
+    {
+      "word": " the",
+      "start": 35.78,
+      "end": 36.08
+    },
+    {
+      "word": " chemical",
+      "start": 36.08,
+      "end": 36.36
+    },
+    {
+      "word": " formula",
+      "start": 36.36,
+      "end": 36.74
+    },
+    {
+      "word": " for",
+      "start": 36.74,
+      "end": 36.98
+    },
+    {
+      "word": " water?",
+      "start": 36.98,
+      "end": 37.46
+    },
+    {
+      "word": " Comment",
+      "start": 37.94,
+      "end": 37.94
+    },
+    {
+      "word": " your",
+      "start": 37.94,
+      "end": 41.02
+    },
+    {
+      "word": " letter.",
+      "start": 41.02,
+      "end": 41.02
+    },
+    {
+      "word": " H2O.",
+      "start": 45.96,
+      "end": 46.56
+    },
+    {
+      "word": " Question",
+      "start": 47.42,
+      "end": 47.56
+    },
+    {
+      "word": " four,",
+      "start": 47.56,
+      "end": 48.1
+    },
+    {
+      "word": " which",
+      "start": 48.32,
+      "end": 48.56
+    },
+    {
+      "word": " country",
+      "start": 48.56,
+      "end": 48.82
+    },
+    {
+      "word": " is",
+      "start": 48.82,
+      "end": 49.04
+    },
+    {
+      "word": " home",
+      "start": 49.04,
+      "end": 49.26
+    },
+    {
+      "word": " to",
+      "start": 49.26,
+      "end": 49.44
+    },
+    {
+      "word": " the",
+      "start": 49.44,
+      "end": 49.56
+    },
+    {
+      "word": " kangaroo?",
+      "start": 49.56,
+      "end": 49.96
+    },
+    {
+      "word": " Comment",
+      "start": 50.52,
+      "end": 50.58
+    },
+    {
+      "word": " your",
+      "start": 50.58,
+      "end": 50.82
+    },
+    {
+      "word": " letter.",
+      "start": 50.82,
+      "end": 51.36
+    },
+    {
+      "word": " Question",
+      "start": 59.559999999999995,
+      "end": 60.12
+    },
+    {
+      "word": " five,",
+      "start": 60.12,
+      "end": 60.68
+    },
+    {
+      "word": " the",
+      "start": 60.94,
+      "end": 61.06
+    },
+    {
+      "word": " trap,",
+      "start": 61.06,
+      "end": 61.44
+    },
+    {
+      "word": " which",
+      "start": 61.8,
+      "end": 62.0
+    },
+    {
+      "word": " planet",
+      "start": 62.0,
+      "end": 62.26
+    },
+    {
+      "word": " is",
+      "start": 62.26,
+      "end": 62.54
+    },
+    {
+      "word": " the",
+      "start": 62.54,
+      "end": 62.74
+    },
+    {
+      "word": " hottest",
+      "start": 62.74,
+      "end": 63.0
+    },
+    {
+      "word": " in",
+      "start": 63.0,
+      "end": 63.16
+    },
+    {
+      "word": " our",
+      "start": 63.16,
+      "end": 63.42
+    },
+    {
+      "word": " solar",
+      "start": 63.42,
+      "end": 63.56
+    },
+    {
+      "word": " system.",
+      "start": 63.56,
+      "end": 64.14
+    },
+    {
+      "word": " Comment",
+      "start": 64.64,
+      "end": 64.64
+    },
+    {
+      "word": " your",
+      "start": 64.64,
+      "end": 67.1
+    },
+    {
+      "word": " letter.",
+      "start": 67.1,
+      "end": 67.1
+    },
+    {
+      "word": " Venus.",
+      "start": 70.84,
+      "end": 71.4
+    },
+    {
+      "word": " Question",
+      "start": 73.68,
+      "end": 74.02
+    },
+    {
+      "word": " six,",
+      "start": 74.02,
+      "end": 74.56
+    },
+    {
+      "word": " in",
+      "start": 74.84,
+      "end": 74.98
+    },
+    {
+      "word": " what",
+      "start": 74.98,
+      "end": 75.16
+    },
+    {
+      "word": " year",
+      "start": 75.16,
+      "end": 75.32
+    },
+    {
+      "word": " did",
+      "start": 75.32,
+      "end": 75.52
+    },
+    {
+      "word": " the",
+      "start": 75.52,
+      "end": 75.62
+    },
+    {
+      "word": " first",
+      "start": 75.62,
+      "end": 75.9
+    },
+    {
+      "word": " iPhone",
+      "start": 75.9,
+      "end": 76.26
+    },
+    {
+      "word": " come",
+      "start": 76.26,
+      "end": 76.54
+    },
+    {
+      "word": " out?",
+      "start": 76.54,
+      "end": 77.08
+    },
+    {
+      "word": " Comment",
+      "start": 77.38,
+      "end": 77.38
+    },
+    {
+      "word": " your",
+      "start": 77.38,
+      "end": 77.62
+    },
+    {
+      "word": " letter.",
+      "start": 77.62,
+      "end": 77.8
+    },
+    {
+      "word": " Two",
+      "start": 83.3,
+      "end": 83.94
+    },
+    {
+      "word": " thousand",
+      "start": 83.94,
+      "end": 84.42
+    },
+    {
+      "word": " seven.",
+      "start": 84.42,
+      "end": 85.62
+    },
+    {
+      "word": " Question",
+      "start": 87.1,
+      "end": 87.16
+    },
+    {
+      "word": " seven,",
+      "start": 87.16,
+      "end": 87.8
+    },
+    {
+      "word": " the",
+      "start": 87.88,
+      "end": 87.96
+    },
+    {
+      "word": " last",
+      "start": 87.96,
+      "end": 88.28
+    },
+    {
+      "word": " one,",
+      "start": 88.28,
+      "end": 88.64
+    },
+    {
+      "word": " and",
+      "start": 88.66,
+      "end": 88.78
+    },
+    {
+      "word": " it",
+      "start": 88.78,
+      "end": 88.94
+    },
+    {
+      "word": " counts",
+      "start": 88.94,
+      "end": 89.22
+    },
+    {
+      "word": " double.",
+      "start": 89.22,
+      "end": 89.54
+    },
+    {
+      "word": " Which",
+      "start": 90.06,
+      "end": 90.32
+    },
+    {
+      "word": " element",
+      "start": 90.32,
+      "end": 90.64
+    },
+    {
+      "word": " has",
+      "start": 90.64,
+      "end": 90.96
+    },
+    {
+      "word": " the",
+      "start": 90.96,
+      "end": 91.48
+    },
+    {
+      "word": " chemical",
+      "start": 91.48,
+      "end": 91.48
+    },
+    {
+      "word": " symbol",
+      "start": 91.48,
+      "end": 91.88
+    },
+    {
+      "word": " Fe?",
+      "start": 91.88,
+      "end": 92.38
+    },
+    {
+      "word": " Comment",
+      "start": 92.78,
+      "end": 93.02
+    },
+    {
+      "word": " your",
+      "start": 93.02,
+      "end": 94.32
+    },
+    {
+      "word": " letter.",
+      "start": 94.32,
+      "end": 94.32
+    },
+    {
+      "word": " Iron.",
+      "start": 99.5,
+      "end": 99.86
+    },
+    {
+      "word": " That",
+      "start": 101.86,
+      "end": 102.2
+    },
+    {
+      "word": " is",
+      "start": 102.2,
+      "end": 102.36
+    },
+    {
+      "word": " your",
+      "start": 102.36,
+      "end": 102.62
+    },
+    {
+      "word": " score",
+      "start": 102.62,
+      "end": 102.88
+    },
+    {
+      "word": " out",
+      "start": 102.88,
+      "end": 103.02
+    },
+    {
+      "word": " of",
+      "start": 103.02,
+      "end": 103.14
+    },
+    {
+      "word": " eight",
+      "start": 103.14,
+      "end": 103.48
+    },
+    {
+      "word": " with",
+      "start": 103.48,
+      "end": 103.78
+    },
+    {
+      "word": " question",
+      "start": 103.78,
+      "end": 104.18
+    },
+    {
+      "word": " seven",
+      "start": 104.18,
+      "end": 104.6
+    },
+    {
+      "word": " worth",
+      "start": 104.6,
+      "end": 104.84
+    },
+    {
+      "word": " double.",
+      "start": 104.84,
+      "end": 105.2
+    },
+    {
+      "word": " Did",
+      "start": 105.64,
+      "end": 105.78
+    },
+    {
+      "word": " the",
+      "start": 105.78,
+      "end": 105.94
+    },
+    {
+      "word": " Venus",
+      "start": 105.94,
+      "end": 106.1
+    },
+    {
+      "word": " question",
+      "start": 106.1,
+      "end": 106.62
+    },
+    {
+      "word": " catch",
+      "start": 106.62,
+      "end": 106.92
+    },
+    {
+      "word": " you?",
+      "start": 106.92,
+      "end": 107.38
+    },
+    {
+      "word": " Comment",
+      "start": 107.86,
+      "end": 107.86
+    },
+    {
+      "word": " your",
+      "start": 107.86,
+      "end": 108.34
+    },
+    {
+      "word": " letters",
+      "start": 108.34,
+      "end": 108.34
+    },
+    {
+      "word": " below",
+      "start": 108.34,
+      "end": 108.9
+    },
+    {
+      "word": " and",
+      "start": 108.9,
+      "end": 109.26
+    },
+    {
+      "word": " follow",
+      "start": 109.26,
+      "end": 109.56
+    },
+    {
+      "word": " for",
+      "start": 109.56,
+      "end": 109.8
+    },
+    {
+      "word": " round",
+      "start": 109.8,
+      "end": 110.04
+    },
+    {
+      "word": " ten.",
+      "start": 110.04,
+      "end": 110.24
+    }
+  ],
+  "peak_rss_mb": 284.40234375
+}

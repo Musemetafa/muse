@@ -1,7 +1,24 @@
 # Account Handover & Access Protocol — how the factory takes over and uses a TikTok account without being detected as a robot
 
-**Status:** written 2026-11-22, **before any account has been handed over.
-No account exists yet. Nothing here has been used on a real account.**
+**Status:** written 2026-11-22, **before any account has been handed over.**
+
+**CORRECTION 2026-11-27 (restudy §5.12): this file does NOT describe the
+factory's actual operation.** The account was handed over 2026-11-22
+(27 exported cookies); 18 videos were published 2026-11-22–27 and their
+deletion was confirmed by Mohamed 2026-11-27 17:03 UTC (in execution).
+The intended route in this file — Login Kit OAuth + Content Posting API
+— was never used: Mohamed rejected the developer-key route 2026-11-22
+17:42 UTC ("لن ننشر بي المفتاح"). The actual operation since
+2026-11-22 ~18:58 UTC is Playwright-driven Chromium publishing from an
+exported-cookie session (profile/, then profile3 from 2026-11-27) —
+precisely the "Credential-based browser automation" this file lists as
+FORBIDDEN in §2. TikTok's Community Guidelines (Integrity and
+Authenticity, read live 2026-11-27) state: "We strictly prohibit
+automation tools, scripts, or other tricks designed to bypass our
+systems. These can result in content removal, account bans, or other
+enforcement." Every publish from the local browser is therefore a
+known-policy-risk action. This file is kept as the intended protocol;
+the exception above is the recorded reality.
 This file is the operating protocol the factory follows the moment an
 account is handed to it. It is binding on every run that touches a
 TikTok account.
@@ -79,7 +96,10 @@ to avoid: the factory being flagged as a robot.
 |---|---|
 | **Scraping / crawling / automated data extraction** | TikTok's Terms of Service (updated 2026-07-15) prohibit using automated systems to scrape, crawl, export, or extract data or content without TikTok's written approval. The Privacy Center states: *"You may not use any automated scripts to collect information from, or interact with our services."* Request patterns, volume, and missing browser behaviour identify scrapers. Use the Display API and TikTok Studio instead. |
 | **Automation bots** (follow/like/comment/DM bots, engagement panels, account farms) | The Community Guidelines state: *"We strictly prohibit automation tools, scripts, or other tricks designed to bypass our systems."* Bots act at machine regularity, in machine volumes, on machine schedules. Consequences run from content removal to account bans. The factory's cadence (§4.1) exists to stay far below any behaviour that looks like this. |
-| **Credential-based browser automation** (logging in as the user with saved credentials and driving the app or website with a script) | This is automation of the user interface instead of the official API. It leaves the same signals — scripted input timing, headless/browser-automation fingerprints, session patterns — while carrying the extra risk of the account's password being used by a machine. The factory never signs in as the user. Authorization happens through Login Kit; the password never reaches the factory (§2.1). |
+| **Credential-based browser automation** (logging in as the user with saved credentials and driving the app or website with a script) | This is automation of the user interface instead of the official API. It leaves the same signals — scripted input timing, headless/browser-automation fingerprints, session patterns — while carrying the extra risk of the account's password being used by a machine. The factory never signs in as the user. Authorization happens through Login Kit; the password never reaches the factory (§2.1). **Correction 2026-11-27: this row describes the intended
+protocol, not the actual one — the factory's operating method since
+2026-11-22 IS credential-based browser automation (Playwright +
+exported cookies); see the correction at the top of this file.** |
 | **Emulators and anti-detect browsers** | These exist to fake a device. TikTok's detection includes device and environment signals; an environment built to look like a device it is not is itself anomalous. A desktop OAuth flow and the official API have no device to fake. |
 | **Fingerprint spoofing** (forged canvas, WebGL, font, timezone, or hardware fingerprints) | Inconsistency is the signal. A fingerprint whose parts disagree with each other — or with the network and account signals — is more detectable than an honest one. The factory presents its real server-side API identity: a registered developer app, an authorized token, a declared user agent. |
 | **Proxies / VPNs used to fake location** | A registration or access location that disagrees with the account's other signals (phone, SIM, payment method, language, time zone, the owner's own location) is an inconsistency TikTok can see, and misrepresenting location is a misrepresentation. The account's registration country is recorded as a fact (§7); it is never faked, and it is never "fixed" afterwards with a proxy. |
@@ -409,17 +429,17 @@ of him — not by the factory working around it.
 
 ---
 
-## 9. Current status — honest, 2026-11-22
+## 9. Current status — honest, 2026-11-27 (refreshed; original 2026-11-22)
 
 | Item | State |
 |---|---|
-| Accounts handed over | **0.** No account has been handed to the factory yet. |
-| Authorizations completed | **0.** No Login Kit authorization has happened. No tokens exist. |
-| Developer app | **Not registered.** No developer account, no app, no scope review, no audit. The connection research (§9) lists what Mohamed would need to do; none of it has been done. |
-| Handover route | **To be decided at handover.** Route A (Login Kit) is the default; Route B (Secure Vault credentials, used once) only if Mohamed explicitly chooses it. |
-| Registration country | **UK (expected).** Mohamed is registering a clean British account in his own browser. To be verified from the account itself at handover (§3.2). |
-| Monetization status | **UNKNOWN.** No account exists to read it from. |
-| First actions when the account arrives | Handover checklist (§3.5), in order — then the per-account diagnosis, then EXP-001/EXP-002 as learning instruments. |
+| Accounts handed over | **1.** @TheQuizTeaser, handed over 2026-11-22 (27 exported cookies; session in the local browser profile, profile/ then profile3). |
+| Authorizations completed | **0 via Login Kit.** No Login Kit authorization ever happened; no tokens exist. The session came from Mohamed's exported cookies, not OAuth. |
+| Developer app | **Not registered.** Mohamed rejected the developer-key route 2026-11-22 17:42 UTC. No app, no scope review, no audit. |
+| Handover route | **Route used: exported cookies + Playwright-driven Chromium** — the exception recorded at the top of this file. Route A (Login Kit) was never used. |
+| Registration country | **UK (verified).** Settings → Account information: "United Kingdom" (2026-11-22). Region notice on record (2026-11-23); region stays UK. |
+| Monetization status | **NOT ELIGIBLE (stale read 2026-11-22).** Creator Rewards Programme "Ineligible", no reason stated; total rewards $0.00. Re-read is a Phase 2 test. |
+| First actions now | **Not the handover checklist — the account is handed over and its 18 videos are being deleted** (confirmed by Mohamed 2026-11-27 17:03 UTC). Next: the 19:45 run verifies 0 videos and does M7 prep (restudy §5). |
 
 This protocol is itself subject to the factory's re-audit rules: it
 is re-checked at every horizon scan and every learning review, and

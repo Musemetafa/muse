@@ -18,6 +18,46 @@ anything about Mohamed from this account being British. The UK
 registration is a means (UK is on the Creator Rewards eligible-country
 list), not a fact about his identity, residence, or nationality.
 
+## Refresh — 2026-11-27 (restudy `research/restudy-2026-11-27.md`)
+
+This file was a 2026-11-22 snapshot. The account has since changed; the
+sections below are the snapshot, and this refresh is the current record.
+
+- **Videos:** 18 published 2026-11-22–27 (EXP-001..018; trivia, riddles,
+  facts, school trivia, geography, explainer debut; Two Truths and a Lie
+  produced but not published). **Deletion of all 18 CONFIRMED by Mohamed
+  2026-11-27 17:03 UTC and IN EXECUTION by a separate deletion agent**
+  (preservation first per restudy §6.1). Counts below are the pre-deletion
+  state; re-read after deletion completes.
+- **Reach (last read 2026-11-27 ~16:33 UTC):** 9 views, 0 followers, 0
+  following, 5 likes, 0 comments, 1 share, $0.00. All views are profile
+  traffic (Mohamed + owner verification); For You 0%. Per-video For You
+  impressions were never measured (gated behind 100 views on web Studio).
+- **DM now known:** 1 unread message request from tahefiz (Mohamed's own
+  second account), dated 22/11/2026 — his test, sent since the start of
+  work together. The request was accepted 2026-11-25 and the factory's
+  reply was BLOCKED by TikTok (Community Guidelines notice); the in-thread
+  review path disappeared on reload. See
+  `~/workspace/tiktok-session/dm-reply-2026-11-25/` and `dm-review-2026-11-25/`.
+- **Region notice on record:** "TikTok: You were recently active in the
+  United States, so we'd like you to confirm your account region."
+  (2026-11-23). Region stays UK, untouched — no phone action will be
+  asked of Mohamed.
+- **Cadence:** the 1/day assumption in §8/§12 is SUPERSEDED — 3/day ramp
+  from 2026-11-23 on Mohamed's order, and an 8-minute EXP-017→018 gap
+  on his direct order 2026-11-27 (recorded as a protocol deviation).
+- **Profile picture:** SET (the generated brand picture, confirmed
+  visually 2026-11-22).
+- **Monetization read is STALE (2026-11-22).** Re-read is a Phase 2 test;
+  no new read has been done.
+- **Account type still UNKNOWN** (open item with falsifier: a Studio/app
+  read stating Personal/Business; Creator Rewards requires a Personal
+  Account — restudy §3.5).
+- **Operating browser:** session now runs from `profile3/` (full profile
+  copy, verified working 2026-11-27 15:37 UTC); `profile/` is retired.
+  Publishing from the local browser is a known-policy-risk action
+  (Playwright automation — restudy §2.1, §3.1).
+
 ---
 
 ## 1. Account facts
@@ -88,7 +128,9 @@ videos are the measurement instrument.*
   ~3–4 min machine time per ~90 s video on this CPU-only VM.
 - Checkers and specs in force (safe zone, audio spec, icon library):
   safe-zone layout system (`factory/layout.py`: top 160, bottom 440,
-  sides 80; safe box x 80–640, y 160–840; subtitle band y 667–840)
+  sides 80; safe box x 80–640, y 160–840; subtitle band y 700–830 —
+  corrected 2026-11-27, was y 667–840; code ground truth
+  `factory/layout.py` SUBTITLE_BAND = (80, 700, 520, 830), restudy §5.8c)
   with an automated per-frame checker; black/freeze/silence
   detection; icon library (`factory/icons.py`). **Audio spec: none
   yet** — no loudness target, no music/SFX layer (D14/M10 pending).
@@ -213,7 +255,7 @@ and what would falsify it (see `factory/ADVANTAGE.md` §5.1).
 | Trivia earns more comments/view than riddles; riddles earn more shares/view | None — it is EXP-001/EXP-002's hypothesis | The comparison's pre-registered thresholds | 2026-11-22 | held |
 | A 5-second think time beats a 10-second think time on completion | None — H3 prediction | Riddles winning completion | 2026-11-22 | held |
 | The three-layer SEO practice (caption + on-screen + spoken topic phrase) improves search discovery | Practitioner only (Module 1) | No search-traffic difference in a controlled test | 2026-11-22 | held |
-| One video per day is the right cadence | Measured compute times + the no-volume rule | The account's own data showing a different cadence earns more per video | 2026-11-22 | held |
+| One video per day is the right cadence — SUPERSEDED: 3/day ramp ran from 2026-11-23 on Mohamed's order | Measured compute times + the no-volume rule | The account's own data showing a different cadence earns more per video | 2026-11-27 | superseded |
 | The factory's current renderer and voice are good enough to compete | None about competitiveness — only that they render | Benchmark comparison showing a systematic gap | 2026-11-22 | held |
 
 ## 9. What we do NOT assume
@@ -263,17 +305,25 @@ Recorded with evidence, per `factory/ADVANTAGE.md` §3.3.
 
 ## 12. Next actions
 
-1. Publish EXP-001 (trivia v2) as the first video under the
+1. ~~Publish EXP-001 (trivia v2) as the first video under the
    experiment protocol (AI-generated label on, caption per the Module
    1 practice, 1 video/day cadence), then EXP-002 (riddle v2) the
    next day — with the explicit note that their strategy comes from
-   desk research, not from this account's data.
+   desk research, not from this account's data.~~ DONE 2026-11-22–23
+   (EXP-001 published 2026-11-22, EXP-002 published 2026-11-23; AI
+   label ON both). The 1 video/day cadence in this action is SUPERSEDED
+   — the 3/day ramp ran from 2026-11-23 (see Refresh above).
 2. Open the one unread Activity notification and record what it is
-   (welcome message vs anything else).
+   (welcome message vs anything else). — DONE 2026-11-24: the unread
+   item is the tahefiz message request (Mohamed's test); see Refresh
+   above.
 3. Confirm the account type (Personal) from the TikTok app or a
    Studio surface that states it — the web settings page does not.
 4. Re-read TikTok Studio → Monetization at each learning review;
    record any status change with the date and Studio's exact words.
 5. Read the first numbers after the 7-day / 1,000-view window for
-   both experiments; hold the first learning review then.
+   both experiments; hold the first learning review then. — VOID
+   2026-11-27: all 18 videos are being deleted on Mohamed's confirmed
+   order; measurement dates void unless restored within 30 days (see
+   Refresh above; restudy §6).
 6. Audit the assumption register (§8) at the first learning review.

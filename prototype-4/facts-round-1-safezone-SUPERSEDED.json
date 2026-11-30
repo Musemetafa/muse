@@ -1,0 +1,368 @@
+{
+  "video": "facts-round-1.mp4",
+  "frames_checked": 2841,
+  "frames_failed": 2841,
+  "passed": false,
+  "violations": [
+    {
+      "frame": 0,
+      "t": 0.0,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1,
+      "t": 0.033,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "t": 0.067,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "t": 0.1,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "t": 0.133,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "t": 0.167,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "t": 0.2,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "t": 0.233,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "t": 0.267,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "t": 0.3,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "t": 0.333,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "t": 0.367,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 12,
+      "t": 0.4,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 13,
+      "t": 0.433,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 14,
+      "t": 0.467,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 15,
+      "t": 0.5,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 16,
+      "t": 0.533,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 17,
+      "t": 0.567,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 18,
+      "t": 0.6,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 19,
+      "t": 0.633,
+      "violations": [
+        {
+          "label": "header label",
+          "box": [
+            80,
+            186,
+            701,
+            209
+          ],
+          "edges": [
+            "right"
+          ]
+        }
+      ]
+    }
+  ]
+}

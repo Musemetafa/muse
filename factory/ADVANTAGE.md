@@ -628,19 +628,20 @@ ceiling and no protected status:
 
 ---
 
-## 10. Current status — honest, 2026-11-22
+## 10. Current status — honest, 2026-11-27 (refreshed; original 2026-11-22)
 
 | Item | State |
 |---|---|
 | Advantage level | **NONE.** No advantage has been proven on any account. |
-| Accounts diagnosed | **0.** No account exists yet. The diagnosis template (`factory/ACCOUNT_DIAGNOSIS.md`) is ready and empty. |
+| Accounts diagnosed | **1.** @TheQuizTeaser, diagnosed 2026-11-22, refreshed 2026-11-27 (`accounts/thequizteaser/DIAGNOSIS.md`). 18 videos published 2026-11-22–27; 9 views, 0 followers, For You 0%. **Deletion of all 18 CONFIRMED by Mohamed 2026-11-27 17:03 UTC and in execution** — the diagnosed account's content base is being removed; re-diagnose after deletion completes. |
 | Competitors observed | **0.** No systematic observation has been done (Scan 1, gap 5). The Revid baselines are the only comparators on record. |
 | Benchmarks measured | **0.** No benchmark row exists. |
 | Gaps found | **0 proven.** Candidates exist only as hypotheses (C4 comedy beat, C6 music bed + SFX, C11 curiosity-gap cover) and as modules in the learning queue (D11–D17). |
-| What exists | The method (this file), the template, the experiment protocol, the learning program, the checkers, the first two videos as instruments. |
-| First action when the account arrives | **Diagnose first** (§1): open the account's diagnosis file, record the facts with evidence, list the assumptions, and only then publish EXP-001/EXP-002 as the first learning instruments — with the explicit note that their strategy comes from desk research, not from this account's data. |
+| What exists | The method (this file), the template, the experiment protocol, the learning program, the checkers, the 18 videos as instruments (being deleted). |
+| First action now | **Not "diagnose first" — the diagnosis is written.** The next action is the Phase 3 decision after the 19:45 run verifies the deletion (0 videos) and does M7 prep (restudy §5). No format can be judged until distribution exists. |
 
 The factory's current work — trivia vs riddles, the safe-zone system,
 the icon library, the learning program — is the *preparation* for
-advantage, not advantage itself. Advantage begins when the account
-exists and the first diagnosis is written.
+advantage, not advantage itself. The account now exists and the
+diagnosis is written, but advantage has still not begun: there is no
+distribution to measure, and the content base is being deleted.

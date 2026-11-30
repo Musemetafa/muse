@@ -1,0 +1,322 @@
+{
+  "id": "trivia-quiz-round-10",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 111.0656666666666,
+  "total_synth_seconds": 69.54277324676514,
+  "total_words": 161,
+  "mix_peak": 0.6418284773826599,
+  "mix_rms": 0.049464352428913116,
+  "peak_rss_mb": 709.67578125,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Seven new questions. Question five is the trap \u2014 and question seven counts double. How many can you get right?",
+          "dur": 6.702625,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 6.702625
+        }
+      ],
+      "start": 0.0,
+      "end": 6.702625
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one. How many continents are there on Earth? Comment A, B, C, or D before the reveal.",
+          "dur": 6.268041666666667,
+          "seg": "beat01_part0.wav",
+          "start": 7.052625,
+          "end": 13.320666666666668
+        }
+      ],
+      "n": 1,
+      "total": 7,
+      "start": 7.052625,
+      "end": 13.320666666666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 13.670666666666667,
+      "end": 18.67066666666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Seven.",
+          "dur": 0.6974583333333333,
+          "seg": "beat03_part0.wav",
+          "start": 19.02066666666667,
+          "end": 19.718125000000004
+        }
+      ],
+      "n": 1,
+      "total": 7,
+      "start": 19.02066666666667,
+      "end": 21.218125000000004,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. What is the main ingredient in guacamole? Comment your letter!",
+          "dur": 4.480958333333334,
+          "seg": "beat04_part0.wav",
+          "start": 21.568125000000006,
+          "end": 26.04908333333334
+        }
+      ],
+      "n": 2,
+      "total": 7,
+      "start": 21.568125000000006,
+      "end": 26.04908333333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 26.39908333333334,
+      "end": 31.39908333333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Avocado.",
+          "dur": 0.9376666666666666,
+          "seg": "beat06_part0.wav",
+          "start": 31.749083333333342,
+          "end": 32.68675000000001
+        }
+      ],
+      "n": 2,
+      "total": 7,
+      "start": 31.749083333333342,
+      "end": 34.18675000000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three. Which planet is known for its rings? Comment your letter!",
+          "dur": 4.047208333333334,
+          "seg": "beat07_part0.wav",
+          "start": 34.53675000000001,
+          "end": 38.58395833333334
+        }
+      ],
+      "n": 3,
+      "total": 7,
+      "start": 34.53675000000001,
+      "end": 38.58395833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 38.933958333333344,
+      "end": 43.933958333333344
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Saturn.",
+          "dur": 0.7379583333333334,
+          "seg": "beat09_part0.wav",
+          "start": 44.283958333333345,
+          "end": 45.02191666666668
+        }
+      ],
+      "n": 3,
+      "total": 7,
+      "start": 44.283958333333345,
+      "end": 46.52191666666668,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four. What is the smallest planet in our solar system? Comment your letter!",
+          "dur": 4.582208333333333,
+          "seg": "beat10_part0.wav",
+          "start": 46.87191666666668,
+          "end": 51.45412500000001
+        }
+      ],
+      "n": 4,
+      "total": 7,
+      "start": 46.87191666666668,
+      "end": 51.45412500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 51.80412500000001,
+      "end": 56.80412500000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mercury.",
+          "dur": 0.8310416666666667,
+          "seg": "beat12_part0.wav",
+          "start": 57.154125000000015,
+          "end": 57.98516666666668
+        }
+      ],
+      "n": 4,
+      "total": 7,
+      "start": 57.154125000000015,
+      "end": 59.48516666666668,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five \u2014 the trap. Which metal is the best conductor of electricity? Comment your letter!",
+          "dur": 5.810458333333333,
+          "seg": "beat13_part0.wav",
+          "start": 59.83516666666668,
+          "end": 65.64562500000001
+        }
+      ],
+      "n": 5,
+      "total": 7,
+      "start": 59.83516666666668,
+      "end": 65.64562500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 65.995625,
+      "end": 70.995625
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Silver.",
+          "dur": 0.7319166666666667,
+          "seg": "beat15_part0.wav",
+          "start": 71.345625,
+          "end": 72.07754166666666
+        }
+      ],
+      "n": 5,
+      "total": 7,
+      "start": 71.345625,
+      "end": 73.57754166666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question six. Which country invented paper? Comment your letter!",
+          "dur": 3.8767916666666666,
+          "seg": "beat16_part0.wav",
+          "start": 73.92754166666666,
+          "end": 77.80433333333332
+        }
+      ],
+      "n": 6,
+      "total": 7,
+      "start": 73.92754166666666,
+      "end": 77.80433333333332
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 78.15433333333331,
+      "end": 83.15433333333331
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "China.",
+          "dur": 0.77,
+          "seg": "beat18_part0.wav",
+          "start": 83.5043333333333,
+          "end": 84.2743333333333
+        }
+      ],
+      "n": 6,
+      "total": 7,
+      "start": 83.5043333333333,
+      "end": 85.7743333333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question seven \u2014 the last one, and it counts double. Which language has the most native speakers in the world? Comment your letter!",
+          "dur": 7.321916666666667,
+          "seg": "beat19_part0.wav",
+          "start": 86.1243333333333,
+          "end": 93.44624999999996
+        }
+      ],
+      "n": 7,
+      "total": 7,
+      "start": 86.1243333333333,
+      "end": 93.44624999999996
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 93.79624999999996,
+      "end": 98.79624999999996
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mandarin Chinese.",
+          "dur": 1.32175,
+          "seg": "beat21_part0.wav",
+          "start": 99.14624999999995,
+          "end": 100.46799999999995
+        }
+      ],
+      "n": 7,
+      "total": 7,
+      "start": 99.14624999999995,
+      "end": 101.96799999999995,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of eight \u2014 with question seven worth double. Did the silver question catch you? Comment your letters below \u2014 and follow for round eleven.",
+          "dur": 8.747666666666667,
+          "seg": "beat22_part0.wav",
+          "start": 102.31799999999994,
+          "end": 111.0656666666666
+        }
+      ],
+      "start": 102.31799999999994,
+      "end": 111.0656666666666
+    }
+  ]
+}

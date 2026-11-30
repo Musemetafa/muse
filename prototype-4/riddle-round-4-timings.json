@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-4",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 95.42879166666667,
+  "total_synth_seconds": 172.51556992530823,
+  "total_words": 196,
+  "mix_peak": 0.5756242871284485,
+  "mix_rms": 0.04933446645736694,
+  "peak_rss_mb": 626.44921875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Three hard riddles. Thirty seconds of thinking time. How many can you solve?",
+          "dur": 4.471791666666666,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 4.471791666666666
+        }
+      ],
+      "start": 0.0,
+      "end": 4.471791666666666
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I drink all day, but I am never thirsty.",
+          "dur": 3.5919583333333334,
+          "seg": "beat01_part0.wav",
+          "start": 4.821791666666666,
+          "end": 8.41375
+        },
+        {
+          "speak": "Clue two: I am full of holes, but I still hold water.",
+          "dur": 3.17725,
+          "seg": "beat01_part1.wav",
+          "start": 8.66375,
+          "end": 11.841000000000001
+        },
+        {
+          "speak": "Clue three: squeeze me, and I am ready to work again. Ten seconds, go.",
+          "dur": 4.411833333333333,
+          "seg": "beat01_part2.wav",
+          "start": 12.091000000000001,
+          "end": 16.502833333333335
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 4.821791666666666,
+      "end": 16.502833333333335
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 16.852833333333336,
+      "end": 26.852833333333336
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A sponge. It soaks up water, but it never gets thirsty.",
+          "dur": 3.2805416666666667,
+          "seg": "beat03_part0.wav",
+          "start": 27.202833333333338,
+          "end": 30.483375000000006
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 27.202833333333338,
+      "end": 31.983375000000006,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two \u2014 this one looks easy until the third clue. Clue one: I melt away as I do my work.",
+          "dur": 5.675166666666667,
+          "seg": "beat04_part0.wav",
+          "start": 32.333375000000004,
+          "end": 38.00854166666667
+        },
+        {
+          "speak": "Clue two: I give you light, but I am not the sun.",
+          "dur": 2.746208333333333,
+          "seg": "beat04_part1.wav",
+          "start": 38.25854166666667,
+          "end": 41.00475000000001
+        },
+        {
+          "speak": "Clue three: blow me out, and my work is done. Ten seconds, go.",
+          "dur": 3.872375,
+          "seg": "beat04_part2.wav",
+          "start": 41.25475000000001,
+          "end": 45.12712500000001
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 32.333375000000004,
+      "end": 45.12712500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 45.47712500000001,
+      "end": 55.47712500000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A candle. It melts as it burns, and it gives you light.",
+          "dur": 3.1857083333333334,
+          "seg": "beat06_part0.wav",
+          "start": 55.82712500000001,
+          "end": 59.01283333333334
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 55.82712500000001,
+      "end": 60.51283333333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: I travel the world, but I stay in one corner.",
+          "dur": 6.492541666666667,
+          "seg": "beat07_part0.wav",
+          "start": 60.86283333333334,
+          "end": 67.35537500000001
+        },
+        {
+          "speak": "Clue two: I carry a picture, but I am not a photo.",
+          "dur": 3.112125,
+          "seg": "beat07_part1.wav",
+          "start": 67.60537500000001,
+          "end": 70.71750000000002
+        },
+        {
+          "speak": "Clue three: I stick on and carry words around the world. Ten seconds, go.",
+          "dur": 4.382125,
+          "seg": "beat07_part2.wav",
+          "start": 70.96750000000002,
+          "end": 75.34962500000002
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 60.86283333333334,
+      "end": 75.34962500000002
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 75.69962500000001,
+      "end": 85.69962500000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A stamp. It travels the world from one small corner.",
+          "dur": 3.038708333333333,
+          "seg": "beat09_part0.wav",
+          "start": 86.049625,
+          "end": 89.08833333333334
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 86.049625,
+      "end": 90.58833333333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you solve? Drop your score in the comments, and follow for round five.",
+          "dur": 4.490458333333334,
+          "seg": "beat10_part0.wav",
+          "start": 90.93833333333333,
+          "end": 95.42879166666667
+        }
+      ],
+      "start": 90.93833333333333,
+      "end": 95.42879166666667
+    }
+  ]
+}

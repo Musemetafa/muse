@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-6",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 92.25449999999998,
+  "total_synth_seconds": 194.40425300598145,
+  "total_words": 185,
+  "mix_peak": 0.5218155980110168,
+  "mix_rms": 0.04911426454782486,
+  "peak_rss_mb": 588.875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "These are riddles with answers \u2014 three everyday riddles. Can you solve all three before the answers?",
+          "dur": 5.605083333333333,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 5.605083333333333
+        }
+      ],
+      "start": 0.0,
+      "end": 5.605083333333333
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I hold your money, but I never spend a cent.",
+          "dur": 3.844,
+          "seg": "beat01_part0.wav",
+          "start": 5.955083333333333,
+          "end": 9.799083333333332
+        },
+        {
+          "speak": "Clue two: I fold in half, but I am not paper.",
+          "dur": 2.8204166666666666,
+          "seg": "beat01_part1.wav",
+          "start": 10.049083333333332,
+          "end": 12.869499999999999
+        },
+        {
+          "speak": "Clue three: I live in your pocket, but I never walk. Ten seconds, go.",
+          "dur": 4.256916666666666,
+          "seg": "beat01_part2.wav",
+          "start": 13.119499999999999,
+          "end": 17.376416666666664
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 5.955083333333333,
+      "end": 17.376416666666664
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 17.726416666666665,
+      "end": 27.726416666666665
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A wallet. It holds your money and folds in half.",
+          "dur": 2.7584583333333335,
+          "seg": "beat03_part0.wav",
+          "start": 28.076416666666667,
+          "end": 30.834875
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 28.076416666666667,
+      "end": 32.334875,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two. Clue one: I am soft and white, and you rest your head on me every night.",
+          "dur": 4.669041666666667,
+          "seg": "beat04_part0.wav",
+          "start": 32.684875,
+          "end": 37.35391666666666
+        },
+        {
+          "speak": "Clue two: I never sleep, but I help you sleep.",
+          "dur": 2.7049166666666666,
+          "seg": "beat04_part1.wav",
+          "start": 37.60391666666666,
+          "end": 40.30883333333333
+        },
+        {
+          "speak": "Clue three: squeeze me, and I bounce right back. Ten seconds, go.",
+          "dur": 4.021958333333333,
+          "seg": "beat04_part2.wav",
+          "start": 40.55883333333333,
+          "end": 44.58079166666666
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 32.684875,
+      "end": 44.58079166666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 44.930791666666664,
+      "end": 54.930791666666664
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A pillow. It holds your head while you sleep.",
+          "dur": 2.4162083333333335,
+          "seg": "beat06_part0.wav",
+          "start": 55.280791666666666,
+          "end": 57.697
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 55.280791666666666,
+      "end": 59.197,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: I have steps, but I never walk.",
+          "dur": 5.411208333333334,
+          "seg": "beat07_part0.wav",
+          "start": 59.547000000000004,
+          "end": 64.95820833333333
+        },
+        {
+          "speak": "Clue two: I help you reach the top, but I never climb.",
+          "dur": 3.0822083333333334,
+          "seg": "beat07_part1.wav",
+          "start": 65.20820833333333,
+          "end": 68.29041666666666
+        },
+        {
+          "speak": "Clue three: lean me on a wall, and I stand tall. Ten seconds, go.",
+          "dur": 4.231416666666667,
+          "seg": "beat07_part2.wav",
+          "start": 68.54041666666666,
+          "end": 72.77183333333332
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 59.547000000000004,
+      "end": 72.77183333333332
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 73.12183333333331,
+      "end": 83.12183333333331
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A ladder. It has steps but never walks.",
+          "dur": 2.46375,
+          "seg": "beat09_part0.wav",
+          "start": 83.47183333333331,
+          "end": 85.93558333333331
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 83.47183333333331,
+      "end": 87.43558333333331,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you solve? Drop your score in the comments, and follow for round seven.",
+          "dur": 4.468916666666667,
+          "seg": "beat10_part0.wav",
+          "start": 87.7855833333333,
+          "end": 92.25449999999998
+        }
+      ],
+      "start": 87.7855833333333,
+      "end": 92.25449999999998
+    }
+  ]
+}

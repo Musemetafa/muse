@@ -1,0 +1,1666 @@
+{
+  "id": "twotruths-round-1",
+  "model": "tiny.en",
+  "load_seconds": 2.4069297313690186,
+  "transcribe_seconds": 7.361525535583496,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Two truths and a lie.  In each round, I give you three statements, two are true,  and one is a lie.  Spot the lie before I reveal it.  Statement one, a group of flamingos is called a flamboyance.  Statement two, bananas grow on trees.  Statement three, the moon has moon quakes.  Five seconds, which one is the lie?  Number two is the lie.  A banana plant is a giant herb.  It has no wood, so it is not a tree.  Statement one, there are more trees on earth  than stars in the Milky Way.  Statement two, the great wall can be seen from space  with a naked eye.  Statement three, a day on Mars lasts 24 hours and 37 minutes.  Five seconds, which one is the lie?  Number two is the lie.  The great wall is too narrow to spot  with the naked eye from orbit.  Statement one, sea otters hold hands while they sleep.  Statement two, a lightning bolt is hotter  than the surface of the sun.  Statement three, penguins can fly short distances.  Five seconds, which one is the lie?  Number three is the lie.  Penguins are flightless, their wings are flippers  for swimming.  Statement one, on one far away planet,  scientists think it rains glass.  Statement two, humans use only 10% of their brains.  Statement three, the dot over the letters I and J  is called a tittle.  Five seconds, which one is the lie?  Number two is the lie.  We use virtually every part of the brain,  the 10% claim is a myth.  Statement one, Saturn would float in water.  Statement two, the moon is drifting away from Earth.  Statement three, the sun is the largest star in the universe.  Five seconds, which one is the lie?  Number three is the lie.  The sun is a medium-sized star, far bigger stars exist.  That is your score out of five, which lie fooled you.  Tell me in the comments and follow for round two.",
+  "reference_words": 328,
+  "hypothesis_words": 328,
+  "wer": 0.021341463414634148,
+  "wer_edits": 7,
+  "words": [
+    {
+      "word": " Two",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "word": " truths",
+      "start": 0.18,
+      "end": 0.72
+    },
+    {
+      "word": " and",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "word": " a",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "word": " lie.",
+      "start": 1.12,
+      "end": 1.44
+    },
+    {
+      "word": " In",
+      "start": 1.8,
+      "end": 1.88
+    },
+    {
+      "word": " each",
+      "start": 1.88,
+      "end": 2.16
+    },
+    {
+      "word": " round,",
+      "start": 2.16,
+      "end": 2.36
+    },
+    {
+      "word": " I",
+      "start": 2.5,
+      "end": 2.5
+    },
+    {
+      "word": " give",
+      "start": 2.5,
+      "end": 2.64
+    },
+    {
+      "word": " you",
+      "start": 2.64,
+      "end": 2.86
+    },
+    {
+      "word": " three",
+      "start": 2.86,
+      "end": 3.08
+    },
+    {
+      "word": " statements,",
+      "start": 3.08,
+      "end": 3.52
+    },
+    {
+      "word": " two",
+      "start": 3.84,
+      "end": 4.06
+    },
+    {
+      "word": " are",
+      "start": 4.06,
+      "end": 4.28
+    },
+    {
+      "word": " true,",
+      "start": 4.28,
+      "end": 4.66
+    },
+    {
+      "word": " and",
+      "start": 4.76,
+      "end": 4.98
+    },
+    {
+      "word": " one",
+      "start": 4.98,
+      "end": 5.16
+    },
+    {
+      "word": " is",
+      "start": 5.16,
+      "end": 5.36
+    },
+    {
+      "word": " a",
+      "start": 5.36,
+      "end": 5.54
+    },
+    {
+      "word": " lie.",
+      "start": 5.54,
+      "end": 5.88
+    },
+    {
+      "word": " Spot",
+      "start": 6.56,
+      "end": 6.56
+    },
+    {
+      "word": " the",
+      "start": 6.56,
+      "end": 6.82
+    },
+    {
+      "word": " lie",
+      "start": 6.82,
+      "end": 7.04
+    },
+    {
+      "word": " before",
+      "start": 7.04,
+      "end": 7.4
+    },
+    {
+      "word": " I",
+      "start": 7.4,
+      "end": 7.62
+    },
+    {
+      "word": " reveal",
+      "start": 7.62,
+      "end": 7.8
+    },
+    {
+      "word": " it.",
+      "start": 7.8,
+      "end": 8.34
+    },
+    {
+      "word": " Statement",
+      "start": 8.86,
+      "end": 8.94
+    },
+    {
+      "word": " one,",
+      "start": 8.94,
+      "end": 9.5
+    },
+    {
+      "word": " a",
+      "start": 9.82,
+      "end": 9.9
+    },
+    {
+      "word": " group",
+      "start": 9.9,
+      "end": 10.06
+    },
+    {
+      "word": " of",
+      "start": 10.06,
+      "end": 10.26
+    },
+    {
+      "word": " flamingos",
+      "start": 10.26,
+      "end": 10.78
+    },
+    {
+      "word": " is",
+      "start": 10.78,
+      "end": 11.04
+    },
+    {
+      "word": " called",
+      "start": 11.04,
+      "end": 11.22
+    },
+    {
+      "word": " a",
+      "start": 11.22,
+      "end": 11.42
+    },
+    {
+      "word": " flamboyance.",
+      "start": 11.42,
+      "end": 12.1
+    },
+    {
+      "word": " Statement",
+      "start": 12.82,
+      "end": 12.82
+    },
+    {
+      "word": " two,",
+      "start": 12.82,
+      "end": 13.28
+    },
+    {
+      "word": " bananas",
+      "start": 13.82,
+      "end": 13.82
+    },
+    {
+      "word": " grow",
+      "start": 13.82,
+      "end": 14.14
+    },
+    {
+      "word": " on",
+      "start": 14.14,
+      "end": 14.38
+    },
+    {
+      "word": " trees.",
+      "start": 14.38,
+      "end": 14.72
+    },
+    {
+      "word": " Statement",
+      "start": 15.54,
+      "end": 15.54
+    },
+    {
+      "word": " three,",
+      "start": 15.54,
+      "end": 16.06
+    },
+    {
+      "word": " the",
+      "start": 16.16,
+      "end": 16.28
+    },
+    {
+      "word": " moon",
+      "start": 16.28,
+      "end": 16.5
+    },
+    {
+      "word": " has",
+      "start": 16.5,
+      "end": 16.74
+    },
+    {
+      "word": " moon",
+      "start": 16.74,
+      "end": 16.94
+    },
+    {
+      "word": " quakes.",
+      "start": 16.94,
+      "end": 17.3
+    },
+    {
+      "word": " Five",
+      "start": 17.78,
+      "end": 18.14
+    },
+    {
+      "word": " seconds,",
+      "start": 18.14,
+      "end": 18.5
+    },
+    {
+      "word": " which",
+      "start": 18.68,
+      "end": 18.86
+    },
+    {
+      "word": " one",
+      "start": 18.86,
+      "end": 19.02
+    },
+    {
+      "word": " is",
+      "start": 19.02,
+      "end": 19.18
+    },
+    {
+      "word": " the",
+      "start": 19.18,
+      "end": 19.36
+    },
+    {
+      "word": " lie?",
+      "start": 19.36,
+      "end": 19.76
+    },
+    {
+      "word": " Number",
+      "start": 25.26,
+      "end": 25.74
+    },
+    {
+      "word": " two",
+      "start": 25.74,
+      "end": 26.16
+    },
+    {
+      "word": " is",
+      "start": 26.16,
+      "end": 26.32
+    },
+    {
+      "word": " the",
+      "start": 26.32,
+      "end": 26.5
+    },
+    {
+      "word": " lie.",
+      "start": 26.5,
+      "end": 26.8
+    },
+    {
+      "word": " A",
+      "start": 27.3,
+      "end": 27.44
+    },
+    {
+      "word": " banana",
+      "start": 27.44,
+      "end": 27.78
+    },
+    {
+      "word": " plant",
+      "start": 27.78,
+      "end": 28.06
+    },
+    {
+      "word": " is",
+      "start": 28.06,
+      "end": 28.3
+    },
+    {
+      "word": " a",
+      "start": 28.3,
+      "end": 28.44
+    },
+    {
+      "word": " giant",
+      "start": 28.44,
+      "end": 28.72
+    },
+    {
+      "word": " herb.",
+      "start": 28.72,
+      "end": 29.02
+    },
+    {
+      "word": " It",
+      "start": 29.02,
+      "end": 29.34
+    },
+    {
+      "word": " has",
+      "start": 29.34,
+      "end": 29.62
+    },
+    {
+      "word": " no",
+      "start": 29.62,
+      "end": 29.86
+    },
+    {
+      "word": " wood,",
+      "start": 29.86,
+      "end": 30.22
+    },
+    {
+      "word": " so",
+      "start": 30.34,
+      "end": 30.4
+    },
+    {
+      "word": " it",
+      "start": 30.4,
+      "end": 30.58
+    },
+    {
+      "word": " is",
+      "start": 30.58,
+      "end": 30.7
+    },
+    {
+      "word": " not",
+      "start": 30.7,
+      "end": 30.86
+    },
+    {
+      "word": " a",
+      "start": 30.86,
+      "end": 31.08
+    },
+    {
+      "word": " tree.",
+      "start": 31.08,
+      "end": 31.66
+    },
+    {
+      "word": " Statement",
+      "start": 33.58,
+      "end": 33.64
+    },
+    {
+      "word": " one,",
+      "start": 33.64,
+      "end": 34.2
+    },
+    {
+      "word": " there",
+      "start": 34.52,
+      "end": 34.62
+    },
+    {
+      "word": " are",
+      "start": 34.62,
+      "end": 34.72
+    },
+    {
+      "word": " more",
+      "start": 34.72,
+      "end": 34.96
+    },
+    {
+      "word": " trees",
+      "start": 34.96,
+      "end": 35.22
+    },
+    {
+      "word": " on",
+      "start": 35.22,
+      "end": 35.48
+    },
+    {
+      "word": " earth",
+      "start": 35.48,
+      "end": 35.74
+    },
+    {
+      "word": " than",
+      "start": 35.74,
+      "end": 36.0
+    },
+    {
+      "word": " stars",
+      "start": 36.0,
+      "end": 36.28
+    },
+    {
+      "word": " in",
+      "start": 36.28,
+      "end": 36.5
+    },
+    {
+      "word": " the",
+      "start": 36.5,
+      "end": 36.66
+    },
+    {
+      "word": " Milky",
+      "start": 36.66,
+      "end": 36.78
+    },
+    {
+      "word": " Way.",
+      "start": 36.78,
+      "end": 37.28
+    },
+    {
+      "word": " Statement",
+      "start": 37.8,
+      "end": 37.88
+    },
+    {
+      "word": " two,",
+      "start": 37.88,
+      "end": 38.42
+    },
+    {
+      "word": " the",
+      "start": 38.72,
+      "end": 38.88
+    },
+    {
+      "word": " great",
+      "start": 38.88,
+      "end": 39.14
+    },
+    {
+      "word": " wall",
+      "start": 39.14,
+      "end": 39.4
+    },
+    {
+      "word": " can",
+      "start": 39.4,
+      "end": 39.58
+    },
+    {
+      "word": " be",
+      "start": 39.58,
+      "end": 39.74
+    },
+    {
+      "word": " seen",
+      "start": 39.74,
+      "end": 39.9
+    },
+    {
+      "word": " from",
+      "start": 39.9,
+      "end": 40.22
+    },
+    {
+      "word": " space",
+      "start": 40.22,
+      "end": 40.56
+    },
+    {
+      "word": " with",
+      "start": 40.56,
+      "end": 40.8
+    },
+    {
+      "word": " a",
+      "start": 40.8,
+      "end": 40.92
+    },
+    {
+      "word": " naked",
+      "start": 40.92,
+      "end": 41.14
+    },
+    {
+      "word": " eye.",
+      "start": 41.14,
+      "end": 41.62
+    },
+    {
+      "word": " Statement",
+      "start": 42.14,
+      "end": 42.22
+    },
+    {
+      "word": " three,",
+      "start": 42.22,
+      "end": 42.8
+    },
+    {
+      "word": " a",
+      "start": 43.06,
+      "end": 43.16
+    },
+    {
+      "word": " day",
+      "start": 43.16,
+      "end": 43.32
+    },
+    {
+      "word": " on",
+      "start": 43.32,
+      "end": 43.54
+    },
+    {
+      "word": " Mars",
+      "start": 43.54,
+      "end": 43.82
+    },
+    {
+      "word": " lasts",
+      "start": 43.82,
+      "end": 44.22
+    },
+    {
+      "word": " 24",
+      "start": 44.22,
+      "end": 44.74
+    },
+    {
+      "word": " hours",
+      "start": 44.74,
+      "end": 45.24
+    },
+    {
+      "word": " and",
+      "start": 45.24,
+      "end": 45.5
+    },
+    {
+      "word": " 37",
+      "start": 45.5,
+      "end": 45.86
+    },
+    {
+      "word": " minutes.",
+      "start": 45.86,
+      "end": 46.36
+    },
+    {
+      "word": " Five",
+      "start": 46.92,
+      "end": 47.26
+    },
+    {
+      "word": " seconds,",
+      "start": 47.26,
+      "end": 47.68
+    },
+    {
+      "word": " which",
+      "start": 47.94,
+      "end": 48.1
+    },
+    {
+      "word": " one",
+      "start": 48.1,
+      "end": 48.28
+    },
+    {
+      "word": " is",
+      "start": 48.28,
+      "end": 48.44
+    },
+    {
+      "word": " the",
+      "start": 48.44,
+      "end": 48.6
+    },
+    {
+      "word": " lie?",
+      "start": 48.6,
+      "end": 49.1
+    },
+    {
+      "word": " Number",
+      "start": 54.58,
+      "end": 54.98
+    },
+    {
+      "word": " two",
+      "start": 54.98,
+      "end": 55.54
+    },
+    {
+      "word": " is",
+      "start": 55.54,
+      "end": 55.74
+    },
+    {
+      "word": " the",
+      "start": 55.74,
+      "end": 55.92
+    },
+    {
+      "word": " lie.",
+      "start": 55.92,
+      "end": 56.24
+    },
+    {
+      "word": " The",
+      "start": 56.24,
+      "end": 56.8
+    },
+    {
+      "word": " great",
+      "start": 56.8,
+      "end": 57.12
+    },
+    {
+      "word": " wall",
+      "start": 57.12,
+      "end": 57.38
+    },
+    {
+      "word": " is",
+      "start": 57.38,
+      "end": 57.62
+    },
+    {
+      "word": " too",
+      "start": 57.62,
+      "end": 57.86
+    },
+    {
+      "word": " narrow",
+      "start": 57.86,
+      "end": 58.08
+    },
+    {
+      "word": " to",
+      "start": 58.08,
+      "end": 58.38
+    },
+    {
+      "word": " spot",
+      "start": 58.38,
+      "end": 58.66
+    },
+    {
+      "word": " with",
+      "start": 58.66,
+      "end": 58.9
+    },
+    {
+      "word": " the",
+      "start": 58.9,
+      "end": 59.04
+    },
+    {
+      "word": " naked",
+      "start": 59.04,
+      "end": 59.18
+    },
+    {
+      "word": " eye",
+      "start": 59.18,
+      "end": 59.52
+    },
+    {
+      "word": " from",
+      "start": 59.52,
+      "end": 59.72
+    },
+    {
+      "word": " orbit.",
+      "start": 59.72,
+      "end": 60.6
+    },
+    {
+      "word": " Statement",
+      "start": 62.22,
+      "end": 62.42
+    },
+    {
+      "word": " one,",
+      "start": 62.42,
+      "end": 62.98
+    },
+    {
+      "word": " sea",
+      "start": 63.24,
+      "end": 63.48
+    },
+    {
+      "word": " otters",
+      "start": 63.48,
+      "end": 63.78
+    },
+    {
+      "word": " hold",
+      "start": 63.78,
+      "end": 64.06
+    },
+    {
+      "word": " hands",
+      "start": 64.06,
+      "end": 64.34
+    },
+    {
+      "word": " while",
+      "start": 64.34,
+      "end": 64.52
+    },
+    {
+      "word": " they",
+      "start": 64.52,
+      "end": 64.74
+    },
+    {
+      "word": " sleep.",
+      "start": 64.74,
+      "end": 65.02
+    },
+    {
+      "word": " Statement",
+      "start": 65.64,
+      "end": 65.74
+    },
+    {
+      "word": " two,",
+      "start": 65.74,
+      "end": 66.28
+    },
+    {
+      "word": " a",
+      "start": 66.66,
+      "end": 66.78
+    },
+    {
+      "word": " lightning",
+      "start": 66.78,
+      "end": 67.04
+    },
+    {
+      "word": " bolt",
+      "start": 67.04,
+      "end": 67.38
+    },
+    {
+      "word": " is",
+      "start": 67.38,
+      "end": 67.72
+    },
+    {
+      "word": " hotter",
+      "start": 67.72,
+      "end": 67.94
+    },
+    {
+      "word": " than",
+      "start": 67.94,
+      "end": 68.22
+    },
+    {
+      "word": " the",
+      "start": 68.22,
+      "end": 68.48
+    },
+    {
+      "word": " surface",
+      "start": 68.48,
+      "end": 68.54
+    },
+    {
+      "word": " of",
+      "start": 68.54,
+      "end": 68.84
+    },
+    {
+      "word": " the",
+      "start": 68.84,
+      "end": 69.02
+    },
+    {
+      "word": " sun.",
+      "start": 69.02,
+      "end": 69.3
+    },
+    {
+      "word": " Statement",
+      "start": 70.02,
+      "end": 70.02
+    },
+    {
+      "word": " three,",
+      "start": 70.02,
+      "end": 70.54
+    },
+    {
+      "word": " penguins",
+      "start": 70.88,
+      "end": 71.12
+    },
+    {
+      "word": " can",
+      "start": 71.12,
+      "end": 71.44
+    },
+    {
+      "word": " fly",
+      "start": 71.44,
+      "end": 71.6
+    },
+    {
+      "word": " short",
+      "start": 71.6,
+      "end": 71.94
+    },
+    {
+      "word": " distances.",
+      "start": 71.94,
+      "end": 72.48
+    },
+    {
+      "word": " Five",
+      "start": 73.1,
+      "end": 73.42
+    },
+    {
+      "word": " seconds,",
+      "start": 73.42,
+      "end": 73.78
+    },
+    {
+      "word": " which",
+      "start": 74.02,
+      "end": 74.14
+    },
+    {
+      "word": " one",
+      "start": 74.14,
+      "end": 74.32
+    },
+    {
+      "word": " is",
+      "start": 74.32,
+      "end": 74.48
+    },
+    {
+      "word": " the",
+      "start": 74.48,
+      "end": 74.64
+    },
+    {
+      "word": " lie?",
+      "start": 74.64,
+      "end": 75.04
+    },
+    {
+      "word": " Number",
+      "start": 80.66,
+      "end": 81.06
+    },
+    {
+      "word": " three",
+      "start": 81.06,
+      "end": 81.38
+    },
+    {
+      "word": " is",
+      "start": 81.38,
+      "end": 81.56
+    },
+    {
+      "word": " the",
+      "start": 81.56,
+      "end": 81.76
+    },
+    {
+      "word": " lie.",
+      "start": 81.76,
+      "end": 82.12
+    },
+    {
+      "word": " Penguins",
+      "start": 82.78,
+      "end": 82.78
+    },
+    {
+      "word": " are",
+      "start": 82.78,
+      "end": 83.08
+    },
+    {
+      "word": " flightless,",
+      "start": 83.08,
+      "end": 83.6
+    },
+    {
+      "word": " their",
+      "start": 83.98,
+      "end": 84.1
+    },
+    {
+      "word": " wings",
+      "start": 84.1,
+      "end": 84.34
+    },
+    {
+      "word": " are",
+      "start": 84.34,
+      "end": 84.62
+    },
+    {
+      "word": " flippers",
+      "start": 84.62,
+      "end": 84.88
+    },
+    {
+      "word": " for",
+      "start": 84.88,
+      "end": 85.16
+    },
+    {
+      "word": " swimming.",
+      "start": 85.16,
+      "end": 85.84
+    },
+    {
+      "word": " Statement",
+      "start": 87.72,
+      "end": 87.92
+    },
+    {
+      "word": " one,",
+      "start": 87.92,
+      "end": 88.48
+    },
+    {
+      "word": " on",
+      "start": 88.82,
+      "end": 88.92
+    },
+    {
+      "word": " one",
+      "start": 88.92,
+      "end": 89.24
+    },
+    {
+      "word": " far",
+      "start": 89.24,
+      "end": 89.44
+    },
+    {
+      "word": " away",
+      "start": 89.44,
+      "end": 89.74
+    },
+    {
+      "word": " planet,",
+      "start": 89.74,
+      "end": 90.18
+    },
+    {
+      "word": " scientists",
+      "start": 90.58,
+      "end": 90.82
+    },
+    {
+      "word": " think",
+      "start": 90.82,
+      "end": 91.12
+    },
+    {
+      "word": " it",
+      "start": 91.12,
+      "end": 91.5
+    },
+    {
+      "word": " rains",
+      "start": 91.5,
+      "end": 91.52
+    },
+    {
+      "word": " glass.",
+      "start": 91.52,
+      "end": 92.1
+    },
+    {
+      "word": " Statement",
+      "start": 92.8,
+      "end": 92.8
+    },
+    {
+      "word": " two,",
+      "start": 92.8,
+      "end": 93.36
+    },
+    {
+      "word": " humans",
+      "start": 93.62,
+      "end": 93.86
+    },
+    {
+      "word": " use",
+      "start": 93.86,
+      "end": 94.26
+    },
+    {
+      "word": " only",
+      "start": 94.26,
+      "end": 94.52
+    },
+    {
+      "word": " 10",
+      "start": 94.52,
+      "end": 94.92
+    },
+    {
+      "word": "%",
+      "start": 94.92,
+      "end": 95.14
+    },
+    {
+      "word": " of",
+      "start": 95.14,
+      "end": 95.22
+    },
+    {
+      "word": " their",
+      "start": 95.22,
+      "end": 95.4
+    },
+    {
+      "word": " brains.",
+      "start": 95.4,
+      "end": 95.8
+    },
+    {
+      "word": " Statement",
+      "start": 96.52,
+      "end": 96.62
+    },
+    {
+      "word": " three,",
+      "start": 96.62,
+      "end": 97.16
+    },
+    {
+      "word": " the",
+      "start": 97.36,
+      "end": 97.54
+    },
+    {
+      "word": " dot",
+      "start": 97.54,
+      "end": 97.76
+    },
+    {
+      "word": " over",
+      "start": 97.76,
+      "end": 97.96
+    },
+    {
+      "word": " the",
+      "start": 97.96,
+      "end": 98.36
+    },
+    {
+      "word": " letters",
+      "start": 98.36,
+      "end": 98.36
+    },
+    {
+      "word": " I",
+      "start": 98.36,
+      "end": 98.72
+    },
+    {
+      "word": " and",
+      "start": 98.72,
+      "end": 98.96
+    },
+    {
+      "word": " J",
+      "start": 98.96,
+      "end": 99.16
+    },
+    {
+      "word": " is",
+      "start": 99.16,
+      "end": 99.44
+    },
+    {
+      "word": " called",
+      "start": 99.44,
+      "end": 99.68
+    },
+    {
+      "word": " a",
+      "start": 99.68,
+      "end": 99.84
+    },
+    {
+      "word": " tittle.",
+      "start": 99.84,
+      "end": 100.04
+    },
+    {
+      "word": " Five",
+      "start": 100.66,
+      "end": 100.98
+    },
+    {
+      "word": " seconds,",
+      "start": 100.98,
+      "end": 101.38
+    },
+    {
+      "word": " which",
+      "start": 101.62,
+      "end": 101.8
+    },
+    {
+      "word": " one",
+      "start": 101.8,
+      "end": 101.98
+    },
+    {
+      "word": " is",
+      "start": 101.98,
+      "end": 102.16
+    },
+    {
+      "word": " the",
+      "start": 102.16,
+      "end": 102.32
+    },
+    {
+      "word": " lie?",
+      "start": 102.32,
+      "end": 102.72
+    },
+    {
+      "word": " Number",
+      "start": 108.34,
+      "end": 108.7
+    },
+    {
+      "word": " two",
+      "start": 108.7,
+      "end": 109.22
+    },
+    {
+      "word": " is",
+      "start": 109.22,
+      "end": 109.42
+    },
+    {
+      "word": " the",
+      "start": 109.42,
+      "end": 109.62
+    },
+    {
+      "word": " lie.",
+      "start": 109.62,
+      "end": 109.94
+    },
+    {
+      "word": " We",
+      "start": 110.3,
+      "end": 110.42
+    },
+    {
+      "word": " use",
+      "start": 110.42,
+      "end": 110.66
+    },
+    {
+      "word": " virtually",
+      "start": 110.66,
+      "end": 111.1
+    },
+    {
+      "word": " every",
+      "start": 111.1,
+      "end": 111.54
+    },
+    {
+      "word": " part",
+      "start": 111.54,
+      "end": 111.72
+    },
+    {
+      "word": " of",
+      "start": 111.72,
+      "end": 111.88
+    },
+    {
+      "word": " the",
+      "start": 111.88,
+      "end": 112.02
+    },
+    {
+      "word": " brain,",
+      "start": 112.02,
+      "end": 112.34
+    },
+    {
+      "word": " the",
+      "start": 112.68,
+      "end": 112.82
+    },
+    {
+      "word": " 10",
+      "start": 112.82,
+      "end": 113.08
+    },
+    {
+      "word": "%",
+      "start": 113.08,
+      "end": 113.44
+    },
+    {
+      "word": " claim",
+      "start": 113.44,
+      "end": 113.64
+    },
+    {
+      "word": " is",
+      "start": 113.64,
+      "end": 113.88
+    },
+    {
+      "word": " a",
+      "start": 113.88,
+      "end": 114.0
+    },
+    {
+      "word": " myth.",
+      "start": 114.0,
+      "end": 114.3
+    },
+    {
+      "word": " Statement",
+      "start": 115.86,
+      "end": 116.42
+    },
+    {
+      "word": " one,",
+      "start": 116.42,
+      "end": 116.96
+    },
+    {
+      "word": " Saturn",
+      "start": 117.28,
+      "end": 117.48
+    },
+    {
+      "word": " would",
+      "start": 117.48,
+      "end": 117.78
+    },
+    {
+      "word": " float",
+      "start": 117.78,
+      "end": 117.96
+    },
+    {
+      "word": " in",
+      "start": 117.96,
+      "end": 118.18
+    },
+    {
+      "word": " water.",
+      "start": 118.18,
+      "end": 118.6
+    },
+    {
+      "word": " Statement",
+      "start": 119.2,
+      "end": 119.28
+    },
+    {
+      "word": " two,",
+      "start": 119.28,
+      "end": 119.76
+    },
+    {
+      "word": " the",
+      "start": 120.06,
+      "end": 120.18
+    },
+    {
+      "word": " moon",
+      "start": 120.18,
+      "end": 120.36
+    },
+    {
+      "word": " is",
+      "start": 120.36,
+      "end": 120.64
+    },
+    {
+      "word": " drifting",
+      "start": 120.64,
+      "end": 120.9
+    },
+    {
+      "word": " away",
+      "start": 120.9,
+      "end": 121.2
+    },
+    {
+      "word": " from",
+      "start": 121.2,
+      "end": 121.42
+    },
+    {
+      "word": " Earth.",
+      "start": 121.42,
+      "end": 121.76
+    },
+    {
+      "word": " Statement",
+      "start": 122.32,
+      "end": 122.36
+    },
+    {
+      "word": " three,",
+      "start": 122.36,
+      "end": 122.94
+    },
+    {
+      "word": " the",
+      "start": 123.1,
+      "end": 123.32
+    },
+    {
+      "word": " sun",
+      "start": 123.32,
+      "end": 123.56
+    },
+    {
+      "word": " is",
+      "start": 123.56,
+      "end": 123.76
+    },
+    {
+      "word": " the",
+      "start": 123.76,
+      "end": 124.06
+    },
+    {
+      "word": " largest",
+      "start": 124.06,
+      "end": 124.34
+    },
+    {
+      "word": " star",
+      "start": 124.34,
+      "end": 124.7
+    },
+    {
+      "word": " in",
+      "start": 124.7,
+      "end": 124.86
+    },
+    {
+      "word": " the",
+      "start": 124.86,
+      "end": 125.1
+    },
+    {
+      "word": " universe.",
+      "start": 125.1,
+      "end": 125.42
+    },
+    {
+      "word": " Five",
+      "start": 125.96,
+      "end": 126.3
+    },
+    {
+      "word": " seconds,",
+      "start": 126.3,
+      "end": 126.68
+    },
+    {
+      "word": " which",
+      "start": 126.94,
+      "end": 127.08
+    },
+    {
+      "word": " one",
+      "start": 127.08,
+      "end": 127.28
+    },
+    {
+      "word": " is",
+      "start": 127.28,
+      "end": 127.48
+    },
+    {
+      "word": " the",
+      "start": 127.48,
+      "end": 127.68
+    },
+    {
+      "word": " lie?",
+      "start": 127.68,
+      "end": 128.24
+    },
+    {
+      "word": " Number",
+      "start": 133.6,
+      "end": 134.02
+    },
+    {
+      "word": " three",
+      "start": 134.02,
+      "end": 134.4
+    },
+    {
+      "word": " is",
+      "start": 134.4,
+      "end": 134.58
+    },
+    {
+      "word": " the",
+      "start": 134.58,
+      "end": 134.74
+    },
+    {
+      "word": " lie.",
+      "start": 134.74,
+      "end": 135.08
+    },
+    {
+      "word": " The",
+      "start": 135.54,
+      "end": 135.62
+    },
+    {
+      "word": " sun",
+      "start": 135.62,
+      "end": 135.88
+    },
+    {
+      "word": " is",
+      "start": 135.88,
+      "end": 136.14
+    },
+    {
+      "word": " a",
+      "start": 136.14,
+      "end": 136.24
+    },
+    {
+      "word": " medium",
+      "start": 136.24,
+      "end": 136.48
+    },
+    {
+      "word": "-sized",
+      "start": 136.48,
+      "end": 136.94
+    },
+    {
+      "word": " star,",
+      "start": 136.94,
+      "end": 137.44
+    },
+    {
+      "word": " far",
+      "start": 137.72,
+      "end": 138.0
+    },
+    {
+      "word": " bigger",
+      "start": 138.0,
+      "end": 138.3
+    },
+    {
+      "word": " stars",
+      "start": 138.3,
+      "end": 138.66
+    },
+    {
+      "word": " exist.",
+      "start": 138.66,
+      "end": 139.3
+    },
+    {
+      "word": " That",
+      "start": 141.06,
+      "end": 141.38
+    },
+    {
+      "word": " is",
+      "start": 141.38,
+      "end": 141.54
+    },
+    {
+      "word": " your",
+      "start": 141.54,
+      "end": 141.8
+    },
+    {
+      "word": " score",
+      "start": 141.8,
+      "end": 142.02
+    },
+    {
+      "word": " out",
+      "start": 142.02,
+      "end": 142.2
+    },
+    {
+      "word": " of",
+      "start": 142.2,
+      "end": 142.34
+    },
+    {
+      "word": " five,",
+      "start": 142.34,
+      "end": 142.7
+    },
+    {
+      "word": " which",
+      "start": 143.0,
+      "end": 143.22
+    },
+    {
+      "word": " lie",
+      "start": 143.22,
+      "end": 143.5
+    },
+    {
+      "word": " fooled",
+      "start": 143.5,
+      "end": 143.72
+    },
+    {
+      "word": " you.",
+      "start": 143.72,
+      "end": 144.14
+    },
+    {
+      "word": " Tell",
+      "start": 144.14,
+      "end": 144.52
+    },
+    {
+      "word": " me",
+      "start": 144.52,
+      "end": 144.66
+    },
+    {
+      "word": " in",
+      "start": 144.66,
+      "end": 144.74
+    },
+    {
+      "word": " the",
+      "start": 144.74,
+      "end": 144.94
+    },
+    {
+      "word": " comments",
+      "start": 144.94,
+      "end": 145.22
+    },
+    {
+      "word": " and",
+      "start": 145.22,
+      "end": 145.6
+    },
+    {
+      "word": " follow",
+      "start": 145.6,
+      "end": 145.88
+    },
+    {
+      "word": " for",
+      "start": 145.88,
+      "end": 146.12
+    },
+    {
+      "word": " round",
+      "start": 146.12,
+      "end": 146.32
+    },
+    {
+      "word": " two.",
+      "start": 146.32,
+      "end": 146.54
+    }
+  ],
+  "peak_rss_mb": 307.3203125
+}

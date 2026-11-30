@@ -1,0 +1,786 @@
+{
+  "id": "trivia-quiz-round-4-geography",
+  "model": "tiny.en",
+  "load_seconds": 4.6934850215911865,
+  "transcribe_seconds": 6.31621789932251,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "This is a geography quiz, five geography questions.  Can you answer all five?  Question one, and this one is a warmup.  What is the largest country in the world?  Russia, it covers about 6.6 million square miles.  Question two, what U.S. state is the Grand Canyon Inn?  Arizona, the Grand Canyon sits in northern Arizona.  Question three, and this one catches almost everyone.  What is the capital of Canada?  Ottawa, not Toronto, Ottawa is Canada's capital.  Question four, and this one catches almost everyone.  What is the longest river in the United States?  The Missouri River, it beats the Mississippi by a hair.  Question five, the last one, and the hardest.  What is the driest place on earth?  The Atacama Desert, some parts have not seen rain for centuries.  That is your score out of five.  Did the river question catch you?  Tell me in the comments and follow for round five.",
+  "reference_words": 155,
+  "hypothesis_words": 154,
+  "wer": 0.05161290322580645,
+  "wer_edits": 8,
+  "words": [
+    {
+      "word": " This",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": " is",
+      "start": 0.28,
+      "end": 0.48
+    },
+    {
+      "word": " a",
+      "start": 0.48,
+      "end": 0.6
+    },
+    {
+      "word": " geography",
+      "start": 0.6,
+      "end": 0.94
+    },
+    {
+      "word": " quiz,",
+      "start": 0.94,
+      "end": 1.44
+    },
+    {
+      "word": " five",
+      "start": 1.76,
+      "end": 2.02
+    },
+    {
+      "word": " geography",
+      "start": 2.02,
+      "end": 2.48
+    },
+    {
+      "word": " questions.",
+      "start": 2.48,
+      "end": 3.06
+    },
+    {
+      "word": " Can",
+      "start": 3.52,
+      "end": 3.68
+    },
+    {
+      "word": " you",
+      "start": 3.68,
+      "end": 3.92
+    },
+    {
+      "word": " answer",
+      "start": 3.92,
+      "end": 4.12
+    },
+    {
+      "word": " all",
+      "start": 4.12,
+      "end": 4.5
+    },
+    {
+      "word": " five?",
+      "start": 4.5,
+      "end": 5.04
+    },
+    {
+      "word": " Question",
+      "start": 5.6,
+      "end": 5.72
+    },
+    {
+      "word": " one,",
+      "start": 5.72,
+      "end": 6.2
+    },
+    {
+      "word": " and",
+      "start": 6.3,
+      "end": 6.52
+    },
+    {
+      "word": " this",
+      "start": 6.52,
+      "end": 6.74
+    },
+    {
+      "word": " one",
+      "start": 6.74,
+      "end": 6.92
+    },
+    {
+      "word": " is",
+      "start": 6.92,
+      "end": 7.16
+    },
+    {
+      "word": " a",
+      "start": 7.16,
+      "end": 7.3
+    },
+    {
+      "word": " warmup.",
+      "start": 7.3,
+      "end": 7.74
+    },
+    {
+      "word": " What",
+      "start": 8.1,
+      "end": 8.22
+    },
+    {
+      "word": " is",
+      "start": 8.22,
+      "end": 8.38
+    },
+    {
+      "word": " the",
+      "start": 8.38,
+      "end": 8.66
+    },
+    {
+      "word": " largest",
+      "start": 8.66,
+      "end": 8.92
+    },
+    {
+      "word": " country",
+      "start": 8.92,
+      "end": 9.36
+    },
+    {
+      "word": " in",
+      "start": 9.36,
+      "end": 9.52
+    },
+    {
+      "word": " the",
+      "start": 9.52,
+      "end": 9.62
+    },
+    {
+      "word": " world?",
+      "start": 9.62,
+      "end": 10.18
+    },
+    {
+      "word": " Russia,",
+      "start": 15.68,
+      "end": 16.1
+    },
+    {
+      "word": " it",
+      "start": 16.54,
+      "end": 16.68
+    },
+    {
+      "word": " covers",
+      "start": 16.68,
+      "end": 16.86
+    },
+    {
+      "word": " about",
+      "start": 16.86,
+      "end": 17.3
+    },
+    {
+      "word": " 6",
+      "start": 17.3,
+      "end": 17.6
+    },
+    {
+      "word": ".6",
+      "start": 17.6,
+      "end": 18.1
+    },
+    {
+      "word": " million",
+      "start": 18.1,
+      "end": 18.44
+    },
+    {
+      "word": " square",
+      "start": 18.44,
+      "end": 18.74
+    },
+    {
+      "word": " miles.",
+      "start": 18.74,
+      "end": 19.4
+    },
+    {
+      "word": " Question",
+      "start": 21.46,
+      "end": 21.6
+    },
+    {
+      "word": " two,",
+      "start": 21.6,
+      "end": 22.06
+    },
+    {
+      "word": " what",
+      "start": 22.38,
+      "end": 22.6
+    },
+    {
+      "word": " U",
+      "start": 22.6,
+      "end": 22.72
+    },
+    {
+      "word": ".S.",
+      "start": 22.72,
+      "end": 22.94
+    },
+    {
+      "word": " state",
+      "start": 22.98,
+      "end": 23.18
+    },
+    {
+      "word": " is",
+      "start": 23.18,
+      "end": 23.38
+    },
+    {
+      "word": " the",
+      "start": 23.38,
+      "end": 23.54
+    },
+    {
+      "word": " Grand",
+      "start": 23.54,
+      "end": 23.8
+    },
+    {
+      "word": " Canyon",
+      "start": 23.8,
+      "end": 24.12
+    },
+    {
+      "word": " Inn?",
+      "start": 24.12,
+      "end": 24.58
+    },
+    {
+      "word": " Arizona,",
+      "start": 30.16,
+      "end": 30.8
+    },
+    {
+      "word": " the",
+      "start": 31.3,
+      "end": 31.48
+    },
+    {
+      "word": " Grand",
+      "start": 31.48,
+      "end": 31.8
+    },
+    {
+      "word": " Canyon",
+      "start": 31.8,
+      "end": 32.2
+    },
+    {
+      "word": " sits",
+      "start": 32.2,
+      "end": 32.54
+    },
+    {
+      "word": " in",
+      "start": 32.54,
+      "end": 32.86
+    },
+    {
+      "word": " northern",
+      "start": 32.86,
+      "end": 33.02
+    },
+    {
+      "word": " Arizona.",
+      "start": 33.02,
+      "end": 33.86
+    },
+    {
+      "word": " Question",
+      "start": 35.88,
+      "end": 36.0
+    },
+    {
+      "word": " three,",
+      "start": 36.0,
+      "end": 36.6
+    },
+    {
+      "word": " and",
+      "start": 36.78,
+      "end": 36.9
+    },
+    {
+      "word": " this",
+      "start": 36.9,
+      "end": 37.1
+    },
+    {
+      "word": " one",
+      "start": 37.1,
+      "end": 37.34
+    },
+    {
+      "word": " catches",
+      "start": 37.34,
+      "end": 37.66
+    },
+    {
+      "word": " almost",
+      "start": 37.66,
+      "end": 38.26
+    },
+    {
+      "word": " everyone.",
+      "start": 38.26,
+      "end": 38.74
+    },
+    {
+      "word": " What",
+      "start": 39.18,
+      "end": 39.32
+    },
+    {
+      "word": " is",
+      "start": 39.32,
+      "end": 39.48
+    },
+    {
+      "word": " the",
+      "start": 39.48,
+      "end": 39.72
+    },
+    {
+      "word": " capital",
+      "start": 39.72,
+      "end": 39.86
+    },
+    {
+      "word": " of",
+      "start": 39.86,
+      "end": 41.02
+    },
+    {
+      "word": " Canada?",
+      "start": 41.02,
+      "end": 41.02
+    },
+    {
+      "word": " Ottawa,",
+      "start": 46.24,
+      "end": 46.74
+    },
+    {
+      "word": " not",
+      "start": 47.18,
+      "end": 47.4
+    },
+    {
+      "word": " Toronto,",
+      "start": 47.4,
+      "end": 47.86
+    },
+    {
+      "word": " Ottawa",
+      "start": 48.5,
+      "end": 48.52
+    },
+    {
+      "word": " is",
+      "start": 48.52,
+      "end": 49.06
+    },
+    {
+      "word": " Canada's",
+      "start": 49.06,
+      "end": 50.42
+    },
+    {
+      "word": " capital.",
+      "start": 50.42,
+      "end": 50.42
+    },
+    {
+      "word": " Question",
+      "start": 51.92,
+      "end": 52.06
+    },
+    {
+      "word": " four,",
+      "start": 52.06,
+      "end": 52.62
+    },
+    {
+      "word": " and",
+      "start": 52.84,
+      "end": 52.98
+    },
+    {
+      "word": " this",
+      "start": 52.98,
+      "end": 53.16
+    },
+    {
+      "word": " one",
+      "start": 53.16,
+      "end": 53.4
+    },
+    {
+      "word": " catches",
+      "start": 53.4,
+      "end": 53.72
+    },
+    {
+      "word": " almost",
+      "start": 53.72,
+      "end": 54.32
+    },
+    {
+      "word": " everyone.",
+      "start": 54.32,
+      "end": 54.86
+    },
+    {
+      "word": " What",
+      "start": 55.16,
+      "end": 55.46
+    },
+    {
+      "word": " is",
+      "start": 55.46,
+      "end": 55.62
+    },
+    {
+      "word": " the",
+      "start": 55.62,
+      "end": 55.92
+    },
+    {
+      "word": " longest",
+      "start": 55.92,
+      "end": 56.16
+    },
+    {
+      "word": " river",
+      "start": 56.16,
+      "end": 56.46
+    },
+    {
+      "word": " in",
+      "start": 56.46,
+      "end": 56.62
+    },
+    {
+      "word": " the",
+      "start": 56.62,
+      "end": 56.74
+    },
+    {
+      "word": " United",
+      "start": 56.74,
+      "end": 56.98
+    },
+    {
+      "word": " States?",
+      "start": 56.98,
+      "end": 57.46
+    },
+    {
+      "word": " The",
+      "start": 62.98,
+      "end": 63.54
+    },
+    {
+      "word": " Missouri",
+      "start": 63.54,
+      "end": 63.86
+    },
+    {
+      "word": " River,",
+      "start": 63.86,
+      "end": 64.3
+    },
+    {
+      "word": " it",
+      "start": 64.66,
+      "end": 64.82
+    },
+    {
+      "word": " beats",
+      "start": 64.82,
+      "end": 65.06
+    },
+    {
+      "word": " the",
+      "start": 65.06,
+      "end": 65.54
+    },
+    {
+      "word": " Mississippi",
+      "start": 65.54,
+      "end": 65.56
+    },
+    {
+      "word": " by",
+      "start": 65.56,
+      "end": 65.92
+    },
+    {
+      "word": " a",
+      "start": 65.92,
+      "end": 66.94
+    },
+    {
+      "word": " hair.",
+      "start": 66.94,
+      "end": 66.94
+    },
+    {
+      "word": " Question",
+      "start": 68.52,
+      "end": 68.54
+    },
+    {
+      "word": " five,",
+      "start": 68.54,
+      "end": 69.2
+    },
+    {
+      "word": " the",
+      "start": 69.28,
+      "end": 69.44
+    },
+    {
+      "word": " last",
+      "start": 69.44,
+      "end": 69.72
+    },
+    {
+      "word": " one,",
+      "start": 69.72,
+      "end": 69.98
+    },
+    {
+      "word": " and",
+      "start": 70.14,
+      "end": 70.14
+    },
+    {
+      "word": " the",
+      "start": 70.14,
+      "end": 70.34
+    },
+    {
+      "word": " hardest.",
+      "start": 70.34,
+      "end": 70.66
+    },
+    {
+      "word": " What",
+      "start": 71.2,
+      "end": 71.3
+    },
+    {
+      "word": " is",
+      "start": 71.3,
+      "end": 71.46
+    },
+    {
+      "word": " the",
+      "start": 71.46,
+      "end": 71.66
+    },
+    {
+      "word": " driest",
+      "start": 71.66,
+      "end": 72.0
+    },
+    {
+      "word": " place",
+      "start": 72.0,
+      "end": 72.32
+    },
+    {
+      "word": " on",
+      "start": 72.32,
+      "end": 72.5
+    },
+    {
+      "word": " earth?",
+      "start": 72.5,
+      "end": 73.58
+    },
+    {
+      "word": " The",
+      "start": 78.36,
+      "end": 78.76
+    },
+    {
+      "word": " Atacama",
+      "start": 78.76,
+      "end": 79.3
+    },
+    {
+      "word": " Desert,",
+      "start": 79.3,
+      "end": 79.68
+    },
+    {
+      "word": " some",
+      "start": 80.2,
+      "end": 80.48
+    },
+    {
+      "word": " parts",
+      "start": 80.48,
+      "end": 80.72
+    },
+    {
+      "word": " have",
+      "start": 80.72,
+      "end": 80.92
+    },
+    {
+      "word": " not",
+      "start": 80.92,
+      "end": 81.14
+    },
+    {
+      "word": " seen",
+      "start": 81.14,
+      "end": 81.34
+    },
+    {
+      "word": " rain",
+      "start": 81.34,
+      "end": 81.62
+    },
+    {
+      "word": " for",
+      "start": 81.62,
+      "end": 81.84
+    },
+    {
+      "word": " centuries.",
+      "start": 81.84,
+      "end": 82.32
+    },
+    {
+      "word": " That",
+      "start": 84.42,
+      "end": 84.62
+    },
+    {
+      "word": " is",
+      "start": 84.62,
+      "end": 84.78
+    },
+    {
+      "word": " your",
+      "start": 84.78,
+      "end": 85.04
+    },
+    {
+      "word": " score",
+      "start": 85.04,
+      "end": 85.3
+    },
+    {
+      "word": " out",
+      "start": 85.3,
+      "end": 85.5
+    },
+    {
+      "word": " of",
+      "start": 85.5,
+      "end": 85.64
+    },
+    {
+      "word": " five.",
+      "start": 85.64,
+      "end": 86.0
+    },
+    {
+      "word": " Did",
+      "start": 86.3,
+      "end": 86.42
+    },
+    {
+      "word": " the",
+      "start": 86.42,
+      "end": 86.62
+    },
+    {
+      "word": " river",
+      "start": 86.62,
+      "end": 86.78
+    },
+    {
+      "word": " question",
+      "start": 86.78,
+      "end": 87.24
+    },
+    {
+      "word": " catch",
+      "start": 87.24,
+      "end": 87.56
+    },
+    {
+      "word": " you?",
+      "start": 87.56,
+      "end": 87.98
+    },
+    {
+      "word": " Tell",
+      "start": 87.98,
+      "end": 88.34
+    },
+    {
+      "word": " me",
+      "start": 88.34,
+      "end": 88.5
+    },
+    {
+      "word": " in",
+      "start": 88.5,
+      "end": 88.58
+    },
+    {
+      "word": " the",
+      "start": 88.58,
+      "end": 88.78
+    },
+    {
+      "word": " comments",
+      "start": 88.78,
+      "end": 89.06
+    },
+    {
+      "word": " and",
+      "start": 89.06,
+      "end": 89.5
+    },
+    {
+      "word": " follow",
+      "start": 89.5,
+      "end": 89.78
+    },
+    {
+      "word": " for",
+      "start": 89.78,
+      "end": 90.04
+    },
+    {
+      "word": " round",
+      "start": 90.04,
+      "end": 90.26
+    },
+    {
+      "word": " five.",
+      "start": 90.26,
+      "end": 90.66
+    }
+  ],
+  "peak_rss_mb": 300.26171875
+}

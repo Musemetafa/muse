@@ -1,0 +1,1041 @@
+{
+  "id": "trivia-quiz-round-2",
+  "model": "tiny.en",
+  "load_seconds": 1.9695472717285156,
+  "transcribe_seconds": 4.846465110778809,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Five questions. One of them catches almost everyone, most people answer it wrong.  See how many you can get right and drop your score in the comments when you are done.  Question one, and this one is a warm-up, which animal is the largest land animal in the world.  The African elephant, a big male, can weigh up to seven tons.  Question two, one planet in our solar system does not spin like the others, which planet spins on its side.  Uranus, it is tilted 98 degrees, so it rolls around the sun on its side.  Question three, Africa's highest peak. Do you know its name? What is the tallest mountain in Africa?  Mount Kilimanjaro in Tanzania, it stands nearly 6,000 meters tall.  Question four, and this one catches almost everyone. What is the largest desert in the world?  The Antarctic desert, not the Sahara, a desert means dry, not hot.  Question five, the last one, and the hardest. How many hearts does an octopus have?  Three, two pump blood to the gills, and one pumps it around the body.  That is your score out of five. Did the desert question catch you? Tell me in the comments and follow for round three.",
+  "reference_words": 206,
+  "hypothesis_words": 205,
+  "wer": 0.019417475728155338,
+  "wer_edits": 4,
+  "words": [
+    {
+      "word": " Five",
+      "start": 0.0,
+      "end": 0.46
+    },
+    {
+      "word": " questions.",
+      "start": 0.46,
+      "end": 1.04
+    },
+    {
+      "word": " One",
+      "start": 1.7,
+      "end": 1.8
+    },
+    {
+      "word": " of",
+      "start": 1.8,
+      "end": 1.9
+    },
+    {
+      "word": " them",
+      "start": 1.9,
+      "end": 2.1
+    },
+    {
+      "word": " catches",
+      "start": 2.1,
+      "end": 2.44
+    },
+    {
+      "word": " almost",
+      "start": 2.44,
+      "end": 3.14
+    },
+    {
+      "word": " everyone,",
+      "start": 3.14,
+      "end": 3.76
+    },
+    {
+      "word": " most",
+      "start": 3.94,
+      "end": 4.24
+    },
+    {
+      "word": " people",
+      "start": 4.24,
+      "end": 4.6
+    },
+    {
+      "word": " answer",
+      "start": 4.6,
+      "end": 4.82
+    },
+    {
+      "word": " it",
+      "start": 4.82,
+      "end": 5.04
+    },
+    {
+      "word": " wrong.",
+      "start": 5.04,
+      "end": 5.36
+    },
+    {
+      "word": " See",
+      "start": 5.84,
+      "end": 6.04
+    },
+    {
+      "word": " how",
+      "start": 6.04,
+      "end": 6.26
+    },
+    {
+      "word": " many",
+      "start": 6.26,
+      "end": 6.42
+    },
+    {
+      "word": " you",
+      "start": 6.42,
+      "end": 6.6
+    },
+    {
+      "word": " can",
+      "start": 6.6,
+      "end": 6.74
+    },
+    {
+      "word": " get",
+      "start": 6.74,
+      "end": 6.96
+    },
+    {
+      "word": " right",
+      "start": 6.96,
+      "end": 7.32
+    },
+    {
+      "word": " and",
+      "start": 7.32,
+      "end": 7.68
+    },
+    {
+      "word": " drop",
+      "start": 7.68,
+      "end": 7.9
+    },
+    {
+      "word": " your",
+      "start": 7.9,
+      "end": 8.18
+    },
+    {
+      "word": " score",
+      "start": 8.18,
+      "end": 8.42
+    },
+    {
+      "word": " in",
+      "start": 8.42,
+      "end": 8.62
+    },
+    {
+      "word": " the",
+      "start": 8.62,
+      "end": 8.84
+    },
+    {
+      "word": " comments",
+      "start": 8.84,
+      "end": 9.08
+    },
+    {
+      "word": " when",
+      "start": 9.08,
+      "end": 9.34
+    },
+    {
+      "word": " you",
+      "start": 9.34,
+      "end": 9.44
+    },
+    {
+      "word": " are",
+      "start": 9.44,
+      "end": 9.58
+    },
+    {
+      "word": " done.",
+      "start": 9.58,
+      "end": 9.96
+    },
+    {
+      "word": " Question",
+      "start": 10.62,
+      "end": 10.7
+    },
+    {
+      "word": " one,",
+      "start": 10.7,
+      "end": 11.18
+    },
+    {
+      "word": " and",
+      "start": 11.36,
+      "end": 11.52
+    },
+    {
+      "word": " this",
+      "start": 11.52,
+      "end": 11.76
+    },
+    {
+      "word": " one",
+      "start": 11.76,
+      "end": 11.96
+    },
+    {
+      "word": " is",
+      "start": 11.96,
+      "end": 12.22
+    },
+    {
+      "word": " a",
+      "start": 12.22,
+      "end": 12.36
+    },
+    {
+      "word": " warm",
+      "start": 12.36,
+      "end": 12.5
+    },
+    {
+      "word": "-up,",
+      "start": 12.5,
+      "end": 12.82
+    },
+    {
+      "word": " which",
+      "start": 13.2,
+      "end": 13.52
+    },
+    {
+      "word": " animal",
+      "start": 13.52,
+      "end": 13.8
+    },
+    {
+      "word": " is",
+      "start": 13.8,
+      "end": 14.1
+    },
+    {
+      "word": " the",
+      "start": 14.1,
+      "end": 14.36
+    },
+    {
+      "word": " largest",
+      "start": 14.36,
+      "end": 14.72
+    },
+    {
+      "word": " land",
+      "start": 14.72,
+      "end": 15.14
+    },
+    {
+      "word": " animal",
+      "start": 15.14,
+      "end": 15.46
+    },
+    {
+      "word": " in",
+      "start": 15.46,
+      "end": 15.62
+    },
+    {
+      "word": " the",
+      "start": 15.62,
+      "end": 15.74
+    },
+    {
+      "word": " world.",
+      "start": 15.74,
+      "end": 16.26
+    },
+    {
+      "word": " The",
+      "start": 21.520000000000003,
+      "end": 22.04
+    },
+    {
+      "word": " African",
+      "start": 22.04,
+      "end": 22.42
+    },
+    {
+      "word": " elephant,",
+      "start": 22.42,
+      "end": 22.92
+    },
+    {
+      "word": " a",
+      "start": 23.44,
+      "end": 23.6
+    },
+    {
+      "word": " big",
+      "start": 23.6,
+      "end": 23.8
+    },
+    {
+      "word": " male,",
+      "start": 23.8,
+      "end": 24.06
+    },
+    {
+      "word": " can",
+      "start": 24.1,
+      "end": 24.3
+    },
+    {
+      "word": " weigh",
+      "start": 24.3,
+      "end": 24.46
+    },
+    {
+      "word": " up",
+      "start": 24.46,
+      "end": 24.64
+    },
+    {
+      "word": " to",
+      "start": 24.64,
+      "end": 24.8
+    },
+    {
+      "word": " seven",
+      "start": 24.8,
+      "end": 25.06
+    },
+    {
+      "word": " tons.",
+      "start": 25.06,
+      "end": 25.54
+    },
+    {
+      "word": " Question",
+      "start": 27.24,
+      "end": 27.8
+    },
+    {
+      "word": " two,",
+      "start": 27.8,
+      "end": 28.34
+    },
+    {
+      "word": " one",
+      "start": 28.72,
+      "end": 29.02
+    },
+    {
+      "word": " planet",
+      "start": 29.02,
+      "end": 29.26
+    },
+    {
+      "word": " in",
+      "start": 29.26,
+      "end": 29.44
+    },
+    {
+      "word": " our",
+      "start": 29.44,
+      "end": 29.62
+    },
+    {
+      "word": " solar",
+      "start": 29.62,
+      "end": 29.84
+    },
+    {
+      "word": " system",
+      "start": 29.84,
+      "end": 30.26
+    },
+    {
+      "word": " does",
+      "start": 30.26,
+      "end": 30.5
+    },
+    {
+      "word": " not",
+      "start": 30.5,
+      "end": 30.76
+    },
+    {
+      "word": " spin",
+      "start": 30.76,
+      "end": 30.96
+    },
+    {
+      "word": " like",
+      "start": 30.96,
+      "end": 31.16
+    },
+    {
+      "word": " the",
+      "start": 31.16,
+      "end": 31.34
+    },
+    {
+      "word": " others,",
+      "start": 31.34,
+      "end": 31.66
+    },
+    {
+      "word": " which",
+      "start": 32.18,
+      "end": 32.46
+    },
+    {
+      "word": " planet",
+      "start": 32.46,
+      "end": 32.74
+    },
+    {
+      "word": " spins",
+      "start": 32.74,
+      "end": 33.16
+    },
+    {
+      "word": " on",
+      "start": 33.16,
+      "end": 33.32
+    },
+    {
+      "word": " its",
+      "start": 33.32,
+      "end": 34.74
+    },
+    {
+      "word": " side.",
+      "start": 34.74,
+      "end": 34.74
+    },
+    {
+      "word": " Uranus,",
+      "start": 39.8,
+      "end": 40.36
+    },
+    {
+      "word": " it",
+      "start": 40.7,
+      "end": 40.76
+    },
+    {
+      "word": " is",
+      "start": 40.76,
+      "end": 41.08
+    },
+    {
+      "word": " tilted",
+      "start": 41.08,
+      "end": 41.38
+    },
+    {
+      "word": " 98",
+      "start": 41.38,
+      "end": 41.96
+    },
+    {
+      "word": " degrees,",
+      "start": 41.96,
+      "end": 42.5
+    },
+    {
+      "word": " so",
+      "start": 42.8,
+      "end": 42.92
+    },
+    {
+      "word": " it",
+      "start": 42.92,
+      "end": 43.04
+    },
+    {
+      "word": " rolls",
+      "start": 43.04,
+      "end": 43.3
+    },
+    {
+      "word": " around",
+      "start": 43.3,
+      "end": 43.62
+    },
+    {
+      "word": " the",
+      "start": 43.62,
+      "end": 43.82
+    },
+    {
+      "word": " sun",
+      "start": 43.82,
+      "end": 44.0
+    },
+    {
+      "word": " on",
+      "start": 44.0,
+      "end": 44.16
+    },
+    {
+      "word": " its",
+      "start": 44.16,
+      "end": 44.38
+    },
+    {
+      "word": " side.",
+      "start": 44.38,
+      "end": 44.98
+    },
+    {
+      "word": " Question",
+      "start": 46.92,
+      "end": 47.02
+    },
+    {
+      "word": " three,",
+      "start": 47.02,
+      "end": 47.7
+    },
+    {
+      "word": " Africa's",
+      "start": 48.2,
+      "end": 48.96
+    },
+    {
+      "word": " highest",
+      "start": 48.96,
+      "end": 48.96
+    },
+    {
+      "word": " peak.",
+      "start": 48.96,
+      "end": 49.32
+    },
+    {
+      "word": " Do",
+      "start": 49.62,
+      "end": 49.7
+    },
+    {
+      "word": " you",
+      "start": 49.7,
+      "end": 49.78
+    },
+    {
+      "word": " know",
+      "start": 49.78,
+      "end": 49.9
+    },
+    {
+      "word": " its",
+      "start": 49.9,
+      "end": 50.08
+    },
+    {
+      "word": " name?",
+      "start": 50.08,
+      "end": 50.46
+    },
+    {
+      "word": " What",
+      "start": 50.74,
+      "end": 50.88
+    },
+    {
+      "word": " is",
+      "start": 50.88,
+      "end": 51.04
+    },
+    {
+      "word": " the",
+      "start": 51.04,
+      "end": 51.28
+    },
+    {
+      "word": " tallest",
+      "start": 51.28,
+      "end": 51.56
+    },
+    {
+      "word": " mountain",
+      "start": 51.56,
+      "end": 51.96
+    },
+    {
+      "word": " in",
+      "start": 51.96,
+      "end": 52.26
+    },
+    {
+      "word": " Africa?",
+      "start": 52.26,
+      "end": 52.48
+    },
+    {
+      "word": " Mount",
+      "start": 58.46000000000001,
+      "end": 59.120000000000005
+    },
+    {
+      "word": " Kilimanjaro",
+      "start": 59.120000000000005,
+      "end": 59.78
+    },
+    {
+      "word": " in",
+      "start": 59.78,
+      "end": 60.16
+    },
+    {
+      "word": " Tanzania,",
+      "start": 60.16,
+      "end": 60.56
+    },
+    {
+      "word": " it",
+      "start": 61.24,
+      "end": 61.34
+    },
+    {
+      "word": " stands",
+      "start": 61.34,
+      "end": 61.6
+    },
+    {
+      "word": " nearly",
+      "start": 61.6,
+      "end": 61.94
+    },
+    {
+      "word": " 6",
+      "start": 61.94,
+      "end": 62.38
+    },
+    {
+      "word": ",000",
+      "start": 62.38,
+      "end": 62.64
+    },
+    {
+      "word": " meters",
+      "start": 62.64,
+      "end": 63.0
+    },
+    {
+      "word": " tall.",
+      "start": 63.0,
+      "end": 63.54
+    },
+    {
+      "word": " Question",
+      "start": 65.56,
+      "end": 65.68
+    },
+    {
+      "word": " four,",
+      "start": 65.68,
+      "end": 66.24
+    },
+    {
+      "word": " and",
+      "start": 66.44,
+      "end": 66.56
+    },
+    {
+      "word": " this",
+      "start": 66.56,
+      "end": 66.74
+    },
+    {
+      "word": " one",
+      "start": 66.74,
+      "end": 66.96
+    },
+    {
+      "word": " catches",
+      "start": 66.96,
+      "end": 67.28
+    },
+    {
+      "word": " almost",
+      "start": 67.28,
+      "end": 67.9
+    },
+    {
+      "word": " everyone.",
+      "start": 67.9,
+      "end": 68.56
+    },
+    {
+      "word": " What",
+      "start": 68.86,
+      "end": 69.02
+    },
+    {
+      "word": " is",
+      "start": 69.02,
+      "end": 69.2
+    },
+    {
+      "word": " the",
+      "start": 69.2,
+      "end": 69.44
+    },
+    {
+      "word": " largest",
+      "start": 69.44,
+      "end": 69.78
+    },
+    {
+      "word": " desert",
+      "start": 69.78,
+      "end": 70.14
+    },
+    {
+      "word": " in",
+      "start": 70.14,
+      "end": 70.28
+    },
+    {
+      "word": " the",
+      "start": 70.28,
+      "end": 70.42
+    },
+    {
+      "word": " world?",
+      "start": 70.42,
+      "end": 71.64
+    },
+    {
+      "word": " The",
+      "start": 76.48,
+      "end": 76.78
+    },
+    {
+      "word": " Antarctic",
+      "start": 76.78,
+      "end": 77.16
+    },
+    {
+      "word": " desert,",
+      "start": 77.16,
+      "end": 77.68
+    },
+    {
+      "word": " not",
+      "start": 78.24,
+      "end": 78.32
+    },
+    {
+      "word": " the",
+      "start": 78.32,
+      "end": 78.52
+    },
+    {
+      "word": " Sahara,",
+      "start": 78.52,
+      "end": 78.84
+    },
+    {
+      "word": " a",
+      "start": 79.12,
+      "end": 79.26
+    },
+    {
+      "word": " desert",
+      "start": 79.26,
+      "end": 79.48
+    },
+    {
+      "word": " means",
+      "start": 79.48,
+      "end": 79.82
+    },
+    {
+      "word": " dry,",
+      "start": 79.82,
+      "end": 80.32
+    },
+    {
+      "word": " not",
+      "start": 80.4,
+      "end": 80.64
+    },
+    {
+      "word": " hot.",
+      "start": 80.64,
+      "end": 81.14
+    },
+    {
+      "word": " Question",
+      "start": 82.91999999999999,
+      "end": 83.39999999999999
+    },
+    {
+      "word": " five,",
+      "start": 83.39999999999999,
+      "end": 83.88
+    },
+    {
+      "word": " the",
+      "start": 84.04,
+      "end": 84.16
+    },
+    {
+      "word": " last",
+      "start": 84.16,
+      "end": 84.44
+    },
+    {
+      "word": " one,",
+      "start": 84.44,
+      "end": 84.76
+    },
+    {
+      "word": " and",
+      "start": 84.94,
+      "end": 85.0
+    },
+    {
+      "word": " the",
+      "start": 85.0,
+      "end": 85.12
+    },
+    {
+      "word": " hardest.",
+      "start": 85.12,
+      "end": 85.48
+    },
+    {
+      "word": " How",
+      "start": 85.98,
+      "end": 86.1
+    },
+    {
+      "word": " many",
+      "start": 86.1,
+      "end": 86.3
+    },
+    {
+      "word": " hearts",
+      "start": 86.3,
+      "end": 86.62
+    },
+    {
+      "word": " does",
+      "start": 86.62,
+      "end": 86.8
+    },
+    {
+      "word": " an",
+      "start": 86.8,
+      "end": 86.98
+    },
+    {
+      "word": " octopus",
+      "start": 86.98,
+      "end": 87.34
+    },
+    {
+      "word": " have?",
+      "start": 87.34,
+      "end": 88.54
+    },
+    {
+      "word": " Three,",
+      "start": 93.46,
+      "end": 93.94
+    },
+    {
+      "word": " two",
+      "start": 94.34,
+      "end": 94.62
+    },
+    {
+      "word": " pump",
+      "start": 94.62,
+      "end": 94.9
+    },
+    {
+      "word": " blood",
+      "start": 94.9,
+      "end": 95.12
+    },
+    {
+      "word": " to",
+      "start": 95.12,
+      "end": 95.26
+    },
+    {
+      "word": " the",
+      "start": 95.26,
+      "end": 95.4
+    },
+    {
+      "word": " gills,",
+      "start": 95.4,
+      "end": 95.68
+    },
+    {
+      "word": " and",
+      "start": 96.14,
+      "end": 96.26
+    },
+    {
+      "word": " one",
+      "start": 96.26,
+      "end": 96.52
+    },
+    {
+      "word": " pumps",
+      "start": 96.52,
+      "end": 96.76
+    },
+    {
+      "word": " it",
+      "start": 96.76,
+      "end": 96.9
+    },
+    {
+      "word": " around",
+      "start": 96.9,
+      "end": 97.14
+    },
+    {
+      "word": " the",
+      "start": 97.14,
+      "end": 97.34
+    },
+    {
+      "word": " body.",
+      "start": 97.34,
+      "end": 97.6
+    },
+    {
+      "word": " That",
+      "start": 99.64,
+      "end": 99.82
+    },
+    {
+      "word": " is",
+      "start": 99.82,
+      "end": 99.98
+    },
+    {
+      "word": " your",
+      "start": 99.98,
+      "end": 100.24
+    },
+    {
+      "word": " score",
+      "start": 100.24,
+      "end": 100.5
+    },
+    {
+      "word": " out",
+      "start": 100.5,
+      "end": 100.68
+    },
+    {
+      "word": " of",
+      "start": 100.68,
+      "end": 100.84
+    },
+    {
+      "word": " five.",
+      "start": 100.84,
+      "end": 101.2
+    },
+    {
+      "word": " Did",
+      "start": 101.54,
+      "end": 101.64
+    },
+    {
+      "word": " the",
+      "start": 101.64,
+      "end": 101.86
+    },
+    {
+      "word": " desert",
+      "start": 101.86,
+      "end": 102.06
+    },
+    {
+      "word": " question",
+      "start": 102.06,
+      "end": 102.52
+    },
+    {
+      "word": " catch",
+      "start": 102.52,
+      "end": 102.84
+    },
+    {
+      "word": " you?",
+      "start": 102.84,
+      "end": 103.42
+    },
+    {
+      "word": " Tell",
+      "start": 103.44,
+      "end": 103.62
+    },
+    {
+      "word": " me",
+      "start": 103.62,
+      "end": 103.76
+    },
+    {
+      "word": " in",
+      "start": 103.76,
+      "end": 103.82
+    },
+    {
+      "word": " the",
+      "start": 103.82,
+      "end": 104.06
+    },
+    {
+      "word": " comments",
+      "start": 104.06,
+      "end": 104.32
+    },
+    {
+      "word": " and",
+      "start": 104.32,
+      "end": 104.8
+    },
+    {
+      "word": " follow",
+      "start": 104.8,
+      "end": 105.04
+    },
+    {
+      "word": " for",
+      "start": 105.04,
+      "end": 105.32
+    },
+    {
+      "word": " round",
+      "start": 105.32,
+      "end": 105.52
+    },
+    {
+      "word": " three.",
+      "start": 105.52,
+      "end": 105.78
+    }
+  ],
+  "peak_rss_mb": 288.83203125
+}

@@ -1,0 +1,851 @@
+{
+  "id": "facts-round-2",
+  "model": "tiny.en",
+  "load_seconds": 2.2882473468780518,
+  "transcribe_seconds": 13.899436235427856,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "These are, did you know, facts, five facts, and one of them is a myth, which one?  Fact one, true or false.  Cleopatra lived closer to the moon landing than to the great pyramid.  True, Cleopatra lived closer to the moon landing.  Fact two, true or false.  A day on Venus is longer than a year on Venus.  True, one day on Venus lasts longer than it's year.  Fact three, and this one catches almost everyone.  True or false, you swallow eight spiders a year in your sleep.  False, it is a myth, spiders avoid sleeping humans.  Fact four, true or false, wombats poop in cubes.  True, wombats poop really comes out in cubes.  Fact five, the last one and the hardest.  True or false, there are more possible chess games than atoms in the universe.  True, chess has more possible games than atoms.  That is your score out of five.  Did the spider myth catch you? Tell me in the comments and follow for round six.",
+  "reference_words": 167,
+  "hypothesis_words": 167,
+  "wer": 0.011976047904191617,
+  "wer_edits": 2,
+  "words": [
+    {
+      "word": " These",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": " are,",
+      "start": 0.28,
+      "end": 0.46
+    },
+    {
+      "word": " did",
+      "start": 0.56,
+      "end": 0.56
+    },
+    {
+      "word": " you",
+      "start": 0.56,
+      "end": 0.72
+    },
+    {
+      "word": " know,",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "word": " facts,",
+      "start": 0.96,
+      "end": 1.28
+    },
+    {
+      "word": " five",
+      "start": 1.52,
+      "end": 1.82
+    },
+    {
+      "word": " facts,",
+      "start": 1.82,
+      "end": 2.22
+    },
+    {
+      "word": " and",
+      "start": 2.3,
+      "end": 2.54
+    },
+    {
+      "word": " one",
+      "start": 2.54,
+      "end": 2.68
+    },
+    {
+      "word": " of",
+      "start": 2.68,
+      "end": 2.78
+    },
+    {
+      "word": " them",
+      "start": 2.78,
+      "end": 2.92
+    },
+    {
+      "word": " is",
+      "start": 2.92,
+      "end": 3.12
+    },
+    {
+      "word": " a",
+      "start": 3.12,
+      "end": 3.24
+    },
+    {
+      "word": " myth,",
+      "start": 3.24,
+      "end": 3.52
+    },
+    {
+      "word": " which",
+      "start": 3.9,
+      "end": 4.12
+    },
+    {
+      "word": " one?",
+      "start": 4.12,
+      "end": 4.64
+    },
+    {
+      "word": " Fact",
+      "start": 5.2,
+      "end": 5.26
+    },
+    {
+      "word": " one,",
+      "start": 5.26,
+      "end": 5.66
+    },
+    {
+      "word": " true",
+      "start": 5.9,
+      "end": 6.18
+    },
+    {
+      "word": " or",
+      "start": 6.18,
+      "end": 6.42
+    },
+    {
+      "word": " false.",
+      "start": 6.42,
+      "end": 6.84
+    },
+    {
+      "word": " Cleopatra",
+      "start": 7.44,
+      "end": 7.82
+    },
+    {
+      "word": " lived",
+      "start": 7.82,
+      "end": 8.2
+    },
+    {
+      "word": " closer",
+      "start": 8.2,
+      "end": 8.52
+    },
+    {
+      "word": " to",
+      "start": 8.52,
+      "end": 8.74
+    },
+    {
+      "word": " the",
+      "start": 8.74,
+      "end": 8.86
+    },
+    {
+      "word": " moon",
+      "start": 8.86,
+      "end": 9.04
+    },
+    {
+      "word": " landing",
+      "start": 9.04,
+      "end": 9.52
+    },
+    {
+      "word": " than",
+      "start": 9.52,
+      "end": 9.78
+    },
+    {
+      "word": " to",
+      "start": 9.78,
+      "end": 9.88
+    },
+    {
+      "word": " the",
+      "start": 9.88,
+      "end": 10.04
+    },
+    {
+      "word": " great",
+      "start": 10.04,
+      "end": 10.3
+    },
+    {
+      "word": " pyramid.",
+      "start": 10.3,
+      "end": 10.98
+    },
+    {
+      "word": " True,",
+      "start": 16.440000000000005,
+      "end": 16.96
+    },
+    {
+      "word": " Cleopatra",
+      "start": 17.32,
+      "end": 17.8
+    },
+    {
+      "word": " lived",
+      "start": 17.8,
+      "end": 18.18
+    },
+    {
+      "word": " closer",
+      "start": 18.18,
+      "end": 18.46
+    },
+    {
+      "word": " to",
+      "start": 18.46,
+      "end": 18.7
+    },
+    {
+      "word": " the",
+      "start": 18.7,
+      "end": 18.8
+    },
+    {
+      "word": " moon",
+      "start": 18.8,
+      "end": 18.94
+    },
+    {
+      "word": " landing.",
+      "start": 18.94,
+      "end": 19.58
+    },
+    {
+      "word": " Fact",
+      "start": 21.44,
+      "end": 21.76
+    },
+    {
+      "word": " two,",
+      "start": 21.76,
+      "end": 22.1
+    },
+    {
+      "word": " true",
+      "start": 22.36,
+      "end": 22.64
+    },
+    {
+      "word": " or",
+      "start": 22.64,
+      "end": 22.84
+    },
+    {
+      "word": " false.",
+      "start": 22.84,
+      "end": 23.24
+    },
+    {
+      "word": " A",
+      "start": 23.68,
+      "end": 23.78
+    },
+    {
+      "word": " day",
+      "start": 23.78,
+      "end": 23.94
+    },
+    {
+      "word": " on",
+      "start": 23.94,
+      "end": 24.12
+    },
+    {
+      "word": " Venus",
+      "start": 24.12,
+      "end": 24.36
+    },
+    {
+      "word": " is",
+      "start": 24.36,
+      "end": 24.7
+    },
+    {
+      "word": " longer",
+      "start": 24.7,
+      "end": 24.94
+    },
+    {
+      "word": " than",
+      "start": 24.94,
+      "end": 25.18
+    },
+    {
+      "word": " a",
+      "start": 25.18,
+      "end": 25.32
+    },
+    {
+      "word": " year",
+      "start": 25.32,
+      "end": 25.48
+    },
+    {
+      "word": " on",
+      "start": 25.48,
+      "end": 25.68
+    },
+    {
+      "word": " Venus.",
+      "start": 25.68,
+      "end": 26.0
+    },
+    {
+      "word": " True,",
+      "start": 31.740000000000002,
+      "end": 32.34
+    },
+    {
+      "word": " one",
+      "start": 32.68,
+      "end": 32.84
+    },
+    {
+      "word": " day",
+      "start": 32.84,
+      "end": 32.96
+    },
+    {
+      "word": " on",
+      "start": 32.96,
+      "end": 33.08
+    },
+    {
+      "word": " Venus",
+      "start": 33.08,
+      "end": 33.44
+    },
+    {
+      "word": " lasts",
+      "start": 33.44,
+      "end": 34.0
+    },
+    {
+      "word": " longer",
+      "start": 34.0,
+      "end": 34.32
+    },
+    {
+      "word": " than",
+      "start": 34.32,
+      "end": 34.5
+    },
+    {
+      "word": " it's",
+      "start": 34.5,
+      "end": 34.68
+    },
+    {
+      "word": " year.",
+      "start": 34.68,
+      "end": 35.0
+    },
+    {
+      "word": " Fact",
+      "start": 37.04,
+      "end": 37.24
+    },
+    {
+      "word": " three,",
+      "start": 37.24,
+      "end": 37.68
+    },
+    {
+      "word": " and",
+      "start": 37.76,
+      "end": 37.86
+    },
+    {
+      "word": " this",
+      "start": 37.86,
+      "end": 38.04
+    },
+    {
+      "word": " one",
+      "start": 38.04,
+      "end": 38.26
+    },
+    {
+      "word": " catches",
+      "start": 38.26,
+      "end": 38.54
+    },
+    {
+      "word": " almost",
+      "start": 38.54,
+      "end": 39.1
+    },
+    {
+      "word": " everyone.",
+      "start": 39.1,
+      "end": 39.86
+    },
+    {
+      "word": " True",
+      "start": 40.2,
+      "end": 40.52
+    },
+    {
+      "word": " or",
+      "start": 40.52,
+      "end": 40.78
+    },
+    {
+      "word": " false,",
+      "start": 40.78,
+      "end": 41.16
+    },
+    {
+      "word": " you",
+      "start": 41.58,
+      "end": 41.7
+    },
+    {
+      "word": " swallow",
+      "start": 41.7,
+      "end": 41.92
+    },
+    {
+      "word": " eight",
+      "start": 41.92,
+      "end": 42.32
+    },
+    {
+      "word": " spiders",
+      "start": 42.32,
+      "end": 42.6
+    },
+    {
+      "word": " a",
+      "start": 42.6,
+      "end": 42.84
+    },
+    {
+      "word": " year",
+      "start": 42.84,
+      "end": 42.96
+    },
+    {
+      "word": " in",
+      "start": 42.96,
+      "end": 43.08
+    },
+    {
+      "word": " your",
+      "start": 43.08,
+      "end": 44.42
+    },
+    {
+      "word": " sleep.",
+      "start": 44.42,
+      "end": 44.42
+    },
+    {
+      "word": " False,",
+      "start": 49.18,
+      "end": 49.78
+    },
+    {
+      "word": " it",
+      "start": 50.16,
+      "end": 50.22
+    },
+    {
+      "word": " is",
+      "start": 50.22,
+      "end": 50.42
+    },
+    {
+      "word": " a",
+      "start": 50.42,
+      "end": 50.52
+    },
+    {
+      "word": " myth,",
+      "start": 50.52,
+      "end": 50.82
+    },
+    {
+      "word": " spiders",
+      "start": 51.42,
+      "end": 51.42
+    },
+    {
+      "word": " avoid",
+      "start": 51.42,
+      "end": 51.84
+    },
+    {
+      "word": " sleeping",
+      "start": 51.84,
+      "end": 52.16
+    },
+    {
+      "word": " humans.",
+      "start": 52.16,
+      "end": 52.8
+    },
+    {
+      "word": " Fact",
+      "start": 54.82,
+      "end": 55.08
+    },
+    {
+      "word": " four,",
+      "start": 55.08,
+      "end": 55.36
+    },
+    {
+      "word": " true",
+      "start": 55.68,
+      "end": 55.94
+    },
+    {
+      "word": " or",
+      "start": 55.94,
+      "end": 56.16
+    },
+    {
+      "word": " false,",
+      "start": 56.16,
+      "end": 56.6
+    },
+    {
+      "word": " wombats",
+      "start": 57.06,
+      "end": 57.36
+    },
+    {
+      "word": " poop",
+      "start": 57.36,
+      "end": 57.58
+    },
+    {
+      "word": " in",
+      "start": 57.58,
+      "end": 57.84
+    },
+    {
+      "word": " cubes.",
+      "start": 57.84,
+      "end": 58.14
+    },
+    {
+      "word": " True,",
+      "start": 63.839999999999996,
+      "end": 64.44
+    },
+    {
+      "word": " wombats",
+      "start": 64.76,
+      "end": 65.16
+    },
+    {
+      "word": " poop",
+      "start": 65.16,
+      "end": 65.42
+    },
+    {
+      "word": " really",
+      "start": 65.42,
+      "end": 65.72
+    },
+    {
+      "word": " comes",
+      "start": 65.72,
+      "end": 65.92
+    },
+    {
+      "word": " out",
+      "start": 65.92,
+      "end": 66.12
+    },
+    {
+      "word": " in",
+      "start": 66.12,
+      "end": 67.58
+    },
+    {
+      "word": " cubes.",
+      "start": 67.58,
+      "end": 67.58
+    },
+    {
+      "word": " Fact",
+      "start": 69.0,
+      "end": 69.0
+    },
+    {
+      "word": " five,",
+      "start": 69.0,
+      "end": 69.44
+    },
+    {
+      "word": " the",
+      "start": 69.54,
+      "end": 69.66
+    },
+    {
+      "word": " last",
+      "start": 69.66,
+      "end": 69.96
+    },
+    {
+      "word": " one",
+      "start": 69.96,
+      "end": 70.34
+    },
+    {
+      "word": " and",
+      "start": 70.34,
+      "end": 70.5
+    },
+    {
+      "word": " the",
+      "start": 70.5,
+      "end": 70.66
+    },
+    {
+      "word": " hardest.",
+      "start": 70.66,
+      "end": 71.02
+    },
+    {
+      "word": " True",
+      "start": 71.6,
+      "end": 71.92
+    },
+    {
+      "word": " or",
+      "start": 71.92,
+      "end": 72.18
+    },
+    {
+      "word": " false,",
+      "start": 72.18,
+      "end": 72.58
+    },
+    {
+      "word": " there",
+      "start": 72.96,
+      "end": 73.02
+    },
+    {
+      "word": " are",
+      "start": 73.02,
+      "end": 73.1
+    },
+    {
+      "word": " more",
+      "start": 73.1,
+      "end": 73.32
+    },
+    {
+      "word": " possible",
+      "start": 73.32,
+      "end": 73.82
+    },
+    {
+      "word": " chess",
+      "start": 73.82,
+      "end": 74.08
+    },
+    {
+      "word": " games",
+      "start": 74.08,
+      "end": 74.38
+    },
+    {
+      "word": " than",
+      "start": 74.38,
+      "end": 74.62
+    },
+    {
+      "word": " atoms",
+      "start": 74.62,
+      "end": 74.86
+    },
+    {
+      "word": " in",
+      "start": 74.86,
+      "end": 76.7
+    },
+    {
+      "word": " the",
+      "start": 76.7,
+      "end": 76.7
+    },
+    {
+      "word": " universe.",
+      "start": 76.7,
+      "end": 76.7
+    },
+    {
+      "word": " True,",
+      "start": 81.48,
+      "end": 81.98
+    },
+    {
+      "word": " chess",
+      "start": 82.34,
+      "end": 82.6
+    },
+    {
+      "word": " has",
+      "start": 82.6,
+      "end": 82.84
+    },
+    {
+      "word": " more",
+      "start": 82.84,
+      "end": 83.06
+    },
+    {
+      "word": " possible",
+      "start": 83.06,
+      "end": 83.48
+    },
+    {
+      "word": " games",
+      "start": 83.48,
+      "end": 83.76
+    },
+    {
+      "word": " than",
+      "start": 83.76,
+      "end": 84.0
+    },
+    {
+      "word": " atoms.",
+      "start": 84.0,
+      "end": 84.36
+    },
+    {
+      "word": " That",
+      "start": 86.26,
+      "end": 86.62
+    },
+    {
+      "word": " is",
+      "start": 86.62,
+      "end": 86.78
+    },
+    {
+      "word": " your",
+      "start": 86.78,
+      "end": 87.06
+    },
+    {
+      "word": " score",
+      "start": 87.06,
+      "end": 87.28
+    },
+    {
+      "word": " out",
+      "start": 87.28,
+      "end": 87.48
+    },
+    {
+      "word": " of",
+      "start": 87.48,
+      "end": 87.62
+    },
+    {
+      "word": " five.",
+      "start": 87.62,
+      "end": 87.98
+    },
+    {
+      "word": " Did",
+      "start": 87.98,
+      "end": 88.38
+    },
+    {
+      "word": " the",
+      "start": 88.38,
+      "end": 88.6
+    },
+    {
+      "word": " spider",
+      "start": 88.6,
+      "end": 88.82
+    },
+    {
+      "word": " myth",
+      "start": 88.82,
+      "end": 89.12
+    },
+    {
+      "word": " catch",
+      "start": 89.12,
+      "end": 89.38
+    },
+    {
+      "word": " you?",
+      "start": 89.38,
+      "end": 89.98
+    },
+    {
+      "word": " Tell",
+      "start": 90.0,
+      "end": 90.18
+    },
+    {
+      "word": " me",
+      "start": 90.18,
+      "end": 90.32
+    },
+    {
+      "word": " in",
+      "start": 90.32,
+      "end": 90.4
+    },
+    {
+      "word": " the",
+      "start": 90.4,
+      "end": 90.6
+    },
+    {
+      "word": " comments",
+      "start": 90.6,
+      "end": 90.9
+    },
+    {
+      "word": " and",
+      "start": 90.9,
+      "end": 91.34
+    },
+    {
+      "word": " follow",
+      "start": 91.34,
+      "end": 91.62
+    },
+    {
+      "word": " for",
+      "start": 91.62,
+      "end": 91.86
+    },
+    {
+      "word": " round",
+      "start": 91.86,
+      "end": 92.08
+    },
+    {
+      "word": " six.",
+      "start": 92.08,
+      "end": 92.38
+    }
+  ],
+  "peak_rss_mb": 301.11328125
+}

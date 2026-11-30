@@ -1,0 +1,1236 @@
+{
+  "id": "explainer-sky-blue",
+  "model": "tiny.en",
+  "load_seconds": 2.915235757827759,
+  "transcribe_seconds": 16.80932307243347,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Why is the sky blue?  The answer is simpler than you think,  and it comes in three steps.  Here is step one.  Step one, the light from the sun looks white,  but it is really made of every color of the rainbow.  You can see those colors when sunlight bends through raindrops.  That is what a rainbow is.  So the sky does not start out blue at all.  It starts with white light that already holds blue inside it,  waiting to be set free.  Step two, the air above you is full of tiny molecules,  far too small to see.  When sunlight hits them, they scatter it in every direction,  and they scatter blue light far more than red,  because blue travels in shorter, choppier waves.  Scientists call this Rayleigh scattering,  and it is the whole secret of the blue sky.  Step three, that scattered blue light reaches your eyes  from every part of the sky at once.  The air itself has no color at all,  but the blue light bouncing off it fills the whole sky.  So wherever you look up on a clear day,  the sky looks blue, not because the air is blue,  but because the light is.  At sunset, the light travels much farther through the air,  and the blue is scattered away before it reaches you.  That is why sunsets turn red and gold.  What should science answer next?  Tell me in the comments and follow for the answer.",
+  "reference_words": 244,
+  "hypothesis_words": 244,
+  "wer": 0.0,
+  "wer_edits": 0,
+  "words": [
+    {
+      "word": " Why",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": " is",
+      "start": 0.34,
+      "end": 0.54
+    },
+    {
+      "word": " the",
+      "start": 0.54,
+      "end": 0.7
+    },
+    {
+      "word": " sky",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": " blue?",
+      "start": 0.94,
+      "end": 1.28
+    },
+    {
+      "word": " The",
+      "start": 1.56,
+      "end": 1.72
+    },
+    {
+      "word": " answer",
+      "start": 1.72,
+      "end": 1.98
+    },
+    {
+      "word": " is",
+      "start": 1.98,
+      "end": 2.26
+    },
+    {
+      "word": " simpler",
+      "start": 2.26,
+      "end": 2.48
+    },
+    {
+      "word": " than",
+      "start": 2.48,
+      "end": 2.7
+    },
+    {
+      "word": " you",
+      "start": 2.7,
+      "end": 2.88
+    },
+    {
+      "word": " think,",
+      "start": 2.88,
+      "end": 3.26
+    },
+    {
+      "word": " and",
+      "start": 3.36,
+      "end": 3.42
+    },
+    {
+      "word": " it",
+      "start": 3.42,
+      "end": 3.6
+    },
+    {
+      "word": " comes",
+      "start": 3.6,
+      "end": 3.8
+    },
+    {
+      "word": " in",
+      "start": 3.8,
+      "end": 4.04
+    },
+    {
+      "word": " three",
+      "start": 4.04,
+      "end": 4.32
+    },
+    {
+      "word": " steps.",
+      "start": 4.32,
+      "end": 4.68
+    },
+    {
+      "word": " Here",
+      "start": 5.1,
+      "end": 5.3
+    },
+    {
+      "word": " is",
+      "start": 5.3,
+      "end": 5.52
+    },
+    {
+      "word": " step",
+      "start": 5.52,
+      "end": 5.72
+    },
+    {
+      "word": " one.",
+      "start": 5.72,
+      "end": 6.14
+    },
+    {
+      "word": " Step",
+      "start": 6.8,
+      "end": 6.82
+    },
+    {
+      "word": " one,",
+      "start": 6.82,
+      "end": 7.24
+    },
+    {
+      "word": " the",
+      "start": 7.58,
+      "end": 7.72
+    },
+    {
+      "word": " light",
+      "start": 7.72,
+      "end": 7.96
+    },
+    {
+      "word": " from",
+      "start": 7.96,
+      "end": 8.14
+    },
+    {
+      "word": " the",
+      "start": 8.14,
+      "end": 8.34
+    },
+    {
+      "word": " sun",
+      "start": 8.34,
+      "end": 8.54
+    },
+    {
+      "word": " looks",
+      "start": 8.54,
+      "end": 8.82
+    },
+    {
+      "word": " white,",
+      "start": 8.82,
+      "end": 9.22
+    },
+    {
+      "word": " but",
+      "start": 9.28,
+      "end": 9.52
+    },
+    {
+      "word": " it",
+      "start": 9.52,
+      "end": 9.68
+    },
+    {
+      "word": " is",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "word": " really",
+      "start": 9.84,
+      "end": 10.16
+    },
+    {
+      "word": " made",
+      "start": 10.16,
+      "end": 10.38
+    },
+    {
+      "word": " of",
+      "start": 10.38,
+      "end": 10.62
+    },
+    {
+      "word": " every",
+      "start": 10.62,
+      "end": 10.94
+    },
+    {
+      "word": " color",
+      "start": 10.94,
+      "end": 11.18
+    },
+    {
+      "word": " of",
+      "start": 11.18,
+      "end": 11.38
+    },
+    {
+      "word": " the",
+      "start": 11.38,
+      "end": 11.5
+    },
+    {
+      "word": " rainbow.",
+      "start": 11.5,
+      "end": 11.8
+    },
+    {
+      "word": " You",
+      "start": 12.48,
+      "end": 12.62
+    },
+    {
+      "word": " can",
+      "start": 12.62,
+      "end": 12.84
+    },
+    {
+      "word": " see",
+      "start": 12.84,
+      "end": 13.0
+    },
+    {
+      "word": " those",
+      "start": 13.0,
+      "end": 13.32
+    },
+    {
+      "word": " colors",
+      "start": 13.32,
+      "end": 13.66
+    },
+    {
+      "word": " when",
+      "start": 13.66,
+      "end": 13.96
+    },
+    {
+      "word": " sunlight",
+      "start": 13.96,
+      "end": 14.4
+    },
+    {
+      "word": " bends",
+      "start": 14.4,
+      "end": 14.76
+    },
+    {
+      "word": " through",
+      "start": 14.76,
+      "end": 15.08
+    },
+    {
+      "word": " raindrops.",
+      "start": 15.08,
+      "end": 15.66
+    },
+    {
+      "word": " That",
+      "start": 16.06,
+      "end": 16.4
+    },
+    {
+      "word": " is",
+      "start": 16.4,
+      "end": 16.58
+    },
+    {
+      "word": " what",
+      "start": 16.58,
+      "end": 16.72
+    },
+    {
+      "word": " a",
+      "start": 16.72,
+      "end": 16.84
+    },
+    {
+      "word": " rainbow",
+      "start": 16.84,
+      "end": 17.1
+    },
+    {
+      "word": " is.",
+      "start": 17.1,
+      "end": 17.68
+    },
+    {
+      "word": " So",
+      "start": 17.98,
+      "end": 18.14
+    },
+    {
+      "word": " the",
+      "start": 18.14,
+      "end": 18.32
+    },
+    {
+      "word": " sky",
+      "start": 18.32,
+      "end": 18.6
+    },
+    {
+      "word": " does",
+      "start": 18.6,
+      "end": 18.82
+    },
+    {
+      "word": " not",
+      "start": 18.82,
+      "end": 19.12
+    },
+    {
+      "word": " start",
+      "start": 19.12,
+      "end": 19.3
+    },
+    {
+      "word": " out",
+      "start": 19.3,
+      "end": 19.56
+    },
+    {
+      "word": " blue",
+      "start": 19.56,
+      "end": 19.78
+    },
+    {
+      "word": " at",
+      "start": 19.78,
+      "end": 19.94
+    },
+    {
+      "word": " all.",
+      "start": 19.94,
+      "end": 20.34
+    },
+    {
+      "word": " It",
+      "start": 20.7,
+      "end": 20.88
+    },
+    {
+      "word": " starts",
+      "start": 20.88,
+      "end": 21.12
+    },
+    {
+      "word": " with",
+      "start": 21.12,
+      "end": 21.42
+    },
+    {
+      "word": " white",
+      "start": 21.42,
+      "end": 21.72
+    },
+    {
+      "word": " light",
+      "start": 21.72,
+      "end": 22.0
+    },
+    {
+      "word": " that",
+      "start": 22.0,
+      "end": 22.22
+    },
+    {
+      "word": " already",
+      "start": 22.22,
+      "end": 22.52
+    },
+    {
+      "word": " holds",
+      "start": 22.52,
+      "end": 22.84
+    },
+    {
+      "word": " blue",
+      "start": 22.84,
+      "end": 23.16
+    },
+    {
+      "word": " inside",
+      "start": 23.16,
+      "end": 23.48
+    },
+    {
+      "word": " it,",
+      "start": 23.48,
+      "end": 23.98
+    },
+    {
+      "word": " waiting",
+      "start": 24.0,
+      "end": 24.22
+    },
+    {
+      "word": " to",
+      "start": 24.22,
+      "end": 24.46
+    },
+    {
+      "word": " be",
+      "start": 24.46,
+      "end": 24.66
+    },
+    {
+      "word": " set",
+      "start": 24.66,
+      "end": 24.88
+    },
+    {
+      "word": " free.",
+      "start": 24.88,
+      "end": 25.3
+    },
+    {
+      "word": " Step",
+      "start": 26.86,
+      "end": 27.42
+    },
+    {
+      "word": " two,",
+      "start": 27.42,
+      "end": 27.86
+    },
+    {
+      "word": " the",
+      "start": 28.26,
+      "end": 28.38
+    },
+    {
+      "word": " air",
+      "start": 28.38,
+      "end": 28.6
+    },
+    {
+      "word": " above",
+      "start": 28.6,
+      "end": 28.82
+    },
+    {
+      "word": " you",
+      "start": 28.82,
+      "end": 29.0
+    },
+    {
+      "word": " is",
+      "start": 29.0,
+      "end": 29.22
+    },
+    {
+      "word": " full",
+      "start": 29.22,
+      "end": 29.42
+    },
+    {
+      "word": " of",
+      "start": 29.42,
+      "end": 29.82
+    },
+    {
+      "word": " tiny",
+      "start": 29.82,
+      "end": 29.9
+    },
+    {
+      "word": " molecules,",
+      "start": 29.9,
+      "end": 30.44
+    },
+    {
+      "word": " far",
+      "start": 31.0,
+      "end": 31.08
+    },
+    {
+      "word": " too",
+      "start": 31.08,
+      "end": 31.3
+    },
+    {
+      "word": " small",
+      "start": 31.3,
+      "end": 31.54
+    },
+    {
+      "word": " to",
+      "start": 31.54,
+      "end": 31.74
+    },
+    {
+      "word": " see.",
+      "start": 31.74,
+      "end": 32.08
+    },
+    {
+      "word": " When",
+      "start": 32.54,
+      "end": 32.74
+    },
+    {
+      "word": " sunlight",
+      "start": 32.74,
+      "end": 33.1
+    },
+    {
+      "word": " hits",
+      "start": 33.1,
+      "end": 33.44
+    },
+    {
+      "word": " them,",
+      "start": 33.44,
+      "end": 33.9
+    },
+    {
+      "word": " they",
+      "start": 33.96,
+      "end": 34.16
+    },
+    {
+      "word": " scatter",
+      "start": 34.16,
+      "end": 34.44
+    },
+    {
+      "word": " it",
+      "start": 34.44,
+      "end": 34.62
+    },
+    {
+      "word": " in",
+      "start": 34.62,
+      "end": 34.78
+    },
+    {
+      "word": " every",
+      "start": 34.78,
+      "end": 35.04
+    },
+    {
+      "word": " direction,",
+      "start": 35.04,
+      "end": 35.54
+    },
+    {
+      "word": " and",
+      "start": 35.88,
+      "end": 36.08
+    },
+    {
+      "word": " they",
+      "start": 36.08,
+      "end": 36.3
+    },
+    {
+      "word": " scatter",
+      "start": 36.3,
+      "end": 36.58
+    },
+    {
+      "word": " blue",
+      "start": 36.58,
+      "end": 36.96
+    },
+    {
+      "word": " light",
+      "start": 36.96,
+      "end": 37.2
+    },
+    {
+      "word": " far",
+      "start": 37.2,
+      "end": 37.52
+    },
+    {
+      "word": " more",
+      "start": 37.52,
+      "end": 37.7
+    },
+    {
+      "word": " than",
+      "start": 37.7,
+      "end": 37.88
+    },
+    {
+      "word": " red,",
+      "start": 37.88,
+      "end": 38.32
+    },
+    {
+      "word": " because",
+      "start": 38.52,
+      "end": 38.88
+    },
+    {
+      "word": " blue",
+      "start": 38.88,
+      "end": 39.14
+    },
+    {
+      "word": " travels",
+      "start": 39.14,
+      "end": 39.48
+    },
+    {
+      "word": " in",
+      "start": 39.48,
+      "end": 39.82
+    },
+    {
+      "word": " shorter,",
+      "start": 39.82,
+      "end": 40.16
+    },
+    {
+      "word": " choppier",
+      "start": 40.5,
+      "end": 40.76
+    },
+    {
+      "word": " waves.",
+      "start": 40.76,
+      "end": 41.14
+    },
+    {
+      "word": " Scientists",
+      "start": 41.92,
+      "end": 42.3
+    },
+    {
+      "word": " call",
+      "start": 42.3,
+      "end": 42.72
+    },
+    {
+      "word": " this",
+      "start": 42.72,
+      "end": 42.98
+    },
+    {
+      "word": " Rayleigh",
+      "start": 42.98,
+      "end": 43.34
+    },
+    {
+      "word": " scattering,",
+      "start": 43.34,
+      "end": 43.8
+    },
+    {
+      "word": " and",
+      "start": 44.18,
+      "end": 44.44
+    },
+    {
+      "word": " it",
+      "start": 44.44,
+      "end": 44.6
+    },
+    {
+      "word": " is",
+      "start": 44.6,
+      "end": 44.86
+    },
+    {
+      "word": " the",
+      "start": 44.86,
+      "end": 45.08
+    },
+    {
+      "word": " whole",
+      "start": 45.08,
+      "end": 45.42
+    },
+    {
+      "word": " secret",
+      "start": 45.42,
+      "end": 45.72
+    },
+    {
+      "word": " of",
+      "start": 45.72,
+      "end": 45.96
+    },
+    {
+      "word": " the",
+      "start": 45.96,
+      "end": 46.1
+    },
+    {
+      "word": " blue",
+      "start": 46.1,
+      "end": 46.32
+    },
+    {
+      "word": " sky.",
+      "start": 46.32,
+      "end": 46.8
+    },
+    {
+      "word": " Step",
+      "start": 48.72,
+      "end": 48.96
+    },
+    {
+      "word": " three,",
+      "start": 48.96,
+      "end": 49.4
+    },
+    {
+      "word": " that",
+      "start": 49.74,
+      "end": 50.06
+    },
+    {
+      "word": " scattered",
+      "start": 50.06,
+      "end": 50.4
+    },
+    {
+      "word": " blue",
+      "start": 50.4,
+      "end": 50.76
+    },
+    {
+      "word": " light",
+      "start": 50.76,
+      "end": 51.02
+    },
+    {
+      "word": " reaches",
+      "start": 51.02,
+      "end": 51.32
+    },
+    {
+      "word": " your",
+      "start": 51.32,
+      "end": 51.62
+    },
+    {
+      "word": " eyes",
+      "start": 51.62,
+      "end": 51.92
+    },
+    {
+      "word": " from",
+      "start": 51.92,
+      "end": 52.2
+    },
+    {
+      "word": " every",
+      "start": 52.2,
+      "end": 52.48
+    },
+    {
+      "word": " part",
+      "start": 52.48,
+      "end": 52.7
+    },
+    {
+      "word": " of",
+      "start": 52.7,
+      "end": 52.9
+    },
+    {
+      "word": " the",
+      "start": 52.9,
+      "end": 52.98
+    },
+    {
+      "word": " sky",
+      "start": 52.98,
+      "end": 53.2
+    },
+    {
+      "word": " at",
+      "start": 53.2,
+      "end": 53.44
+    },
+    {
+      "word": " once.",
+      "start": 53.44,
+      "end": 53.8
+    },
+    {
+      "word": " The",
+      "start": 53.8,
+      "end": 54.56
+    },
+    {
+      "word": " air",
+      "start": 54.56,
+      "end": 54.78
+    },
+    {
+      "word": " itself",
+      "start": 54.78,
+      "end": 55.2
+    },
+    {
+      "word": " has",
+      "start": 55.2,
+      "end": 55.5
+    },
+    {
+      "word": " no",
+      "start": 55.5,
+      "end": 55.8
+    },
+    {
+      "word": " color",
+      "start": 55.8,
+      "end": 56.0
+    },
+    {
+      "word": " at",
+      "start": 56.0,
+      "end": 56.2
+    },
+    {
+      "word": " all,",
+      "start": 56.2,
+      "end": 56.58
+    },
+    {
+      "word": " but",
+      "start": 56.74,
+      "end": 56.94
+    },
+    {
+      "word": " the",
+      "start": 56.94,
+      "end": 57.1
+    },
+    {
+      "word": " blue",
+      "start": 57.1,
+      "end": 57.3
+    },
+    {
+      "word": " light",
+      "start": 57.3,
+      "end": 57.58
+    },
+    {
+      "word": " bouncing",
+      "start": 57.58,
+      "end": 57.92
+    },
+    {
+      "word": " off",
+      "start": 57.92,
+      "end": 58.24
+    },
+    {
+      "word": " it",
+      "start": 58.24,
+      "end": 58.48
+    },
+    {
+      "word": " fills",
+      "start": 58.48,
+      "end": 58.7
+    },
+    {
+      "word": " the",
+      "start": 58.7,
+      "end": 58.92
+    },
+    {
+      "word": " whole",
+      "start": 58.92,
+      "end": 59.22
+    },
+    {
+      "word": " sky.",
+      "start": 59.22,
+      "end": 59.68
+    },
+    {
+      "word": " So",
+      "start": 60.18,
+      "end": 60.34
+    },
+    {
+      "word": " wherever",
+      "start": 60.34,
+      "end": 60.58
+    },
+    {
+      "word": " you",
+      "start": 60.58,
+      "end": 60.82
+    },
+    {
+      "word": " look",
+      "start": 60.82,
+      "end": 60.98
+    },
+    {
+      "word": " up",
+      "start": 60.98,
+      "end": 61.34
+    },
+    {
+      "word": " on",
+      "start": 61.34,
+      "end": 61.46
+    },
+    {
+      "word": " a",
+      "start": 61.46,
+      "end": 61.6
+    },
+    {
+      "word": " clear",
+      "start": 61.6,
+      "end": 61.8
+    },
+    {
+      "word": " day,",
+      "start": 61.8,
+      "end": 62.26
+    },
+    {
+      "word": " the",
+      "start": 62.42,
+      "end": 62.56
+    },
+    {
+      "word": " sky",
+      "start": 62.56,
+      "end": 62.82
+    },
+    {
+      "word": " looks",
+      "start": 62.82,
+      "end": 63.12
+    },
+    {
+      "word": " blue,",
+      "start": 63.12,
+      "end": 63.5
+    },
+    {
+      "word": " not",
+      "start": 63.76,
+      "end": 63.98
+    },
+    {
+      "word": " because",
+      "start": 63.98,
+      "end": 64.3
+    },
+    {
+      "word": " the",
+      "start": 64.3,
+      "end": 64.52
+    },
+    {
+      "word": " air",
+      "start": 64.52,
+      "end": 64.66
+    },
+    {
+      "word": " is",
+      "start": 64.66,
+      "end": 64.96
+    },
+    {
+      "word": " blue,",
+      "start": 64.96,
+      "end": 65.32
+    },
+    {
+      "word": " but",
+      "start": 65.38,
+      "end": 65.62
+    },
+    {
+      "word": " because",
+      "start": 65.62,
+      "end": 65.94
+    },
+    {
+      "word": " the",
+      "start": 65.94,
+      "end": 66.14
+    },
+    {
+      "word": " light",
+      "start": 66.14,
+      "end": 66.28
+    },
+    {
+      "word": " is.",
+      "start": 66.28,
+      "end": 66.8
+    },
+    {
+      "word": " At",
+      "start": 68.62,
+      "end": 68.9
+    },
+    {
+      "word": " sunset,",
+      "start": 68.9,
+      "end": 69.26
+    },
+    {
+      "word": " the",
+      "start": 69.5,
+      "end": 69.7
+    },
+    {
+      "word": " light",
+      "start": 69.7,
+      "end": 69.98
+    },
+    {
+      "word": " travels",
+      "start": 69.98,
+      "end": 70.28
+    },
+    {
+      "word": " much",
+      "start": 70.28,
+      "end": 70.68
+    },
+    {
+      "word": " farther",
+      "start": 70.68,
+      "end": 70.92
+    },
+    {
+      "word": " through",
+      "start": 70.92,
+      "end": 71.22
+    },
+    {
+      "word": " the",
+      "start": 71.22,
+      "end": 71.38
+    },
+    {
+      "word": " air,",
+      "start": 71.38,
+      "end": 71.64
+    },
+    {
+      "word": " and",
+      "start": 71.92,
+      "end": 72.1
+    },
+    {
+      "word": " the",
+      "start": 72.1,
+      "end": 72.26
+    },
+    {
+      "word": " blue",
+      "start": 72.26,
+      "end": 72.48
+    },
+    {
+      "word": " is",
+      "start": 72.48,
+      "end": 72.74
+    },
+    {
+      "word": " scattered",
+      "start": 72.74,
+      "end": 72.98
+    },
+    {
+      "word": " away",
+      "start": 72.98,
+      "end": 73.4
+    },
+    {
+      "word": " before",
+      "start": 73.4,
+      "end": 73.64
+    },
+    {
+      "word": " it",
+      "start": 73.64,
+      "end": 73.86
+    },
+    {
+      "word": " reaches",
+      "start": 73.86,
+      "end": 74.04
+    },
+    {
+      "word": " you.",
+      "start": 74.04,
+      "end": 74.66
+    },
+    {
+      "word": " That",
+      "start": 74.7,
+      "end": 74.98
+    },
+    {
+      "word": " is",
+      "start": 74.98,
+      "end": 75.2
+    },
+    {
+      "word": " why",
+      "start": 75.2,
+      "end": 75.46
+    },
+    {
+      "word": " sunsets",
+      "start": 75.46,
+      "end": 75.92
+    },
+    {
+      "word": " turn",
+      "start": 75.92,
+      "end": 76.3
+    },
+    {
+      "word": " red",
+      "start": 76.3,
+      "end": 76.62
+    },
+    {
+      "word": " and",
+      "start": 76.62,
+      "end": 76.84
+    },
+    {
+      "word": " gold.",
+      "start": 76.84,
+      "end": 77.14
+    },
+    {
+      "word": " What",
+      "start": 77.76,
+      "end": 77.94
+    },
+    {
+      "word": " should",
+      "start": 77.94,
+      "end": 78.18
+    },
+    {
+      "word": " science",
+      "start": 78.18,
+      "end": 78.54
+    },
+    {
+      "word": " answer",
+      "start": 78.54,
+      "end": 78.86
+    },
+    {
+      "word": " next?",
+      "start": 78.86,
+      "end": 79.32
+    },
+    {
+      "word": " Tell",
+      "start": 79.74,
+      "end": 79.94
+    },
+    {
+      "word": " me",
+      "start": 79.94,
+      "end": 80.08
+    },
+    {
+      "word": " in",
+      "start": 80.08,
+      "end": 80.14
+    },
+    {
+      "word": " the",
+      "start": 80.14,
+      "end": 80.36
+    },
+    {
+      "word": " comments",
+      "start": 80.36,
+      "end": 80.64
+    },
+    {
+      "word": " and",
+      "start": 80.64,
+      "end": 81.08
+    },
+    {
+      "word": " follow",
+      "start": 81.08,
+      "end": 81.34
+    },
+    {
+      "word": " for",
+      "start": 81.34,
+      "end": 81.58
+    },
+    {
+      "word": " the",
+      "start": 81.58,
+      "end": 81.8
+    },
+    {
+      "word": " answer.",
+      "start": 81.8,
+      "end": 82.0
+    }
+  ],
+  "peak_rss_mb": 321.59375
+}

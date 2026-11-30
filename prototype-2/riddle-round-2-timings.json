@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-2",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 109.48941666666666,
+  "total_synth_seconds": 69.4804937839508,
+  "total_words": 242,
+  "mix_peak": 0.7107528448104858,
+  "mix_rms": 0.05126582086086273,
+  "peak_rss_mb": 718.05078125,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Three riddles. Pause the video and try each one before I reveal the answer \u2014 you get ten seconds each. Get all three, and your brain is officially warmed up.",
+          "dur": 9.85225,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 9.85225
+        }
+      ],
+      "start": 0.0,
+      "end": 9.85225
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I hold your place in a story, but I never read a single word.",
+          "dur": 5.002916666666667,
+          "seg": "beat01_part0.wav",
+          "start": 10.20225,
+          "end": 15.205166666666667
+        },
+        {
+          "speak": "Clue two: I slip between the pages and wait for you to come back.",
+          "dur": 3.7812916666666667,
+          "seg": "beat01_part1.wav",
+          "start": 15.455166666666667,
+          "end": 19.236458333333335
+        },
+        {
+          "speak": "Clue three: lose me, and you lose your place. Ten seconds, go.",
+          "dur": 3.871875,
+          "seg": "beat01_part2.wav",
+          "start": 19.486458333333335,
+          "end": 23.358333333333334
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 10.20225,
+      "end": 23.358333333333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 23.708333333333336,
+      "end": 33.708333333333336
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A bookmark. It holds your place, but it never reads a word.",
+          "dur": 3.3720833333333333,
+          "seg": "beat03_part0.wav",
+          "start": 34.05833333333334,
+          "end": 37.43041666666667
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 34.05833333333334,
+      "end": 38.93041666666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two \u2014 this one looks easy until the third clue. Clue one: I have three eyes, but I never blink.",
+          "dur": 5.896708333333334,
+          "seg": "beat04_part0.wav",
+          "start": 39.280416666666675,
+          "end": 45.17712500000001
+        },
+        {
+          "speak": "Clue two: I tell you when to stop and when to go, but I never say a word.",
+          "dur": 4.0757916666666665,
+          "seg": "beat04_part1.wav",
+          "start": 45.42712500000001,
+          "end": 49.50291666666668
+        },
+        {
+          "speak": "Clue three: red means wait, green means go \u2014 I change my mind all day. Ten seconds, go.",
+          "dur": 6.072291666666667,
+          "seg": "beat04_part2.wav",
+          "start": 49.75291666666668,
+          "end": 55.82520833333334
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 39.280416666666675,
+      "end": 55.82520833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 56.175208333333345,
+      "end": 66.17520833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A traffic light. Three eyes, no words \u2014 just red, yellow, and green.",
+          "dur": 4.367291666666667,
+          "seg": "beat06_part0.wav",
+          "start": 66.52520833333334,
+          "end": 70.89250000000001
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 66.52520833333334,
+      "end": 72.39250000000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: the more you use me, the shorter I get.",
+          "dur": 5.994208333333333,
+          "seg": "beat07_part0.wav",
+          "start": 72.7425,
+          "end": 78.73670833333334
+        },
+        {
+          "speak": "Clue two: I leave my mark everywhere I go, but I never speak.",
+          "dur": 3.7185,
+          "seg": "beat07_part1.wav",
+          "start": 78.98670833333334,
+          "end": 82.70520833333335
+        },
+        {
+          "speak": "Clue three: when I get it wrong, you rub it out and I try again. Ten seconds, go.",
+          "dur": 4.952333333333334,
+          "seg": "beat07_part2.wav",
+          "start": 82.95520833333335,
+          "end": 87.90754166666667
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 72.7425,
+      "end": 87.90754166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 88.25754166666667,
+      "end": 98.25754166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A pencil. It gets shorter with every word it writes.",
+          "dur": 3.1000833333333335,
+          "seg": "beat09_part0.wav",
+          "start": 98.60754166666666,
+          "end": 101.707625
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 98.60754166666666,
+      "end": 103.207625,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you solve? Tell me your score in the comments, and send this to a friend who thinks they are clever.",
+          "dur": 5.931791666666666,
+          "seg": "beat10_part0.wav",
+          "start": 103.55762499999999,
+          "end": 109.48941666666666
+        }
+      ],
+      "start": 103.55762499999999,
+      "end": 109.48941666666666
+    }
+  ]
+}

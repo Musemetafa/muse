@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-6",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 97.89624999999998,
+  "total_synth_seconds": 196.85147857666016,
+  "total_words": 192,
+  "mix_peak": 0.5031918883323669,
+  "mix_rms": 0.050993748009204865,
+  "peak_rss_mb": 647.07421875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "This is a general knowledge quiz \u2014 five questions. Pause the video on each one, and try it before I reveal the answer.",
+          "dur": 7.426166666666667,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 7.426166666666667
+        }
+      ],
+      "start": 0.0,
+      "end": 7.426166666666667
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, and this one is a warm-up. What is the largest planet in our solar system?",
+          "dur": 5.35725,
+          "seg": "beat01_part0.wav",
+          "start": 7.776166666666667,
+          "end": 13.133416666666665
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 7.776166666666667,
+      "end": 13.133416666666665
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 13.483416666666665,
+      "end": 18.483416666666663
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Jupiter. It is about 11 times wider than Earth.",
+          "dur": 2.9920416666666667,
+          "seg": "beat03_part0.wav",
+          "start": 18.833416666666665,
+          "end": 21.82545833333333
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 18.833416666666665,
+      "end": 23.32545833333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. Which ocean is the smallest in the world?",
+          "dur": 3.21625,
+          "seg": "beat04_part0.wav",
+          "start": 23.67545833333333,
+          "end": 26.89170833333333
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 23.67545833333333,
+      "end": 26.89170833333333
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 27.24170833333333,
+      "end": 32.241708333333335
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The Arctic Ocean. It is about one and a half times the size of the United States.",
+          "dur": 4.728416666666667,
+          "seg": "beat06_part0.wav",
+          "start": 32.59170833333334,
+          "end": 37.320125000000004
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 32.59170833333334,
+      "end": 38.820125000000004,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three \u2014 and this one catches almost everyone. What is the capital of the United States?",
+          "dur": 5.828416666666667,
+          "seg": "beat07_part0.wav",
+          "start": 39.170125000000006,
+          "end": 44.998541666666675
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 39.170125000000006,
+      "end": 44.998541666666675
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 45.34854166666668,
+      "end": 50.34854166666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Washington, D.C. New York City is the biggest city, but it is not the capital.",
+          "dur": 5.336666666666667,
+          "seg": "beat09_part0.wav",
+          "start": 50.69854166666668,
+          "end": 56.035208333333344
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 50.69854166666668,
+      "end": 57.535208333333344,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four \u2014 the hardest one so far. Which lake is the deepest in the world?",
+          "dur": 4.749041666666667,
+          "seg": "beat10_part0.wav",
+          "start": 57.885208333333345,
+          "end": 62.63425000000001
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 57.885208333333345,
+      "end": 62.63425000000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 62.98425000000001,
+      "end": 67.98425
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Lake Baikal. The deepest lake on Earth \u2014 and it holds about a fifth of the world's fresh water.",
+          "dur": 5.111875,
+          "seg": "beat12_part0.wav",
+          "start": 68.33425,
+          "end": 73.446125
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 68.33425,
+      "end": 74.946125,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. Which planet spins backwards?",
+          "dur": 4.425375,
+          "seg": "beat13_part0.wav",
+          "start": 75.29612499999999,
+          "end": 79.72149999999999
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 75.29612499999999,
+      "end": 79.72149999999999
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 80.07149999999999,
+      "end": 85.07149999999999
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Venus. It spins backwards \u2014 the Sun rises in the west there.",
+          "dur": 3.976583333333333,
+          "seg": "beat15_part0.wav",
+          "start": 85.42149999999998,
+          "end": 89.39808333333332
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 85.42149999999998,
+      "end": 90.89808333333332,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the capital question catch you? Tell me in the comments \u2014 and follow for round seven.",
+          "dur": 6.648166666666667,
+          "seg": "beat16_part0.wav",
+          "start": 91.24808333333331,
+          "end": 97.89624999999998
+        }
+      ],
+      "start": 91.24808333333331,
+      "end": 97.89624999999998
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+  "video": "trivia-quiz-round-5.mp4",
+  "frames_checked": 2806,
+  "frames_failed": 211,
+  "passed": false,
+  "violations": [
+    {
+      "frame": 1577,
+      "t": 52.567,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1578,
+      "t": 52.6,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1579,
+      "t": 52.633,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1580,
+      "t": 52.667,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1581,
+      "t": 52.7,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1582,
+      "t": 52.733,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1583,
+      "t": 52.767,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1584,
+      "t": 52.8,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1585,
+      "t": 52.833,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1586,
+      "t": 52.867,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1587,
+      "t": 52.9,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1588,
+      "t": 52.933,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1589,
+      "t": 52.967,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1590,
+      "t": 53.0,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1591,
+      "t": 53.033,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1592,
+      "t": 53.067,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1593,
+      "t": 53.1,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1594,
+      "t": 53.133,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1595,
+      "t": 53.167,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 1596,
+      "t": 53.2,
+      "violations": [
+        {
+          "label": "question",
+          "box": [
+            217,
+            801,
+            383,
+            850
+          ],
+          "edges": [
+            "bottom"
+          ]
+        }
+      ]
+    }
+  ]
+}

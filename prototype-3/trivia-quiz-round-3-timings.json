@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-3",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 97.23033333333333,
+  "total_synth_seconds": 55.63048076629639,
+  "total_words": 183,
+  "mix_peak": 0.5925102829933167,
+  "mix_rms": 0.05130065605044365,
+  "peak_rss_mb": 705.72265625,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "This is a general knowledge quiz \u2014 five questions, and one of them catches almost everyone. See how many you can get right, and drop your score in the comments when you are done.",
+          "dur": 10.02575,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 10.02575
+        }
+      ],
+      "start": 0.0,
+      "end": 10.02575
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, and this one is a warm-up. Which animal is the fastest land animal in the world?",
+          "dur": 5.7240416666666665,
+          "seg": "beat01_part0.wav",
+          "start": 10.37575,
+          "end": 16.09979166666667
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 10.37575,
+      "end": 16.09979166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 16.44979166666667,
+      "end": 21.44979166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The cheetah. It can run about sixty miles an hour in short bursts.",
+          "dur": 3.8480416666666666,
+          "seg": "beat03_part0.wav",
+          "start": 21.79979166666667,
+          "end": 25.647833333333338
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 21.79979166666667,
+      "end": 27.147833333333338,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. Only one mammal can truly fly. Which mammal can fly?",
+          "dur": 4.682333333333333,
+          "seg": "beat04_part0.wav",
+          "start": 27.49783333333334,
+          "end": 32.18016666666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 27.49783333333334,
+      "end": 32.18016666666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 32.53016666666667,
+      "end": 37.53016666666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A bat. It is the only mammal that can truly fly.",
+          "dur": 3.0925416666666665,
+          "seg": "beat06_part0.wav",
+          "start": 37.880166666666675,
+          "end": 40.972708333333344
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 37.880166666666675,
+      "end": 42.472708333333344,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three. Which planet is closest to the Sun?",
+          "dur": 3.032208333333333,
+          "seg": "beat07_part0.wav",
+          "start": 42.822708333333345,
+          "end": 45.85491666666668
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 42.822708333333345,
+      "end": 45.85491666666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 46.20491666666668,
+      "end": 51.20491666666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mercury. It is the closest planet to the Sun.",
+          "dur": 2.750625,
+          "seg": "beat09_part0.wav",
+          "start": 51.554916666666685,
+          "end": 54.305541666666684
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 51.554916666666685,
+      "end": 55.805541666666684,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four \u2014 and this one catches almost everyone. What is the main language spoken in Brazil?",
+          "dur": 5.937833333333334,
+          "seg": "beat10_part0.wav",
+          "start": 56.155541666666686,
+          "end": 62.09337500000002
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 56.155541666666686,
+      "end": 62.09337500000002
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 62.443375000000024,
+      "end": 67.44337500000003
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Portuguese. Not Spanish \u2014 Portuguese is Brazil's official language.",
+          "dur": 4.489625,
+          "seg": "beat12_part0.wav",
+          "start": 67.79337500000003,
+          "end": 72.28300000000003
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 67.79337500000003,
+      "end": 73.78300000000003,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. How many bones does an adult human have?",
+          "dur": 5.334666666666666,
+          "seg": "beat13_part0.wav",
+          "start": 74.13300000000002,
+          "end": 79.46766666666669
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 74.13300000000002,
+      "end": 79.46766666666669
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 79.81766666666668,
+      "end": 84.81766666666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Two hundred six. Babies start with about two hundred seventy.",
+          "dur": 3.7304583333333334,
+          "seg": "beat15_part0.wav",
+          "start": 85.16766666666668,
+          "end": 88.89812500000001
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 85.16766666666668,
+      "end": 90.39812500000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the Brazil question catch you? Tell me in the comments \u2014 and follow for round four.",
+          "dur": 6.482208333333333,
+          "seg": "beat16_part0.wav",
+          "start": 90.748125,
+          "end": 97.23033333333333
+        }
+      ],
+      "start": 90.748125,
+      "end": 97.23033333333333
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-5",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 102.51566666666665,
+  "total_synth_seconds": 199.60935020446777,
+  "total_words": 213,
+  "mix_peak": 0.6428332328796387,
+  "mix_rms": 0.05067161098122597,
+  "peak_rss_mb": 698.91015625,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "These are riddles with answers \u2014 three everyday riddles. Most people guess a raincoat on the first one, and the clues prove them wrong. Here it is.",
+          "dur": 8.581291666666667,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 8.581291666666667
+        }
+      ],
+      "start": 0.0,
+      "end": 8.581291666666667
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I open up when the rain starts, and I fold away when it stops.",
+          "dur": 4.973458333333333,
+          "seg": "beat01_part0.wav",
+          "start": 8.931291666666667,
+          "end": 13.90475
+        },
+        {
+          "speak": "Clue two: I keep you dry, but I get wet myself.",
+          "dur": 2.9707916666666665,
+          "seg": "beat01_part1.wav",
+          "start": 14.15475,
+          "end": 17.125541666666667
+        },
+        {
+          "speak": "Clue three: you hold me over your head, but I am not a hat. Ten seconds, go.",
+          "dur": 4.612916666666667,
+          "seg": "beat01_part2.wav",
+          "start": 17.375541666666667,
+          "end": 21.988458333333334
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 8.931291666666667,
+      "end": 21.988458333333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 22.338458333333335,
+      "end": 32.338458333333335
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "An umbrella. It opens for the rain and folds away.",
+          "dur": 3.082375,
+          "seg": "beat03_part0.wav",
+          "start": 32.68845833333334,
+          "end": 35.770833333333336
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 32.68845833333334,
+      "end": 37.270833333333336,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two \u2014 this one looks easy until the third clue. Clue one: I have two blades, but I never cut myself.",
+          "dur": 6.318625,
+          "seg": "beat04_part0.wav",
+          "start": 37.62083333333334,
+          "end": 43.939458333333334
+        },
+        {
+          "speak": "Clue two: I need two fingers to work, but I have no hands.",
+          "dur": 3.5258333333333334,
+          "seg": "beat04_part1.wav",
+          "start": 44.189458333333334,
+          "end": 47.715291666666666
+        },
+        {
+          "speak": "Clue three: I cut paper all day, but I never get tired. Ten seconds, go.",
+          "dur": 4.867166666666667,
+          "seg": "beat04_part2.wav",
+          "start": 47.965291666666666,
+          "end": 52.832458333333335
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 37.62083333333334,
+      "end": 52.832458333333335
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 53.18245833333334,
+      "end": 63.18245833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Scissors. Two blades that cut, but never cut themselves.",
+          "dur": 3.3103333333333333,
+          "seg": "beat06_part0.wav",
+          "start": 63.53245833333334,
+          "end": 66.84279166666667
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 63.53245833333334,
+      "end": 68.34279166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: I hum all day, but I never sing.",
+          "dur": 5.751375,
+          "seg": "beat07_part0.wav",
+          "start": 68.69279166666666,
+          "end": 74.44416666666666
+        },
+        {
+          "speak": "Clue two: I keep your food cold, but I never feel cold.",
+          "dur": 3.2677916666666667,
+          "seg": "beat07_part1.wav",
+          "start": 74.69416666666666,
+          "end": 77.96195833333333
+        },
+        {
+          "speak": "Clue three: open me at midnight, and I light up. Ten seconds, go.",
+          "dur": 3.9745,
+          "seg": "beat07_part2.wav",
+          "start": 78.21195833333333,
+          "end": 82.18645833333333
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 68.69279166666666,
+      "end": 82.18645833333333
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 82.53645833333333,
+      "end": 92.53645833333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A refrigerator. It hums all day but never sings.",
+          "dur": 3.2659166666666666,
+          "seg": "beat09_part0.wav",
+          "start": 92.88645833333332,
+          "end": 96.15237499999999
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 92.88645833333332,
+      "end": 97.65237499999999,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you solve? Drop your score in the comments, and follow for round six.",
+          "dur": 4.5132916666666665,
+          "seg": "beat10_part0.wav",
+          "start": 98.00237499999999,
+          "end": 102.51566666666665
+        }
+      ],
+      "start": 98.00237499999999,
+      "end": 102.51566666666665
+    }
+  ]
+}

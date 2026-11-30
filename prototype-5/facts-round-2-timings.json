@@ -1,0 +1,242 @@
+{
+  "id": "facts-round-2",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 92.61224999999999,
+  "total_synth_seconds": 189.1186294555664,
+  "total_words": 172,
+  "mix_peak": 0.5273320078849792,
+  "mix_rms": 0.050296466797590256,
+  "peak_rss_mb": 636.8359375,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "These are did you know facts \u2014 five facts, and one of them is a myth. Which one?",
+          "dur": 4.492708333333334,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 4.492708333333334
+        }
+      ],
+      "start": 0.0,
+      "end": 4.492708333333334
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact one. True or false: Cleopatra lived closer to the Moon landing than to the Great Pyramid?",
+          "dur": 6.027041666666666,
+          "seg": "beat01_part0.wav",
+          "start": 4.842708333333333,
+          "end": 10.86975
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 4.842708333333333,
+      "end": 10.86975
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 11.21975,
+      "end": 16.219749999999998
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Cleopatra lived closer to the Moon landing.",
+          "dur": 2.9086666666666665,
+          "seg": "beat03_part0.wav",
+          "start": 16.56975,
+          "end": 19.478416666666664
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 16.56975,
+      "end": 20.978416666666664,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact two. True or false: a day on Venus is longer than a year on Venus?",
+          "dur": 4.841958333333333,
+          "seg": "beat04_part0.wav",
+          "start": 21.328416666666666,
+          "end": 26.170375
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 21.328416666666666,
+      "end": 26.170375
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 26.520375,
+      "end": 31.520375
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. One day on Venus lasts longer than its year.",
+          "dur": 3.1354583333333332,
+          "seg": "beat06_part0.wav",
+          "start": 31.870375000000003,
+          "end": 35.005833333333335
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 31.870375000000003,
+      "end": 36.505833333333335,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact three \u2014 and this one catches almost everyone. True or false: you swallow eight spiders a year in your sleep?",
+          "dur": 6.774916666666667,
+          "seg": "beat07_part0.wav",
+          "start": 36.85583333333334,
+          "end": 43.630750000000006
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 36.85583333333334,
+      "end": 43.630750000000006
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 43.98075000000001,
+      "end": 48.98075000000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "False. It is a myth \u2014 spiders avoid sleeping humans.",
+          "dur": 3.4727916666666667,
+          "seg": "beat09_part0.wav",
+          "start": 49.33075000000001,
+          "end": 52.803541666666675
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 49.33075000000001,
+      "end": 54.303541666666675,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact four. True or false: wombats poop in cubes?",
+          "dur": 3.64225,
+          "seg": "beat10_part0.wav",
+          "start": 54.653541666666676,
+          "end": 58.29579166666667
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 54.653541666666676,
+      "end": 58.29579166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 58.645791666666675,
+      "end": 63.645791666666675
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Wombat poop really comes out in cubes.",
+          "dur": 2.7675833333333335,
+          "seg": "beat12_part0.wav",
+          "start": 63.995791666666676,
+          "end": 66.76337500000001
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 63.995791666666676,
+      "end": 68.26337500000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact five, the last one \u2014 and the hardest. True or false: there are more possible chess games than atoms in the universe?",
+          "dur": 7.223083333333333,
+          "seg": "beat13_part0.wav",
+          "start": 68.613375,
+          "end": 75.83645833333334
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 68.613375,
+      "end": 75.83645833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 76.18645833333333,
+      "end": 81.18645833333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Chess has more possible games than atoms.",
+          "dur": 2.9673333333333334,
+          "seg": "beat15_part0.wav",
+          "start": 81.53645833333333,
+          "end": 84.50379166666666
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 81.53645833333333,
+      "end": 86.00379166666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the spider myth catch you? Tell me in the comments \u2014 and follow for round six.",
+          "dur": 6.2584583333333335,
+          "seg": "beat16_part0.wav",
+          "start": 86.35379166666665,
+          "end": 92.61224999999999
+        }
+      ],
+      "start": 86.35379166666665,
+      "end": 92.61224999999999
+    }
+  ]
+}

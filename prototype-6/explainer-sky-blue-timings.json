@@ -1,0 +1,93 @@
+{
+  "id": "explainer-sky-blue",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 82.21741666666665,
+  "total_synth_seconds": 200.22375226020813,
+  "total_words": 249,
+  "mix_peak": 0.4725590944290161,
+  "mix_rms": 0.05875564366579056,
+  "peak_rss_mb": 927.640625,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Why is the sky blue? The answer is simpler than you think, and it comes in three steps. Here is step one.",
+          "dur": 6.125166666666667,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 6.125166666666667
+        }
+      ],
+      "start": 0.0,
+      "end": 6.125166666666667
+    },
+    {
+      "kind": "step",
+      "parts": [
+        {
+          "speak": "Step one. The light from the Sun looks white, but it is really made of every color of the rainbow. You can see those colors when sunlight bends through raindrops \u2014 that is what a rainbow is. So the sky does not start out blue at all. It starts with white light that already holds blue inside it, waiting to be set free.",
+          "dur": 18.778458333333333,
+          "seg": "beat01_part0.wav",
+          "start": 6.4751666666666665,
+          "end": 25.253625
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 6.4751666666666665,
+      "end": 26.753625,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "step",
+      "parts": [
+        {
+          "speak": "Step two. The air above you is full of tiny molecules, far too small to see. When sunlight hits them, they scatter it in every direction \u2014 and they scatter blue light far more than red, because blue travels in shorter, choppier waves. Scientists call this Rayleigh scattering, and it is the whole secret of the blue sky.",
+          "dur": 19.66658333333333,
+          "seg": "beat02_part0.wav",
+          "start": 27.103625,
+          "end": 46.77020833333333
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 27.103625,
+      "end": 48.27020833333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "step",
+      "parts": [
+        {
+          "speak": "Step three. That scattered blue light reaches your eyes from every part of the sky at once. The air itself has no color at all \u2014 but the blue light bouncing off it fills the whole sky. So wherever you look up, on a clear day, the sky looks blue \u2014 not because the air is blue, but because the light is.",
+          "dur": 18.144541666666665,
+          "seg": "beat03_part0.wav",
+          "start": 48.62020833333333,
+          "end": 66.76474999999999
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 48.62020833333333,
+      "end": 68.26474999999999,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "At sunset, the light travels much farther through the air, and the blue is scattered away before it reaches you \u2014 that is why sunsets turn red and gold. What should science answer next? Tell me in the comments, and follow for the answer.",
+          "dur": 13.602666666666666,
+          "seg": "beat04_part0.wav",
+          "start": 68.61474999999999,
+          "end": 82.21741666666665
+        }
+      ],
+      "start": 68.61474999999999,
+      "end": 82.21741666666665
+    }
+  ]
+}

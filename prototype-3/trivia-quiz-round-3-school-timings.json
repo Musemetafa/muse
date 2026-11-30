@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-3-school",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 95.07733333333331,
+  "total_synth_seconds": 54.09332251548767,
+  "total_words": 167,
+  "mix_peak": 0.5253499150276184,
+  "mix_rms": 0.05072661489248276,
+  "peak_rss_mb": 686.7734375,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "This is a school subjects quiz \u2014 five questions from math, science, history, and geography. One of them catches almost everyone, so see how many you can get right.",
+          "dur": 10.387666666666666,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 10.387666666666666
+        }
+      ],
+      "start": 0.0,
+      "end": 10.387666666666666
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, a warm-up from math. What is seven times eight?",
+          "dur": 3.7587916666666668,
+          "seg": "beat01_part0.wav",
+          "start": 10.737666666666666,
+          "end": 14.496458333333333
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 10.737666666666666,
+      "end": 14.496458333333333
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 14.846458333333333,
+      "end": 19.84645833333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Fifty-six. Seven times eight is fifty-six.",
+          "dur": 3.0280833333333335,
+          "seg": "beat03_part0.wav",
+          "start": 20.196458333333332,
+          "end": 23.224541666666667
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 20.196458333333332,
+      "end": 24.724541666666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two, from science. What gas do plants take in from the air?",
+          "dur": 4.21725,
+          "seg": "beat04_part0.wav",
+          "start": 25.07454166666667,
+          "end": 29.29179166666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 25.07454166666667,
+      "end": 29.29179166666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 29.64179166666667,
+      "end": 34.64179166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Carbon dioxide. Plants take it in and give out oxygen.",
+          "dur": 3.5664166666666666,
+          "seg": "beat06_part0.wav",
+          "start": 34.99179166666667,
+          "end": 38.55820833333334
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 34.99179166666667,
+      "end": 40.05820833333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three, from history. Who was the first president of the United States?",
+          "dur": 4.653416666666667,
+          "seg": "beat07_part0.wav",
+          "start": 40.40820833333334,
+          "end": 45.06162500000001
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 40.40820833333334,
+      "end": 45.06162500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 45.41162500000001,
+      "end": 50.41162500000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "George Washington. He was the first president of the United States.",
+          "dur": 4.031458333333333,
+          "seg": "beat09_part0.wav",
+          "start": 50.76162500000001,
+          "end": 54.79308333333334
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 50.76162500000001,
+      "end": 56.29308333333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four \u2014 and this one catches almost everyone. What is the capital of Australia?",
+          "dur": 5.212958333333333,
+          "seg": "beat10_part0.wav",
+          "start": 56.643083333333344,
+          "end": 61.85604166666668
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 56.643083333333344,
+      "end": 61.85604166666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 62.20604166666668,
+      "end": 67.20604166666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Canberra. Not Sydney \u2014 Canberra is Australia's capital.",
+          "dur": 3.523,
+          "seg": "beat12_part0.wav",
+          "start": 67.55604166666667,
+          "end": 71.07904166666667
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 67.55604166666667,
+      "end": 72.57904166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. What is the longest river in the world?",
+          "dur": 4.949041666666667,
+          "seg": "beat13_part0.wav",
+          "start": 72.92904166666666,
+          "end": 77.87808333333334
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 72.92904166666666,
+      "end": 77.87808333333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 78.22808333333333,
+      "end": 83.22808333333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The Nile. About four thousand one hundred miles long.",
+          "dur": 2.9812083333333335,
+          "seg": "beat15_part0.wav",
+          "start": 83.57808333333332,
+          "end": 86.55929166666665
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 83.57808333333332,
+      "end": 88.05929166666665,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the capital question catch you? Tell me in the comments \u2014 and follow for the next round.",
+          "dur": 6.668041666666666,
+          "seg": "beat16_part0.wav",
+          "start": 88.40929166666665,
+          "end": 95.07733333333331
+        }
+      ],
+      "start": 88.40929166666665,
+      "end": 95.07733333333331
+    }
+  ]
+}

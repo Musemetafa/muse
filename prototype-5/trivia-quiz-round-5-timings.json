@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-5",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 93.52724999999998,
+  "total_synth_seconds": 187.3117127418518,
+  "total_words": 175,
+  "mix_peak": 0.5804265737533569,
+  "mix_rms": 0.05055081471800804,
+  "peak_rss_mb": 635.3359375,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "This is a general knowledge quiz \u2014 five questions, and one answer is NOT what you think. Can you spot it?",
+          "dur": 6.117,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 6.117
+        }
+      ],
+      "start": 0.0,
+      "end": 6.117
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, and this one is a warm-up. What is the largest mammal in the world?",
+          "dur": 4.700958333333333,
+          "seg": "beat01_part0.wav",
+          "start": 6.467,
+          "end": 11.167958333333333
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 6.467,
+      "end": 11.167958333333333
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 11.517958333333333,
+      "end": 16.517958333333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The blue whale. It can weigh about 200 tons.",
+          "dur": 3.043083333333333,
+          "seg": "beat03_part0.wav",
+          "start": 16.867958333333334,
+          "end": 19.911041666666666
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 16.867958333333334,
+      "end": 21.411041666666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. Which bird is the only one that can fly backwards?",
+          "dur": 3.89675,
+          "seg": "beat04_part0.wav",
+          "start": 21.761041666666667,
+          "end": 25.657791666666668
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 21.761041666666667,
+      "end": 25.657791666666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 26.00779166666667,
+      "end": 31.00779166666667
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The hummingbird. It is the only bird that can.",
+          "dur": 2.6811666666666665,
+          "seg": "beat06_part0.wav",
+          "start": 31.35779166666667,
+          "end": 34.03895833333334
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 31.35779166666667,
+      "end": 35.53895833333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three \u2014 and this one catches almost everyone. What is the largest island in the world?",
+          "dur": 5.774541666666667,
+          "seg": "beat07_part0.wav",
+          "start": 35.88895833333334,
+          "end": 41.663500000000006
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 35.88895833333334,
+      "end": 41.663500000000006
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 42.01350000000001,
+      "end": 47.01350000000001
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Greenland. Australia is a continent, not an island.",
+          "dur": 3.323166666666667,
+          "seg": "beat09_part0.wav",
+          "start": 47.36350000000001,
+          "end": 50.686666666666675
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 47.36350000000001,
+      "end": 52.186666666666675,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four \u2014 the one I promised would surprise you. Which mountain is the tallest when measured from its base to its peak?",
+          "dur": 7.058791666666667,
+          "seg": "beat10_part0.wav",
+          "start": 52.536666666666676,
+          "end": 59.59545833333334
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 52.536666666666676,
+      "end": 59.59545833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 59.94545833333334,
+      "end": 64.94545833333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mauna Kea. From its base, it beats Everest.",
+          "dur": 2.8618333333333332,
+          "seg": "beat12_part0.wav",
+          "start": 65.29545833333333,
+          "end": 68.15729166666667
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 65.29545833333333,
+      "end": 69.65729166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. What is the fastest bird in the world?",
+          "dur": 4.899041666666666,
+          "seg": "beat13_part0.wav",
+          "start": 70.00729166666666,
+          "end": 74.90633333333332
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 70.00729166666666,
+      "end": 74.90633333333332
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 75.25633333333332,
+      "end": 80.25633333333332
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The peregrine falcon. It dives at about 240 miles per hour.",
+          "dur": 4.503583333333333,
+          "seg": "beat15_part0.wav",
+          "start": 80.60633333333331,
+          "end": 85.10991666666665
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 80.60633333333331,
+      "end": 86.60991666666665,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the mountain question catch you? Tell me in the comments \u2014 and follow for round six.",
+          "dur": 6.567333333333333,
+          "seg": "beat16_part0.wav",
+          "start": 86.95991666666664,
+          "end": 93.52724999999998
+        }
+      ],
+      "start": 86.95991666666664,
+      "end": 93.52724999999998
+    }
+  ]
+}

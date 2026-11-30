@@ -1,0 +1,796 @@
+{
+  "id": "trivia-quiz-round-10",
+  "model": "tiny.en",
+  "load_seconds": 2.7300286293029785,
+  "transcribe_seconds": 4.5658252239227295,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "Seven new questions.  Question five is the trap, and question seven counts double.  How many can you get right?  Question one, how many continents are there on Earth?  Comment A, B, C, or D before the reveal.  Seven.  Question two, what is the main ingredient in guacamole?  Comment your letter.  Avocado.  Question three, which planet is known for its rings.  Comment your letter.  Saturn.  Question four, what is the smallest planet in our solar system?  Comment your letter.  Mercury.  Question five, the trap, which metal is the best conductor of electricity?  Comment your letter.  Silver.  Question six, which country invented paper?  Comment your letter.  China.  Question seven, the last one, and it counts double.  Which language has the most native speakers in the world?  Comment your letter.  Mandarin Chinese.  That is your score out of eight with Question seven worth double.  Did the silver question catch you?  Comment your letters below and follow for round eleven.",
+  "reference_words": 156,
+  "hypothesis_words": 156,
+  "wer": 0.0,
+  "wer_edits": 0,
+  "words": [
+    {
+      "word": " Seven",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": " new",
+      "start": 0.4,
+      "end": 0.68
+    },
+    {
+      "word": " questions.",
+      "start": 0.68,
+      "end": 1.14
+    },
+    {
+      "word": " Question",
+      "start": 1.9,
+      "end": 2.02
+    },
+    {
+      "word": " five",
+      "start": 2.02,
+      "end": 2.52
+    },
+    {
+      "word": " is",
+      "start": 2.52,
+      "end": 2.72
+    },
+    {
+      "word": " the",
+      "start": 2.72,
+      "end": 2.94
+    },
+    {
+      "word": " trap,",
+      "start": 2.94,
+      "end": 3.28
+    },
+    {
+      "word": " and",
+      "start": 3.54,
+      "end": 3.76
+    },
+    {
+      "word": " question",
+      "start": 3.76,
+      "end": 4.08
+    },
+    {
+      "word": " seven",
+      "start": 4.08,
+      "end": 4.54
+    },
+    {
+      "word": " counts",
+      "start": 4.54,
+      "end": 4.86
+    },
+    {
+      "word": " double.",
+      "start": 4.86,
+      "end": 5.22
+    },
+    {
+      "word": " How",
+      "start": 5.54,
+      "end": 5.7
+    },
+    {
+      "word": " many",
+      "start": 5.7,
+      "end": 5.9
+    },
+    {
+      "word": " can",
+      "start": 5.9,
+      "end": 6.04
+    },
+    {
+      "word": " you",
+      "start": 6.04,
+      "end": 6.14
+    },
+    {
+      "word": " get",
+      "start": 6.14,
+      "end": 6.36
+    },
+    {
+      "word": " right?",
+      "start": 6.36,
+      "end": 6.74
+    },
+    {
+      "word": " Question",
+      "start": 7.34,
+      "end": 7.48
+    },
+    {
+      "word": " one,",
+      "start": 7.48,
+      "end": 8.04
+    },
+    {
+      "word": " how",
+      "start": 8.26,
+      "end": 8.38
+    },
+    {
+      "word": " many",
+      "start": 8.38,
+      "end": 8.58
+    },
+    {
+      "word": " continents",
+      "start": 8.58,
+      "end": 8.88
+    },
+    {
+      "word": " are",
+      "start": 8.88,
+      "end": 9.12
+    },
+    {
+      "word": " there",
+      "start": 9.12,
+      "end": 9.3
+    },
+    {
+      "word": " on",
+      "start": 9.3,
+      "end": 9.44
+    },
+    {
+      "word": " Earth?",
+      "start": 9.44,
+      "end": 9.8
+    },
+    {
+      "word": " Comment",
+      "start": 10.42,
+      "end": 10.48
+    },
+    {
+      "word": " A,",
+      "start": 10.48,
+      "end": 11.0
+    },
+    {
+      "word": " B,",
+      "start": 11.0,
+      "end": 11.46
+    },
+    {
+      "word": " C,",
+      "start": 11.56,
+      "end": 11.84
+    },
+    {
+      "word": " or",
+      "start": 11.92,
+      "end": 12.18
+    },
+    {
+      "word": " D",
+      "start": 12.18,
+      "end": 12.44
+    },
+    {
+      "word": " before",
+      "start": 12.44,
+      "end": 12.68
+    },
+    {
+      "word": " the",
+      "start": 12.68,
+      "end": 12.92
+    },
+    {
+      "word": " reveal.",
+      "start": 12.92,
+      "end": 13.36
+    },
+    {
+      "word": " Seven.",
+      "start": 18.94,
+      "end": 19.46
+    },
+    {
+      "word": " Question",
+      "start": 21.68,
+      "end": 21.92
+    },
+    {
+      "word": " two,",
+      "start": 21.92,
+      "end": 22.42
+    },
+    {
+      "word": " what",
+      "start": 22.68,
+      "end": 22.84
+    },
+    {
+      "word": " is",
+      "start": 22.84,
+      "end": 23.02
+    },
+    {
+      "word": " the",
+      "start": 23.02,
+      "end": 23.16
+    },
+    {
+      "word": " main",
+      "start": 23.16,
+      "end": 23.32
+    },
+    {
+      "word": " ingredient",
+      "start": 23.32,
+      "end": 23.86
+    },
+    {
+      "word": " in",
+      "start": 23.86,
+      "end": 24.16
+    },
+    {
+      "word": " guacamole?",
+      "start": 24.16,
+      "end": 24.7
+    },
+    {
+      "word": " Comment",
+      "start": 25.14,
+      "end": 25.4
+    },
+    {
+      "word": " your",
+      "start": 25.4,
+      "end": 25.64
+    },
+    {
+      "word": " letter.",
+      "start": 25.64,
+      "end": 25.86
+    },
+    {
+      "word": " Avocado.",
+      "start": 32.8,
+      "end": 33.44
+    },
+    {
+      "word": " Question",
+      "start": 34.84,
+      "end": 34.92
+    },
+    {
+      "word": " three,",
+      "start": 34.92,
+      "end": 35.52
+    },
+    {
+      "word": " which",
+      "start": 35.7,
+      "end": 35.92
+    },
+    {
+      "word": " planet",
+      "start": 35.92,
+      "end": 36.16
+    },
+    {
+      "word": " is",
+      "start": 36.16,
+      "end": 36.42
+    },
+    {
+      "word": " known",
+      "start": 36.42,
+      "end": 36.7
+    },
+    {
+      "word": " for",
+      "start": 36.7,
+      "end": 36.82
+    },
+    {
+      "word": " its",
+      "start": 36.82,
+      "end": 37.02
+    },
+    {
+      "word": " rings.",
+      "start": 37.02,
+      "end": 37.4
+    },
+    {
+      "word": " Comment",
+      "start": 37.94,
+      "end": 37.94
+    },
+    {
+      "word": " your",
+      "start": 37.94,
+      "end": 40.86
+    },
+    {
+      "word": " letter.",
+      "start": 40.86,
+      "end": 40.86
+    },
+    {
+      "word": " Saturn.",
+      "start": 44.48,
+      "end": 44.74
+    },
+    {
+      "word": " Question",
+      "start": 46.98,
+      "end": 47.3
+    },
+    {
+      "word": " four,",
+      "start": 47.3,
+      "end": 47.84
+    },
+    {
+      "word": " what",
+      "start": 48.06,
+      "end": 48.16
+    },
+    {
+      "word": " is",
+      "start": 48.16,
+      "end": 48.32
+    },
+    {
+      "word": " the",
+      "start": 48.32,
+      "end": 48.56
+    },
+    {
+      "word": " smallest",
+      "start": 48.56,
+      "end": 48.9
+    },
+    {
+      "word": " planet",
+      "start": 48.9,
+      "end": 49.22
+    },
+    {
+      "word": " in",
+      "start": 49.22,
+      "end": 49.4
+    },
+    {
+      "word": " our",
+      "start": 49.4,
+      "end": 49.6
+    },
+    {
+      "word": " solar",
+      "start": 49.6,
+      "end": 49.76
+    },
+    {
+      "word": " system?",
+      "start": 49.76,
+      "end": 50.28
+    },
+    {
+      "word": " Comment",
+      "start": 50.84,
+      "end": 50.84
+    },
+    {
+      "word": " your",
+      "start": 50.84,
+      "end": 52.14
+    },
+    {
+      "word": " letter.",
+      "start": 52.14,
+      "end": 52.14
+    },
+    {
+      "word": " Mercury.",
+      "start": 57.3,
+      "end": 57.72
+    },
+    {
+      "word": " Question",
+      "start": 59.440000000000005,
+      "end": 60.2
+    },
+    {
+      "word": " five,",
+      "start": 60.2,
+      "end": 60.82
+    },
+    {
+      "word": " the",
+      "start": 61.08,
+      "end": 61.18
+    },
+    {
+      "word": " trap,",
+      "start": 61.18,
+      "end": 61.56
+    },
+    {
+      "word": " which",
+      "start": 61.88,
+      "end": 62.1
+    },
+    {
+      "word": " metal",
+      "start": 62.1,
+      "end": 62.38
+    },
+    {
+      "word": " is",
+      "start": 62.38,
+      "end": 62.66
+    },
+    {
+      "word": " the",
+      "start": 62.66,
+      "end": 62.78
+    },
+    {
+      "word": " best",
+      "start": 62.78,
+      "end": 63.08
+    },
+    {
+      "word": " conductor",
+      "start": 63.08,
+      "end": 63.48
+    },
+    {
+      "word": " of",
+      "start": 63.48,
+      "end": 63.72
+    },
+    {
+      "word": " electricity?",
+      "start": 63.72,
+      "end": 64.2
+    },
+    {
+      "word": " Comment",
+      "start": 65.02,
+      "end": 65.02
+    },
+    {
+      "word": " your",
+      "start": 65.02,
+      "end": 68.34
+    },
+    {
+      "word": " letter.",
+      "start": 68.34,
+      "end": 68.34
+    },
+    {
+      "word": " Silver.",
+      "start": 71.52,
+      "end": 71.86
+    },
+    {
+      "word": " Question",
+      "start": 74.04,
+      "end": 74.36
+    },
+    {
+      "word": " six,",
+      "start": 74.36,
+      "end": 74.94
+    },
+    {
+      "word": " which",
+      "start": 75.16,
+      "end": 75.42
+    },
+    {
+      "word": " country",
+      "start": 75.42,
+      "end": 75.72
+    },
+    {
+      "word": " invented",
+      "start": 75.72,
+      "end": 76.14
+    },
+    {
+      "word": " paper?",
+      "start": 76.14,
+      "end": 76.58
+    },
+    {
+      "word": " Comment",
+      "start": 77.2,
+      "end": 77.2
+    },
+    {
+      "word": " your",
+      "start": 77.2,
+      "end": 79.58
+    },
+    {
+      "word": " letter.",
+      "start": 79.58,
+      "end": 79.58
+    },
+    {
+      "word": " China.",
+      "start": 83.7,
+      "end": 84.0
+    },
+    {
+      "word": " Question",
+      "start": 85.9,
+      "end": 86.5
+    },
+    {
+      "word": " seven,",
+      "start": 86.5,
+      "end": 87.1
+    },
+    {
+      "word": " the",
+      "start": 87.28,
+      "end": 87.4
+    },
+    {
+      "word": " last",
+      "start": 87.4,
+      "end": 87.68
+    },
+    {
+      "word": " one,",
+      "start": 87.68,
+      "end": 88.02
+    },
+    {
+      "word": " and",
+      "start": 88.14,
+      "end": 88.16
+    },
+    {
+      "word": " it",
+      "start": 88.16,
+      "end": 88.34
+    },
+    {
+      "word": " counts",
+      "start": 88.34,
+      "end": 88.62
+    },
+    {
+      "word": " double.",
+      "start": 88.62,
+      "end": 88.92
+    },
+    {
+      "word": " Which",
+      "start": 89.52,
+      "end": 89.72
+    },
+    {
+      "word": " language",
+      "start": 89.72,
+      "end": 90.1
+    },
+    {
+      "word": " has",
+      "start": 90.1,
+      "end": 90.4
+    },
+    {
+      "word": " the",
+      "start": 90.4,
+      "end": 90.56
+    },
+    {
+      "word": " most",
+      "start": 90.56,
+      "end": 90.8
+    },
+    {
+      "word": " native",
+      "start": 90.8,
+      "end": 91.16
+    },
+    {
+      "word": " speakers",
+      "start": 91.16,
+      "end": 91.52
+    },
+    {
+      "word": " in",
+      "start": 91.52,
+      "end": 91.72
+    },
+    {
+      "word": " the",
+      "start": 91.72,
+      "end": 91.86
+    },
+    {
+      "word": " world?",
+      "start": 91.86,
+      "end": 92.28
+    },
+    {
+      "word": " Comment",
+      "start": 92.72,
+      "end": 92.78
+    },
+    {
+      "word": " your",
+      "start": 92.78,
+      "end": 93.96
+    },
+    {
+      "word": " letter.",
+      "start": 93.96,
+      "end": 93.96
+    },
+    {
+      "word": " Mandarin",
+      "start": 99.12,
+      "end": 99.72
+    },
+    {
+      "word": " Chinese.",
+      "start": 99.72,
+      "end": 100.32
+    },
+    {
+      "word": " That",
+      "start": 102.4,
+      "end": 102.6
+    },
+    {
+      "word": " is",
+      "start": 102.6,
+      "end": 102.76
+    },
+    {
+      "word": " your",
+      "start": 102.76,
+      "end": 103.02
+    },
+    {
+      "word": " score",
+      "start": 103.02,
+      "end": 103.28
+    },
+    {
+      "word": " out",
+      "start": 103.28,
+      "end": 103.44
+    },
+    {
+      "word": " of",
+      "start": 103.44,
+      "end": 103.56
+    },
+    {
+      "word": " eight",
+      "start": 103.56,
+      "end": 103.92
+    },
+    {
+      "word": " with",
+      "start": 103.92,
+      "end": 104.24
+    },
+    {
+      "word": " Question",
+      "start": 104.24,
+      "end": 104.6
+    },
+    {
+      "word": " seven",
+      "start": 104.6,
+      "end": 105.06
+    },
+    {
+      "word": " worth",
+      "start": 105.06,
+      "end": 105.3
+    },
+    {
+      "word": " double.",
+      "start": 105.3,
+      "end": 105.66
+    },
+    {
+      "word": " Did",
+      "start": 106.12,
+      "end": 106.24
+    },
+    {
+      "word": " the",
+      "start": 106.24,
+      "end": 106.44
+    },
+    {
+      "word": " silver",
+      "start": 106.44,
+      "end": 106.6
+    },
+    {
+      "word": " question",
+      "start": 106.6,
+      "end": 107.12
+    },
+    {
+      "word": " catch",
+      "start": 107.12,
+      "end": 107.44
+    },
+    {
+      "word": " you?",
+      "start": 107.44,
+      "end": 107.88
+    },
+    {
+      "word": " Comment",
+      "start": 108.38,
+      "end": 108.38
+    },
+    {
+      "word": " your",
+      "start": 108.38,
+      "end": 108.88
+    },
+    {
+      "word": " letters",
+      "start": 108.88,
+      "end": 108.88
+    },
+    {
+      "word": " below",
+      "start": 108.88,
+      "end": 109.42
+    },
+    {
+      "word": " and",
+      "start": 109.42,
+      "end": 109.78
+    },
+    {
+      "word": " follow",
+      "start": 109.78,
+      "end": 110.06
+    },
+    {
+      "word": " for",
+      "start": 110.06,
+      "end": 110.32
+    },
+    {
+      "word": " round",
+      "start": 110.32,
+      "end": 110.52
+    },
+    {
+      "word": " eleven.",
+      "start": 110.52,
+      "end": 110.78
+    }
+  ],
+  "peak_rss_mb": 285.73828125
+}

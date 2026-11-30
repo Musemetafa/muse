@@ -1,0 +1,223 @@
+{
+  "accent": [
+    255,
+    190,
+    60
+  ],
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "This is a school subjects quiz — five questions from math, science, history, and geography. One of them catches almost everyone, so see how many you can get right.",
+          "subtitle": "5 questions · Math, science, history, geography",
+          "title": "SCHOOL SUBJECTS QUIZ"
+        }
+      ]
+    },
+    {
+      "kind": "ask",
+      "n": 1,
+      "parts": [
+        {
+          "display": "What is seven times eight?",
+          "speak": "Question one, a warm-up from math. What is seven times eight?"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "think",
+      "seconds": 5
+    },
+    {
+      "hold_after": 1.5,
+      "kind": "answer",
+      "n": 1,
+      "parts": [
+        {
+          "answer": "56",
+          "explain": "Seven times eight is fifty-six.",
+          "speak": "Fifty-six. Seven times eight is fifty-six."
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "ask",
+      "n": 2,
+      "parts": [
+        {
+          "display": "What gas do plants take in from the air?",
+          "speak": "Question two, from science. What gas do plants take in from the air?"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "think",
+      "seconds": 5
+    },
+    {
+      "hold_after": 1.5,
+      "kind": "answer",
+      "n": 2,
+      "parts": [
+        {
+          "answer": "CARBON DIOXIDE",
+          "explain": "Plants take in carbon dioxide and give out oxygen.",
+          "speak": "Carbon dioxide. Plants take it in and give out oxygen."
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "ask",
+      "n": 3,
+      "parts": [
+        {
+          "display": "Who was the first president of the United States?",
+          "speak": "Question three, from history. Who was the first president of the United States?"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "think",
+      "seconds": 5
+    },
+    {
+      "hold_after": 1.5,
+      "kind": "answer",
+      "n": 3,
+      "parts": [
+        {
+          "answer": "GEORGE WASHINGTON",
+          "explain": "Washington served as president from seventeen eighty-nine to seventeen ninety-seven.",
+          "speak": "George Washington. He was the first president of the United States."
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "ask",
+      "n": 4,
+      "parts": [
+        {
+          "display": "What is the capital of Australia?",
+          "speak": "Question four — and this one catches almost everyone. What is the capital of Australia?"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "think",
+      "seconds": 5
+    },
+    {
+      "hold_after": 1.5,
+      "kind": "answer",
+      "n": 4,
+      "parts": [
+        {
+          "answer": "CANBERRA",
+          "explain": "Sydney is the biggest city, but Canberra is the capital.",
+          "speak": "Canberra. Not Sydney — Canberra is Australia's capital."
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "ask",
+      "n": 5,
+      "parts": [
+        {
+          "display": "What is the longest river in the world?",
+          "speak": "Question five, the last one — and the hardest. What is the longest river in the world?"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "think",
+      "seconds": 5
+    },
+    {
+      "hold_after": 1.5,
+      "kind": "answer",
+      "n": 5,
+      "parts": [
+        {
+          "answer": "THE NILE",
+          "explain": "The Amazon carries far more water, but the Nile is credited as the longest.",
+          "speak": "The Nile. About four thousand one hundred miles long."
+        }
+      ],
+      "total": 5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the capital question catch you? Tell me in the comments — and follow for the next round.",
+          "subtitle": "Comment your score below · Follow for the next round",
+          "title": "YOUR SCORE?"
+        }
+      ]
+    }
+  ],
+  "bg": [
+    [
+      32,
+      40,
+      88
+    ],
+    [
+      72,
+      48,
+      96
+    ]
+  ],
+  "caption": "School subjects quiz — five questions from math, science, history and geography. How many can you get right? Drop your score in the comments! 🧠 #Quiz #Trivia #SchoolQuiz #GeneralKnowledge #QuizTime",
+  "facts": [
+    {
+      "answer": "56",
+      "fact": "Seven times eight is fifty-six (arithmetic).",
+      "question": "What is seven times eight?",
+      "source": "Arithmetic — no external source needed"
+    },
+    {
+      "answer": "Carbon dioxide",
+      "fact": "Plants take in carbon dioxide from the air and give out oxygen during photosynthesis.",
+      "question": "What gas do plants take in from the air?",
+      "source": "Standard school science — photosynthesis"
+    },
+    {
+      "answer": "George Washington",
+      "fact": "George Washington was the first president of the United States, serving from 1789 to 1797.",
+      "question": "Who was the first president of the United States?",
+      "source": "Britannica, 'George Washington' — https://www.britannica.com/biography/George-Washington"
+    },
+    {
+      "answer": "Canberra",
+      "fact": "Canberra is the national capital of Australia; Sydney is the largest city, not the capital. Canberra was chosen as the capital site in 1908.",
+      "question": "What is the capital of Australia?",
+      "source": "National Capital Authority, 'Canberra, the Seat of Government' — https://www.nca.gov.au/canberra-seat-government"
+    },
+    {
+      "answer": "The Nile",
+      "fact": "The Nile is credited as the longest river in the world at about 6,650 km (4,132 miles); the Amazon is the largest by discharge. Some measurements dispute Nile vs Amazon — the script says 'credited as', not 'proven'.",
+      "question": "What is the longest river in the world?",
+      "source": "Britannica, 'World's largest rivers' — https://mendel-preview.dev-ext.britannica.com/science/river/Distribution-of-rivers-in-nature"
+    }
+  ],
+  "format": "Trivia / Quiz",
+  "fps": 30,
+  "height": 1280,
+  "id": "trivia-quiz-round-3-school",
+  "think_seconds": 5,
+  "topic_phrase": "school subjects quiz",
+  "topic_source": "seed queue §12 #2, DOCUMENTED-OBSERVED (M5 Video A, @quizempire5, 'Can You Guess All 10 School Subjects?'); CSI check NOT yet run — phrase is UNEVIDENCED in CSI",
+  "voice": "af_heart",
+  "width": 720
+}

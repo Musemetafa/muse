@@ -34,6 +34,19 @@ Source discipline follows Module 1: **[OFFICIAL]** = TikTok's own docs / newsroo
 
 ## C2 — Gamification and habit architecture: streaks, loss aversion, variable rewards
 
+**CORRECTION 2026-11-23 (Module 4, `research/gamification-habits-2026-11-23.md`
+§6.1–6.2): two citations in this section failed verification and are
+WITHDRAWN from factory use — do not repeat them. (1) The Duolingo churn
+figures "47% → 28%": no primary source exists; Duolingo does not disclose
+churn in its 10-K, and the vendor sources disagree and misstate checkable
+DAU figures. (2) The "2016 *Frontiers in Psychology* streak study": no
+such paper exists; the real paper is Huynh & Iida (2017, *Asia-Pacific
+Journal of IT and Multimedia*), a much smaller claim (streaks more
+motivating for advanced than beginner learners). The "34 hours = one
+semester" figure is Vesselinov & Grego (2012), company-funded, never
+peer-reviewed, no control group. The corrected citations are in the M4
+report. The rest of this section stands as written.**
+
 **What it is.** The engagement architecture that turns a one-off interaction into a daily ritual: streaks (consecutive-day counters), XP / levels, leaderboards segmented by activity, and variable (unpredictable) rewards. The mechanism most cited is loss aversion (Kahneman & Tversky: losses feel roughly twice as powerful as equal gains) — a long streak becomes an asset the viewer protects — plus variable-ratio reinforcement, the same schedule that makes slot machines and feed-checking compulsive. Duolingo is the documented large-scale case: monthly churn in major markets reportedly fell from 47% (2020) to 28% (early 2024) as gamification deepened, with a 2016 *Frontiers in Psychology* study linking streaks to higher engagement and retention; a 2025 meta-analysis in the *Journal of Computer Assisted Learning* is cited for game-based quiz formats improving achievement, motivation, and engagement.
 
 **Why it might matter.** The factory's commercial goal needs *returning* viewers, not just one viral video — and D5 retention is about a single video, not about return. A quiz factory has natural gamification material no generic creator has: daily rounds, score-keeping ("Day 14 — can you keep your streak?"), recurring characters / difficulty ladders, leaderboards in comments, and "you got 7/10 yesterday, beat it today" framing. All of it is code-generatable: the factory can render streak counters, score cards, and progress visuals deterministically. The risk is real and must be studied, not assumed away: gamification optimises engagement, not learning, and streak-protection can drive speed-running easy content instead of genuine engagement.

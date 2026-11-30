@@ -76,11 +76,14 @@ official platform document that states the rule directly (a policy is a
 rule the moment TikTok publishes it). A practitioner claim never becomes a
 rule on its own authority — it becomes a hypothesis first.
 
-**Current level in every domain below: NONE.** Some adjacent factory
-knowledge exists (the render pipeline, the safe-zone system, the
-experiment protocol) but none of it is professional expertise in the
-domains listed here. Do not let the existence of working code be mistaken
-for the existence of professional judgement.
+**Current level varies by domain — see each domain's "Current level" line below.**
+Modules 1–6 and 18 are done and at LEARNING; the domains they cover are no longer
+NONE. The rest remain NONE except where a module has landed. (Correction
+2026-11-27, restudy §5.6a: the old intro said NONE in every domain while M1–M6 and
+M18 were already done.) Some adjacent factory knowledge exists (the render
+pipeline, the safe-zone system, the experiment protocol) but none of it is
+professional expertise in the domains listed here. Do not let the existence of
+working code be mistaken for the existence of professional judgement.
 
 ---
 
@@ -307,19 +310,17 @@ topic phrase real people search for; place it in the caption, on
 screen, and in the spoken script so the video is findable by search;
 read Creator Search Insights and find content gaps; measure search
 traffic per video.
-**Current level:** NONE.
-**Key questions:** What does TikTok officially confirm about search
-ranking, and what is practitioner inference? Do captions, on-screen
-text, and spoken audio all feed search — and with what weight? How do
-content gaps work, and how are they found? How much of a video's value
-is search value under Creator Rewards?
+**Current level:** LEARNING (Module 6, done 2026-11-23).
 **Sources:** Tier 1 — Newsroom "Creator Search Insights", Newsroom
 Creator Rewards (search value as a formula metric). Tier 3 for the
 three-layer (caption / on-screen / audio) practice, flagged as
 practitioner until our own experiments test it.
 **Becomes a capability via:** a keyword routine added to the video
 build (caption + on-screen + script carry the same topic phrase);
-a search-topic queue in the experiment log; Module 4 report.
+a search-topic queue in the experiment log; Module 6 report.
+Cover/title craft deepens the three-layer practice: see Module 18
+(`research/tiktok-cover-title-craft-2026-11-25.md`) — title = on-screen
+text, description = upload-flow text field (M18 naming).
 
 ### D3 — Google SEO for video
 **What the factory must be able to DO:** judge whether a TikTok-hosted
@@ -345,9 +346,15 @@ what they care about, how they behave on TikTok, what they expect from
 a quiz or riddle video, what feels natural and what feels foreign;
 write questions, jokes, and references that land with a US audience
 instead of reading as translated or generic.
-**Current level:** NONE. The factory's English is untested against a
-real US audience; Mohamed's judgement alone is not a substitute (he
-has said so himself).
+**Current level:** LEARNING (Module 5, 2026-11-23:
+`research/us-audience-2026-11-23.md`). The factory can now state, with labelled
+evidence, that its audience is American adults 18–49 with minors as a material minority
+(~1 in 8, not the majority); that a daily ritual reads as a routine, not pressure, to the
+adult majority when it stays one round a day with no loss language; and that its own
+scripts carry two non-American markers (metric units, "rub it out") to fix. The factory's
+English is still untested against a real US audience; Mohamed's judgement alone is not a
+substitute (he has said so himself). No Studio demographics exist yet — the first read
+outranks this module.
 **Key questions:** Who watches quiz/riddle content on TikTok, and why?
 What do US viewers expect from a 90-second quiz round? Which
 references, phrasings, and humour styles read as natural, and which
@@ -356,9 +363,9 @@ read as imported? What do comments on comparable videos actually say?
 published usage data, large-sample creator analytics). Tier 3 — comment
 analysis on comparable videos (read, not copied). Our own account's
 comments and retention data, once they exist, outrank all of it.
-**Becomes a capability via:** an audience profile document (written
-after Module 3, updated from our own data); writing rules in the
-script templates; Module 3 report.
+**Becomes a capability via:** an audience profile document (this module, updated from our
+own data once Studio demographics exist); writing rules in the script templates (§7 of
+the report); Module 5 report.
 
 ### D5 — Retention science
 **What the factory must be able to DO:** explain, with evidence, why a
@@ -449,7 +456,8 @@ Tier 3 for craft practice. The listening test and the audience's
 retention data are the deciding evidence for voice and pacing.
 **Becomes a capability via:** script templates; motion primitives in
 `factory/icons.py` and the renderer; voice decision after the
-listening test; Module 7 report.
+listening test; Module 7 report. Cover design as a craft object is
+Module 18 (`research/tiktok-cover-title-craft-2026-11-25.md`).
 
 ### D9 — Research and fact-checking for content (factory-added)
 **What the factory must be able to DO:** verify every question, answer,
@@ -524,16 +532,19 @@ timing, post-reveal placement); Module 3 report.
 returning habit — daily rounds, streaks, score-keeping, difficulty
 ladders — using loss aversion and variable rewards honestly, without
 driving shallow speed-running or engagement gaming.
-**Current level:** NONE.
+**Current level:** LEARNING (Module 4, 2026-11-23: `research/gamification-habits-2026-11-23.md`).
 **Key questions:** What makes a viewer come back tomorrow rather than
 watch once? Which streak/score mechanics fit a quiz format, and which
 corrupt it (streak-protection gaming, XP optimised for quantity over
 quality)? Where is the line between a ritual and a compulsion loop
 the factory will not build?
-**Sources:** Tier 3 — Duolingo gamification case (churn figures from
-SEC filings, practitioner analysis); Tier 2 — 2016 *Frontiers in
-Psychology* streak study; 2025 meta-analysis on game-based quiz
-formats. Full citations in Scan 1 (C2).
+**Sources:** Tier 2 — 2025 meta-analysis on game-based quiz formats.
+WITHDRAWN 2026-11-23 (Scan 1 §C2, corrected in M4 rule 12): the Duolingo
+churn figures (47% → 28%) and the "2016 *Frontiers in Psychology* streak
+study" — both failed verification and are removed from this line. The M4
+rules (rules 1–11 below) rest on Wood & Rünger, Fogg, Lally, Hanus & Fox,
+Deci & Ryan, and Kurnaz — none of them depends on the withdrawn citations
+(checked 2026-11-27, restudy §5.6b). Full citations in Scan 1 (C2).
 **Links to:** D7 (brand — rituals are identity), D15 (community —
 leaderboards and shared streaks), D5 (retention — a single video vs
 a returning viewer are different problems).
@@ -752,10 +763,10 @@ recorded here.
 | **1** | **TikTok mastery** — platform mechanics, discovery, TikTok SEO, policies, monetization | D1, D2 (intro), D10 (intro) | The ground rules. Without it the factory could publish something ineligible, unlabelled, or unfindable. Done first, done now. | `research/tiktok-mastery-1-2026-11-22.md` |
 | **2** | **Retention science + hooks** | D5, D6 | The first creative variables the factory will test (hook wording is first in the experiment variable queue; think time is the H3 prediction). Highest leverage on completion, the deciding metric. **Done 2026-11-22.** | `research/retention-hooks-2026-11-22.md` + `factory/HOOKS.md` |
 | **3** | **Curiosity-gap & retrieval-practice science** | D11 | Governs question design; M2's hooks need it. Discovered by Scan 1. **Done 2026-11-22.** | `research/curiosity-science-2026-11-22.md` |
-| **4** | **Gamification & habit architecture** | D12 | The return loop; pairs with D11. Discovered by Scan 1. | `research/gamification-habits-YYYY-MM-DD.md` |
-| **5** | **US audience study** | D4 | Follows the return-loop pair: audience study should test whether *these* mechanics land with *this* audience. | `research/us-audience-YYYY-MM-DD.md` |
-| **6** | **TikTok SEO, deep** — keyword practice, Creator Search Insights routine, search-value measurement | D2 | Needed to pick the next topics from real search demand (content gaps) instead of guessing. Feeds the idea queue. | `research/tiktok-seo-YYYY-MM-DD.md` |
-| **7** | **Performance analysis** — reading TikTok Studio, retention curves, turning numbers into decisions | D8 (analysis), D10 | Needed when the first experiment windows close (7 days after publish). Without it the numbers sit unread. Absorbs the C13 conclusion (Studio exports first, official APIs second, no scrapers). | `research/performance-analysis-YYYY-MM-DD.md` |
+| **4** | **Gamification & habit architecture** | D12 | The return loop; pairs with D11. Discovered by Scan 1. **Done 2026-11-23.** | `research/gamification-habits-2026-11-23.md` |
+| **5** | **US audience study** | D4 | Follows the return-loop pair: audience study should test whether *these* mechanics land with *this* audience. **Done 2026-11-23.** | `research/us-audience-2026-11-23.md` |
+| **6** | **TikTok SEO, deep** — keyword practice, Creator Search Insights routine, search-value measurement | D2 | Needed to pick the next topics from real search demand (content gaps) instead of guessing. Feeds the idea queue. **Done 2026-11-23.** | `research/tiktok-seo-2026-11-23.md` |
+| **7** | **Performance analysis** — reading TikTok Studio, retention curves, turning numbers into decisions | D8 (analysis), D10 | Needed when the first experiment windows close (7 days after publish). Without it the numbers sit unread. Absorbs the C13 conclusion (Studio exports first, official APIs second, no scrapers). **Re-scoped 2026-11-27 (restudy §5.13):** at n≈0 it cannot judge formats; its first deliverable is the restudy + the Phase 3 decision tree. | `research/performance-analysis-YYYY-MM-DD.md` |
 | **8** | **Brand and identity** | D7 | Once the first comparison reports, the factory needs a distinctive identity, not a generic quiz format. Also sets the account name, bio, and series structure. | `research/brand-identity-YYYY-MM-DD.md` |
 | **9** | **Why people follow & share: parasocial, social currency, identity** | D13 | Immediately after brand — it is what a brand does psychologically. Discovered by Scan 1. | `research/follow-share-YYYY-MM-DD.md` |
 | **10** | **Sound design & loudness** | D14 | Immediately before craft-deep; it is the audio spec craft needs. First deliverable: a measurable audio spec enforced by an automated FFmpeg check. Discovered by Scan 1. | `research/sound-design-YYYY-MM-DD.md` |
@@ -766,6 +777,7 @@ recorded here.
 | **15** | **Account operations and standing** | D10 | Mostly covered by the connection research and the experiment protocol. Formalizes the routine. Pulled forward immediately on any strike, removal, or review. C7's comment-bank design is sketched here. | `research/account-operations-YYYY-MM-DD.md` |
 | **16** | **Community & participation mechanics** | D15 | After account ops — it needs a live account with comments. Discovered by Scan 1. | `research/community-YYYY-MM-DD.md` |
 | **17** | **Monetisation ladder beyond Creator Rewards (LIVE / Series / Subscriptions)** | D16 | Last — it needs followers (1,000 for LIVE, 10,000 for the rest). One rule from it is adopted immediately (see D16). Discovered by Scan 1. | `research/monetisation-ladder-YYYY-MM-DD.md` |
+| **18** | **Cover, title, and upload craft** — TikTok's own guidance for covers, titles, descriptions, and upload-time choices | D2, D8 (D1, D10) | Pulled forward out of queue order — done 2026-11-25, before M7. Mohamed pointed out the factory had never researched the basics (cover, title), and that gap is itself evidence it had not mastered TikTok or SEO. | `research/tiktok-cover-title-craft-2026-11-25.md` |
 
 **Queue rules — the queue is open and revisable:**
 - The queue is a priority order, not a prison and not a curriculum to
@@ -809,6 +821,15 @@ recorded here.
    lost Rewards income. Source: practitioner-checked against TikTok's
    own pages — re-verify against TikTok's official pages before any
    Series decision.
+8. **For You 0% is a share of views, not impressions.** Account-level For You 0%
+   means 0% of *views* came from For You; per-video For You impressions are gated
+   behind 100 views on web Studio and were never measured for any video. Never claim
+   "0 impressions" — claim "0 For You views, impressions unmeasured".
+   (Restudy §1, §5.6e.)
+9. **Creator Rewards follower threshold is regional, not global.** Brazil/EEA terms:
+   10,000 followers; Japan/Korea terms: 50,000 followers (both read live
+   2026-11-27). The UK terms version was not verified. Never cite a single global
+   figure. (Restudy §3.5, §5.6g.)
 
 ## Rules adopted from Module 2 (official evidence, or labelled inference)
 
@@ -869,9 +890,400 @@ size / common-mistake; H-M3-2 post-reveal placement (the direct test
 of rule 6); H-M3-3 the "why" line; H-M3-4 the returning question.
 Re-check triggers: first Studio retention curves; H-M3-2's result;
 any replication or extension of Keller et al. 2024; M4's arrival
-(score-keeping is shared D11/D12 territory).
+(score-keeping is shared D11/D12 territory). **M4 has now arrived
+(2026-11-23); the shared territory is settled in M4 §9.4 and rule 6
+below: scores appear at the end of the round, and returning questions
+are a competence loop, not a recap after a reveal.**
 
 ---
+
+## Rules adopted from Module 4 (academic evidence, or labelled inference)
+
+Evidence: `research/gamification-habits-2026-11-23.md`. Level: LEARNING.
+Nothing here is proven about our format — no video of ours has return
+data yet. The return-loop tests are EXP-R1–R7 in the report (§9–§10).
+
+1. **The ritual is the cue; keep it fixed.** Same time, same opening,
+   same round shape, same closing, every day. Vary the questions,
+   never the ritual. (Wood & Rünger 2016; [INFERENCE] for the feed
+   application.)
+2. **Ability first, motivation last.** The return behaviour must be
+   completable in one comment ("7/10") in under five seconds; never
+   add a step to the return path. (Fogg B=MAP; [INFERENCE].)
+3. **The counter is the series', never the viewer's.** On-screen
+   day-counts name the series day. No on-screen claim about a viewer's
+   personal streak, ever — the factory cannot track a viewer, and
+   claiming one would be fabrication. ([INFERENCE]; factory boundary:
+   no deception.)
+4. **Celebrate the count; never threaten its loss.** No "don't break
+   the chain", no countdown, no loss-threat language in scripts,
+   captions, or comments. (Lally et al. 2010 missed-day finding;
+   [INFERENCE] for the wording rule.)
+5. **A missed day is a pause, not a failure.** The weekly reset and
+   the "you're still in" line are standing design, not a fix. (Lally
+   et al. 2010; [INFERENCE].)
+6. **The score must mean the same thing every day.** Same number of
+   questions, same difficulty mix, same scoring — or the score stops
+   being a mastery signal. ([INFERENCE]; factory rule.)
+7. **Leaderboards are weekly, opt-in, segmented, and topless of
+   shame.** Weekly reset; only commenters who posted a score; top
+   three plus most improved; no bottom, no all-time board, no naming
+   of low scorers. Launch only after 4 weeks of ≥10 score comments
+   per week. (Hanus & Fox 2015; Toda et al. 2018; [INFERENCE].)
+8. **SDT is the veto.** Any mechanic that fails autonomy, competence,
+   or relatedness is dropped even if it would raise short-term return
+   signals. (Deci & Ryan; Deci, Koestner & Ryan 1999; factory rule.)
+9. **Extrinsic mechanics stay light.** The questions are the reward;
+   points, counters, and boards are the frame. If the extrinsic layer
+   ever becomes the reason to watch, it has displaced the quiz and
+   must be cut back. (Kurnaz 2025; [INFERENCE].)
+10. **One video a day is the ask — never more.** The loop must not ask
+    a viewer, and especially a minor viewer, for more than one round a
+    day, and must not chain the day's videos into a single session.
+    ([OFFICIAL] — TikTok 60-minute teen default, as reproduced by
+    National PTA; [INFERENCE] for the cap.) **Tension recorded:** the
+    3/day publishing ramp (Mohamed's decision, 2026-11-22) is a
+    *publishing* cadence for the experiment programme, not a *viewer*
+    ask — the return loop must not present three rounds a day as one
+    chain. If return data ever shows the ramp itself drives
+    session-chaining, the ramp yields to this rule.
+11. **A return-loop test wins only on score-comment rate AND follows
+    per view, with completion not falling.** Views alone never
+    demonstrate return. ([INFERENCE]; factory measurement rule.)
+12. **Do not cite the Duolingo churn figures (47% → 28%) or the "2016
+    Frontiers in Psychology streak study".** Both failed verification
+    in this module (M4 §6.1–6.2). The corrected streak citation is
+    Huynh & Iida (2017). Scan 1's C2 citations are corrected, not
+    merely doubted. ([UNPROVEN] — withdrawn claims.)
+
+Queued hypotheses (M4 §9–§10, ready for the experiment log once the
+format is stable): EXP-R1 daily ritual; EXP-R2 series day-count;
+EXP-R3 score card; EXP-R4 returning question; EXP-R5 difficulty
+ladder; EXP-R6 weekly leaderboard (gated — see rule 7); EXP-R7
+mystery question. Full wording and falsifiers in the report.
+Re-check triggers: first score-comment data; any leaderboard launch
+decision; M5's audience finding on whether the audience is largely
+minors; any replication of Hanus & Fox (2015) in a feed context.
+
+---
+
+## Rules adopted from Module 5 (official / academic evidence, or labelled inference)
+
+Evidence: `research/us-audience-2026-11-23.md`. Level: LEARNING.
+Nothing here is proven about our own audience — no Studio data exists yet. These rules
+rest on public evidence (Pew, TikTok's own statements, comparable-video metadata, the
+factory's own script audit); the return-loop tests (EXP-R1–R7) still have to run.
+
+1. **The audience is American adults 18–49, with minors as a material minority (~1 in
+   8), not the majority.** Write for the adult; protect the minor. Never describe the
+   audience as "largely minors" and never design as if teenagers were the typical viewer.
+   ([OFFICIAL] — TikTok: average US user age over 30; [ACADEMIC] — Pew 2025 adoption
+   rates × Census 2024 population: minors ~9–13% of US TikTok users.)
+2. **M4's minor-audience constraints stand, re-grounded.** Design as if minors are
+   watching (one viewer in eight is one); no streak-pressure framing; no personal-data
+   targeting. The constraints now rest on a measured minority share, not on a precaution
+   about an unknown majority. ([OFFICIAL] — TikTok teen defaults; [ACADEMIC] — M4 §7.5
+   adolescent streak evidence; [INFERENCE] for the re-grounding.)
+3. **The format stays general-audience by design.** No child-oriented characters, music,
+   incentives, or school-for-children framing. Any future format or topic choice that
+   could shift the audience younger must be checked against the COPPA directed-to-children
+   factors before it is adopted. ([OFFICIAL] — FTC COPPA guidance; [INFERENCE].)
+4. **Celebrate the count warmly; never threaten its loss — because of the minority, not
+   the majority.** The day-count is an identity marker for the adult majority and a
+   pressure risk for the minor share; the same video reaches both, so loss-threat language
+   stays banned everywhere, while warm celebration is permitted. (Refines M4 rule 4:
+   [ACADEMIC] — Snapchat adolescent evidence; [PRACTITIONER — claim] — Wordle one-a-day
+   design.)
+5. **US customary units first, in narration and on screen.** Feet, miles, square miles,
+   pounds, Fahrenheit. Metric only as a parenthetical for science. (Factory script audit,
+   M5 §6; [PRACTITIONER — claim] — US customary as the everyday system.)
+6. **American spelling and vocabulary, checked per script.** No -our/-re/-ise spellings;
+   apartment/elevator/pants/sweater/sneakers/chips/cookie/trash can/sidewalk/erase — and
+   the false-friend watchlist (pants, chips, first floor, biscuit, football) checked in
+   every question and riddle clue. (US/UK reference tables; factory script audit, M5 §6.)
+7. **Never state a pass rate the factory has not measured.** No "only 1% pass", "90%
+   fail", "only geniuses" in scripts, captions, or on-screen text. Difficulty is stated
+   as a challenge only with evidence for that question. ([PRACTITIONER — claim] — genre
+   convention observed; factory honesty rules M1/M3/M4.)
+8. **The joke is the question, never the viewer.** Humour in the wrong answer and the
+   surprising truth; no sarcasm at the viewer, no mocking low scores. (M4 SDT veto;
+   [INFERENCE].)
+9. **The return-loop verdicts are the test plan.** EXP-R1–R4 survive; EXP-R5 survives
+   with the climax day as an open variable (Tuesday/Wednesday vs Friday); EXP-R6 survives
+   with all M4 gates; EXP-R7 survives with the mystery question framed as a deliberate
+   break. No return-loop test is dropped on audience evidence. ([INFERENCE] from M5 §4.)
+10. **The comparable-video prior for score-comment rate is 0.03%–0.91%.** Judge the
+    factory's first score-comment rates against that range, not against zero and not
+    against an imagined 5%. A rate above ~1% is already at the top of the observed
+    comparable range. (Comparable-video metadata read 2026-11-23, M5 §5.1; n = 2, stated
+    as such.)
+11. **A 90-second round is longer than the genre norm (~76 s).** The length is a
+    policy-driven choice (Creator Rewards 60+ s), not an audience preference. If
+    completion on 90 s rounds is materially below the genre's implied baseline, length is
+    the first suspect. (Comparable-video metadata, M5 §5.1; M1 rule 3.)
+
+Queued hypotheses (M5 §4, §7 — ready for the experiment log once the format is stable):
+EXP-R1–R7 verdicts as stated; W1–W9 as script rules with the falsifiers in M5 §7; the
+Tuesday/Wednesday vs Friday climax-day variant of EXP-R5; the per-topic score-comment
+comparison (W5 falsifier). Re-check triggers: first Studio audience demographics (the
+deciding evidence for M5 §2.2); first score-comment data (the §5.2 gap closes); any
+comment showing a viewer flagging phrasing as foreign (the §7 falsifier); any format or
+topic change that could shift the audience younger (the COPPA check in rule 3).
+
+---
+
+## Rules adopted from Module 6 (official evidence, or labelled inference)
+
+Evidence: `research/tiktok-seo-2026-11-23.md` (2,187 lines). Level: LEARNING.
+Nothing here is proven about our own videos — no search data exists yet. These rules
+rest on TikTok's own statements plus the best practitioner measurement found; the
+hypotheses H-SEO-1–H-SEO-4 still have to run. Two honest gaps from the module: no
+US quiz/trivia search behaviour exists in any source found (the 12-phrase seed queue
+is 10/12 UNEVIDENCED, with exact CSI checks attached — no phrase is a verified content
+gap, because CSI was not opened); and Google Trends per-phrase checking hit HTTP 429
+(hard stop, no data).
+
+Correction 2026-11-27 (restudy §3.6, §5.6f): the Help Center search section,
+opened live 2026-11-27, names content-match, hashtags, and sound as search
+inputs — it does NOT name caption text, on-screen text, or spoken audio. The
+caption/on-screen/spoken layers in rule 1 below rest on a second-hand Creator
+Academy quote (via Captson), not a live open; the spoken layer has no support
+in the opened Help Center page. The three-layer routine stays as factory
+discipline, not as a TikTok-stated requirement.
+
+1. **One topic phrase per video, CSI-verified before build.** Every video carries one
+   topic phrase, verified in Creator Search Insights (popularity score, growth,
+   content-gap flag, related videos inspected) before the script is written. The phrase
+   appears in the caption's first line, on screen in the hook zone from the first frame,
+   and spoken in the intro. ([OFFICIAL — via Captson] Academy relevance sentence and
+   clarity advice; [OFFICIAL] Help Center match-quality statement; [INFERENCE] for the
+   one-phrase constraint and the pre-build timing.)
+2. **Caption form.** The caption opens with the topic phrase in a natural sentence, runs
+   150–300 characters total (hard ceiling 2,200), carries the score prompt once, and ends
+   with 3–5 specific hashtags — never #fyp/#foryou/#viral, never a tag for a topic the
+   video does not cover, never a keyword block. ([OFFICIAL — via Captson] front-loaded
+   relevance and the stuffing myth-bust; [PRACTITIONER-CLAIM] the 150–300 range;
+   [PRACTITIONER-WITH-DATA] the five-hashtag cap; [OFFICIAL — Content Posting API] the
+   2,200 ceiling.)
+3. **No ranking weights, no timing numbers, no multipliers.** The factory never states a
+   weight for caption vs on-screen vs spoken, never states a "first N characters/seconds"
+   ranking rule, never states a search multiplier, and never writes a revenue forecast
+   from search. (The absence in every official source, M6 §2.4; the invented 1.2×–1.5×
+   multiplier is named and rejected in M6 §10.3. This negative rule binds the factory's
+   own reports as much as its videos.)
+4. **Manage Keywords recorded after every publish — recording only.** After each
+   publish, the publisher records the video's auto-assigned keywords verbatim and any
+   result observed. No blocking, no suggesting, on the assumption it affects
+   distribution: its effect is UNPROVEN. If after three publishes there is no
+   observable result, the step is dropped. ([PRACTITIONER-WITH-DATA] the feature
+   exists, April 2026; [UNPROVEN] any effect on metrics. Correction 2026-11-27,
+   restudy §5.8d.)
+5. **Search measured as a share of views, at fixed ages.** Search performance is reported
+   as the Search share of traffic (Studio) plus CSI Analytics' search views/impressions/
+   CTR/average ranking, read at day 7, day 30, and day 90, compared only across videos at
+   the same age. Search earnings are never stated. ([PRACTITIONER-CLAIM] the Studio/CSI
+   instruments; [PRACTITIONER-WITH-DATA] SocialSeal for the age effect.)
+6. **Search is judged late, not at launch.** A video's search performance is judged at day
+   30 at the earliest, and day 90 for a verdict, because the median video ranking in
+   search is 166 days old and a quarter of ranking videos are over a year old.
+   ([PRACTITIONER-WITH-DATA — SocialSeal, 18,140 searches, brand/travel sample, not
+   quiz — the 30/90-day cadence is a prior, not a proof, and M7 may revise it from the
+   factory's own data.)
+7. **Hashtags are labels, capped at five.** Five is the maximum the composer accepts;
+   three to five specific tags is the working range; one format tag, one or two category
+   tags, one topic tag, optionally one series tag. ([PRACTITIONER-WITH-DATA] the cap and
+   the ~5% views / ~9–10% interactions correlation, Metricool 2026, correlational vendor
+   data; [OFFICIAL — via Captson] the relevance requirement.)
+8. **The phrase must agree across layers.** The caption, the on-screen title, and the
+   spoken intro carry the same phrase in the same words and order. A layer that says
+   something different is a defect, and the build's string checks fail it until fixed.
+   ([INFERENCE] from the Academy's clarity framing — factory discipline, not platform
+   fact, revised if evidence ever shows disagreement helps.)
+
+Queued hypotheses (M6 §13 — ready for the experiment log once the first CSI read exists):
+H-SEO-1 one topic phrase in three places vs search share at day 30 (refined from M1);
+H-SEO-2 content-gap topics vs non-gap topics; H-SEO-3 Manage Keywords correction before/
+after; H-SEO-4 search accrues with age (day 7 vs day 90, margin pre-registered once the
+first day-7 figure exists). The keyword routine (M6 §11, six steps + five mechanical
+build checks, new `topic_phrase` / `topic_source` / `caption` script-JSON fields) applies
+from the next video build onward; EXP-001/002/003 pre-date it and are the pre-routine
+baseline. Re-check triggers: first CSI read (content-gap method proven or revised);
+first Studio search-share figures; any TikTok change to the hashtag cap or the Manage
+Keywords panel.
+
+---
+
+## Rules adopted from Module 18 (official evidence, or labelled inference)
+
+Evidence: `research/tiktok-cover-title-craft-2026-11-25.md`. Level: LEARNING.
+Nothing here is proven about our own videos — no cover has been tested
+against another, no title phrase has search data, no video has
+profile-grid traffic yet. Pulled forward out of queue order (done
+2026-11-25, before M7): Mohamed pointed out the factory had never
+researched the basics — how TikTok recommends the video cover and the
+title — and that gap is itself evidence the factory had not mastered
+TikTok or SEO. The module takes the next free number, 18, so no
+existing module is renumbered.
+
+**Naming (factory-wide, from M18 on): title = the on-screen text (the
+title card); description = the upload-flow text field; subtitles = the
+burned-in word-timed subtitle track.** M6's "caption" is the same field
+as the description. TikTok's API calls the description field `title`;
+the factory does not use that wording. (Mohamed corrected the naming
+2026-11-25 ~00:45 UTC.)
+
+1. **The cover is the first frame on web upload — and our first frame
+   is the designed title card.** Studio web offers "Cover: Select a
+   cover image" [OFFICIAL], but whether web allows a custom image
+   upload or only frame-picking is UNVERIFIED — no custom-cover
+   implementation until that is verified. If nothing is chosen, the
+   cover is the first frame [PRACTITIONER — API default 0 ms]. The
+   cover is a profile/search tool, not a For You ranking signal: it
+   does not appear in TikTok's published For You signal lists
+   [OFFICIAL].
+2. **The on-screen title sits in the middle third.** The profile grid
+   shows roughly a 3:4 centre crop of the 9:16 cover [PRACTITIONER —
+   measurement, web only; TikTok publishes no grid-crop figure]. On
+   the 720×1280 canvas that is y ~270–860; our title at y~430
+   complies. Same cover template, fonts, text size, colours and image
+   style every video; text larger than regular on-screen text, one
+   clear subject, text around the subject never on top of it, no black
+   borders, keep text inside the frame [OFFICIAL].
+3. **One searchable phrase per video — spoken first, shown in the
+   title, written in the description's first line.** This is M6 rules
+   1 and 8, restated for the title card. Titles and covers "should
+   clearly showcase your topic" [OFFICIAL]. No invented pass rate
+   anywhere (M5 rule 7); describe content "accurately and
+   objectively" [OFFICIAL].
+4. **Description form: M6 rule 2 stands (150–300 characters, 3–5
+   hashtags).** The Revid 41–80-character figure [PRACTITIONER —
+   data, correlational, among videos with 1,000+ likes] conflicts
+   with M6's 150–300 and is queued as hypothesis H-CT-1 below, not
+   adopted as a rule change. Hashtags: 3–4 preferred (the Revid
+   correlational optimum) within M6's 3–5 range; five is the composer
+   cap [PRACTITIONER-WITH-DATA]; never #FYP [OFFICIAL]; no keyword
+   wall or stuffing — irrelevant or misleading keywords hurt traffic
+   and can flag spam [OFFICIAL].
+5. **AI label: mandatory, and confirmed not to affect distribution.**
+   M1 rule 2 already requires the label on every video. TikTok's own
+   words: "Turning on the AI-generated content setting won't affect
+   the distribution of your video as long as it doesn't violate our
+   Community Guidelines" [OFFICIAL].
+6. **Leave videos up.** For You "generally pull[s] from videos posted
+   within the last 90 days" [OFFICIAL]; do not delete or repost a slow
+   starter. A wrong cover's only certain fix is delete-and-repost
+   (losing views/likes/comments), so the cover is set before Post;
+   post-publication cover editing is UNVERIFIED (conflicting sources)
+   and is not assumed to exist.
+7. **Upload settings.** Duet/Stitch reuse ON (public account) and
+   comments ON unless there is a reason not to; do NOT turn on 18+
+   audience controls for a general quiz [OFFICIAL / OFFICIAL via
+   secondary]. Run Studio's copyright check on web [OFFICIAL].
+   Export the clean master at 1080×1920, no other platform's
+   watermark/logo, no re-upload of a downloaded copy [OFFICIAL —
+   originality / FYF eligibility]. Vertical video filling the 9:16
+   frame, no blurred/black bars [OFFICIAL].
+8. **Sound (brief; the full spec is D14 / Module 10).** Audible sound
+   or original sound from frame one, voice clearly on top [OFFICIAL —
+   sounds aid discovery]. The recommendation system's similarity check
+   replaces near-identical videos (same sound, same visuals) in a
+   feed [OFFICIAL] — do not reuse the same trending sound as every
+   other quiz video, and do not use a trending sound muted to 0% to
+   "borrow" its traffic. The "98% more views" music claim and the
+   "20–30% of voice level" mix figure are UNPROVEN — never cite them
+   as rules.
+9. **The pre-publish checklist is run before every Post.**
+   `factory/PRE_PUBLISH_CHECKLIST.md` (the report's ranked 15-item
+   checklist, every item with its source and evidence strength).
+   (Factory rule; the checklist itself is the capability.)
+
+Queued hypotheses (ready for the experiment log once the format has
+profile/search traffic):
+- **H-CT-1 — description length.** A one-sentence 41–80-character
+  description (phrase first, 3–4 hashtags) vs the current 150–300-
+  character form, judged on search share at day 30 (M6 rule 6
+  cadence). Falsifier: no difference in search share at day 30, or
+  worse.
+- **H-CT-2 — cover title wording.** A cover title stating the topic
+  plainly ("Hard Geography Quiz — 5 Questions") vs a curiosity-gap
+  stakes line ("Only 1% Get Q3" — honest difficulty only, never an
+  invented pass rate, M5 rule 7), proxied by profile-grid taps/views
+  on matched pairs once profile traffic exists. Falsifier: no
+  difference in the proxy. Note: Scan 1's C11 (curiosity-gap cover vs
+  auto first frame) is superseded in its original form — our first
+  frame already IS the designed title card, so the variable is the
+  wording, not whether a card exists.
+Re-check triggers: any TikTok change to cover selection on Studio web
+(custom-upload question); any change to the hashtag cap or Manage
+Keywords; any AI-label policy change; any Creator Rewards threshold
+change; first profile-traffic data (cover test H-CT-2); first
+search-share data (title phrase test, H-CT-1); any video flagged by
+Content Check Lite.
+
+**What this module suggests we don't know:** the profile grid as a
+traffic source in its own right (no profile-traffic data, no model of
+grid-tile-to-follow — D7/D15 territory, neither module done); which
+upload-time choices are reachable from the web session the factory
+uses vs app-only (a D10 question — it decides whether the checklist
+can be executed by the loop or needs the app); whether the 3:4 grid
+crop measured on the web matches the app's grid at all (unpublished).
+Links to: D2 (the title phrase is the search instrument), D8 (the
+cover is a design object), D1 (cover selection mechanics and FYF
+eligibility), D10 (Account Check / Content Check, AI label), D14
+(the music-bed question belongs to M10).
+
+---
+
+## Rules adopted from the restudy (2026-11-27 — official evidence, restudy §3)
+
+Evidence: `research/restudy-2026-11-27.md`. Level: LEARNING. The restudy re-read
+TikTok's official pages live on 2026-11-27 and re-audited the factory's own measured
+evidence and its three prior deep-research reports. Its ranked diagnosis:
+automation-operated publishing (§2.1) is the strongest candidate cause of zero
+For You reach; the session/trust composite (§2.2), templated-content FYF-ineligibility
+(§2.3), and region mismatch (§2.4) are weaker or untested. "The videos never enter
+the For You pool" is a strongly-supported hypothesis, not a fact — per-video For You
+impressions were never measured (gated behind 100 views on web Studio).
+
+1. **Automation is prohibited by TikTok, and it is our operating method.**
+   Community Guidelines, Integrity and Authenticity (version released 14 Aug 2025,
+   effective 13 Sep 2025; read live 2026-11-27): "We strictly prohibit automation
+   tools, scripts, or other tricks designed to bypass our systems. These can result
+   in content removal, account bans, or other enforcement." Restricting an account
+   "could include limiting your ability to post new content, appear in top search
+   results, or in the FYF." Every publish from the local browser is a
+   known-policy-risk action. ([OFFICIAL] restudy §3.1.)
+2. **What TikTok does NOT publish (restudy §3.7 — verified 2026-11-27).**
+   No trust/account-health score; no warm-up period for new accounts; no
+   IP/datacenter/VPN/proxy weighting in For You distribution; no "shadowban"
+   status/page/notification; no normal/expected initial view count or "test batch"
+   size; no algorithm weights/formula/watch-time percentages/completion thresholds;
+   no posting-frequency rule, "best time to post", or penalty for posting too
+   often/too close together; no dollar RPM / pay rate for Creator Rewards; no exact
+   strike threshold for a permanent ban or number of FYF-ineligible posts making an
+   account ineligible; no effect of deleting a video on future reach or benefit of
+   deleting low-view videos ("reset"); no statement that spoken audio / auto-captions
+   are indexed for organic search. Any of these stated as a TikTok rule is an error.
+3. **Demoted to unproven hypotheses — do not cite as rules.** Warm-up timelines
+   (3/7/14 days), the "7 videos in 2 days" bot trigger, recovery timelines (48–72 h
+   cooldown, 14–30 days), and a datacenter-IP penalty are practitioner claims with
+   no official basis (restudy §2.6, §3.7). None appears as a rule in this file;
+   where the factory's own records repeat them (STATE.md item 11 narrative), they
+   are records of what practitioners claim, not factory rules. Falsifiers: a video
+   published after a 7-day warm-up still at 0% For You (warm-up); a 3/day cadence
+   gaining For You views (frequency); a video published from a residential IP still
+   at 0% (IP penalty) — none of these tests is currently available within the
+   factory's constraints. (Restudy §5.6d.)
+4. **AI-label suppression is CONTRADICTED; follower count as a cause is
+   CONTRADICTED.** Help Center "About AI-generated content" (read live 2026-11-27):
+   "Note: Turning on the AI-generated content setting won't affect the
+   distribution of your video as long as it doesn't violate our Community
+   Guidelines." Newsroom: "neither follower count nor whether the account has had
+   previous high-performing videos are direct factors in the recommendation system."
+   Neither may be cited as a cause of zero reach. (Restudy §3.2, §3.4.)
+5. **M7 is re-scoped (restudy §5.13).** At n≈0, M7 cannot judge formats. Its first
+   deliverable is the restudy and the Phase 3 decision tree; format-ranking resumes
+   only if distribution appears.
 
 ## What "professional" means here
 

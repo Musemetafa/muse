@@ -1,0 +1,921 @@
+{
+  "id": "riddle-round-5",
+  "model": "tiny.en",
+  "load_seconds": 2.0345547199249268,
+  "transcribe_seconds": 6.578001499176025,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "These are riddles with answers, three everyday riddles.  Most people guess a raincoat on the first one  and the clues prove them wrong.  Here it is.  Riddle one, clue one.  I open up when the rain starts and I fold away  when it stops.  Clue two, I keep you dry, but I get wet myself.  Clue three, you hold me over your head,  but I am not a hat.  10 seconds go.  In umbrella, it opens for the rain and folds away.  Riddle two, this one looks easy until the third clue.  Clue one, I have two blades, but I never cut myself.  Clue two, I need two fingers to work, but I have no hands.  Clue three, I cut paper all day, but I never get tired.  10 seconds go.  Clue two, I keep your food cold, but I never feel cold.  Clue three, open me at midnight and I light up.  10 seconds go.  A refrigerator, it hums all day but never sings.  How many did you solve?  Drop your score in the comments and follow for round six.",
+  "reference_words": 210,
+  "hypothesis_words": 181,
+  "wer": 0.15714285714285714,
+  "wer_edits": 33,
+  "words": [
+    {
+      "word": " These",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": " are",
+      "start": 0.34,
+      "end": 0.56
+    },
+    {
+      "word": " riddles",
+      "start": 0.56,
+      "end": 0.74
+    },
+    {
+      "word": " with",
+      "start": 0.74,
+      "end": 1.08
+    },
+    {
+      "word": " answers,",
+      "start": 1.08,
+      "end": 1.48
+    },
+    {
+      "word": " three",
+      "start": 1.92,
+      "end": 2.26
+    },
+    {
+      "word": " everyday",
+      "start": 2.26,
+      "end": 2.64
+    },
+    {
+      "word": " riddles.",
+      "start": 2.64,
+      "end": 3.04
+    },
+    {
+      "word": " Most",
+      "start": 3.6,
+      "end": 3.88
+    },
+    {
+      "word": " people",
+      "start": 3.88,
+      "end": 4.18
+    },
+    {
+      "word": " guess",
+      "start": 4.18,
+      "end": 4.42
+    },
+    {
+      "word": " a",
+      "start": 4.42,
+      "end": 4.58
+    },
+    {
+      "word": " raincoat",
+      "start": 4.58,
+      "end": 5.0
+    },
+    {
+      "word": " on",
+      "start": 5.0,
+      "end": 5.16
+    },
+    {
+      "word": " the",
+      "start": 5.16,
+      "end": 5.3
+    },
+    {
+      "word": " first",
+      "start": 5.3,
+      "end": 5.58
+    },
+    {
+      "word": " one",
+      "start": 5.58,
+      "end": 5.96
+    },
+    {
+      "word": " and",
+      "start": 5.96,
+      "end": 6.04
+    },
+    {
+      "word": " the",
+      "start": 6.04,
+      "end": 6.28
+    },
+    {
+      "word": " clues",
+      "start": 6.28,
+      "end": 6.5
+    },
+    {
+      "word": " prove",
+      "start": 6.5,
+      "end": 6.8
+    },
+    {
+      "word": " them",
+      "start": 6.8,
+      "end": 7.02
+    },
+    {
+      "word": " wrong.",
+      "start": 7.02,
+      "end": 7.38
+    },
+    {
+      "word": " Here",
+      "start": 7.86,
+      "end": 8.04
+    },
+    {
+      "word": " it",
+      "start": 8.04,
+      "end": 8.18
+    },
+    {
+      "word": " is.",
+      "start": 8.18,
+      "end": 8.72
+    },
+    {
+      "word": " Riddle",
+      "start": 9.1,
+      "end": 9.32
+    },
+    {
+      "word": " one,",
+      "start": 9.32,
+      "end": 9.72
+    },
+    {
+      "word": " clue",
+      "start": 10.0,
+      "end": 10.18
+    },
+    {
+      "word": " one.",
+      "start": 10.18,
+      "end": 10.46
+    },
+    {
+      "word": " I",
+      "start": 10.74,
+      "end": 10.92
+    },
+    {
+      "word": " open",
+      "start": 10.92,
+      "end": 11.12
+    },
+    {
+      "word": " up",
+      "start": 11.12,
+      "end": 11.32
+    },
+    {
+      "word": " when",
+      "start": 11.32,
+      "end": 11.5
+    },
+    {
+      "word": " the",
+      "start": 11.5,
+      "end": 11.64
+    },
+    {
+      "word": " rain",
+      "start": 11.64,
+      "end": 11.8
+    },
+    {
+      "word": " starts",
+      "start": 11.8,
+      "end": 12.14
+    },
+    {
+      "word": " and",
+      "start": 12.14,
+      "end": 12.44
+    },
+    {
+      "word": " I",
+      "start": 12.44,
+      "end": 12.64
+    },
+    {
+      "word": " fold",
+      "start": 12.64,
+      "end": 12.84
+    },
+    {
+      "word": " away",
+      "start": 12.84,
+      "end": 13.02
+    },
+    {
+      "word": " when",
+      "start": 13.02,
+      "end": 13.2
+    },
+    {
+      "word": " it",
+      "start": 13.2,
+      "end": 13.36
+    },
+    {
+      "word": " stops.",
+      "start": 13.36,
+      "end": 13.74
+    },
+    {
+      "word": " Clue",
+      "start": 14.28,
+      "end": 14.48
+    },
+    {
+      "word": " two,",
+      "start": 14.48,
+      "end": 14.78
+    },
+    {
+      "word": " I",
+      "start": 14.94,
+      "end": 15.1
+    },
+    {
+      "word": " keep",
+      "start": 15.1,
+      "end": 15.24
+    },
+    {
+      "word": " you",
+      "start": 15.24,
+      "end": 15.4
+    },
+    {
+      "word": " dry,",
+      "start": 15.4,
+      "end": 15.76
+    },
+    {
+      "word": " but",
+      "start": 15.94,
+      "end": 16.08
+    },
+    {
+      "word": " I",
+      "start": 16.08,
+      "end": 16.18
+    },
+    {
+      "word": " get",
+      "start": 16.18,
+      "end": 16.32
+    },
+    {
+      "word": " wet",
+      "start": 16.32,
+      "end": 16.5
+    },
+    {
+      "word": " myself.",
+      "start": 16.5,
+      "end": 16.96
+    },
+    {
+      "word": " Clue",
+      "start": 17.5,
+      "end": 17.68
+    },
+    {
+      "word": " three,",
+      "start": 17.68,
+      "end": 18.12
+    },
+    {
+      "word": " you",
+      "start": 18.2,
+      "end": 18.36
+    },
+    {
+      "word": " hold",
+      "start": 18.36,
+      "end": 18.52
+    },
+    {
+      "word": " me",
+      "start": 18.52,
+      "end": 18.72
+    },
+    {
+      "word": " over",
+      "start": 18.72,
+      "end": 18.84
+    },
+    {
+      "word": " your",
+      "start": 18.84,
+      "end": 19.0
+    },
+    {
+      "word": " head,",
+      "start": 19.0,
+      "end": 19.24
+    },
+    {
+      "word": " but",
+      "start": 19.3,
+      "end": 19.48
+    },
+    {
+      "word": " I",
+      "start": 19.48,
+      "end": 19.68
+    },
+    {
+      "word": " am",
+      "start": 19.68,
+      "end": 19.82
+    },
+    {
+      "word": " not",
+      "start": 19.82,
+      "end": 19.98
+    },
+    {
+      "word": " a",
+      "start": 19.98,
+      "end": 20.16
+    },
+    {
+      "word": " hat.",
+      "start": 20.16,
+      "end": 20.38
+    },
+    {
+      "word": " 10",
+      "start": 20.86,
+      "end": 21.16
+    },
+    {
+      "word": " seconds",
+      "start": 21.16,
+      "end": 21.48
+    },
+    {
+      "word": " go.",
+      "start": 21.48,
+      "end": 21.92
+    },
+    {
+      "word": " In",
+      "start": 32.42,
+      "end": 32.9
+    },
+    {
+      "word": " umbrella,",
+      "start": 32.9,
+      "end": 33.3
+    },
+    {
+      "word": " it",
+      "start": 33.76,
+      "end": 33.94
+    },
+    {
+      "word": " opens",
+      "start": 33.94,
+      "end": 34.18
+    },
+    {
+      "word": " for",
+      "start": 34.18,
+      "end": 34.4
+    },
+    {
+      "word": " the",
+      "start": 34.4,
+      "end": 34.56
+    },
+    {
+      "word": " rain",
+      "start": 34.56,
+      "end": 34.82
+    },
+    {
+      "word": " and",
+      "start": 34.82,
+      "end": 35.08
+    },
+    {
+      "word": " folds",
+      "start": 35.08,
+      "end": 35.26
+    },
+    {
+      "word": " away.",
+      "start": 35.26,
+      "end": 36.58
+    },
+    {
+      "word": " Riddle",
+      "start": 37.74,
+      "end": 37.98
+    },
+    {
+      "word": " two,",
+      "start": 37.98,
+      "end": 38.32
+    },
+    {
+      "word": " this",
+      "start": 38.5,
+      "end": 38.56
+    },
+    {
+      "word": " one",
+      "start": 38.56,
+      "end": 38.7
+    },
+    {
+      "word": " looks",
+      "start": 38.7,
+      "end": 38.94
+    },
+    {
+      "word": " easy",
+      "start": 38.94,
+      "end": 39.28
+    },
+    {
+      "word": " until",
+      "start": 39.28,
+      "end": 39.52
+    },
+    {
+      "word": " the",
+      "start": 39.52,
+      "end": 39.7
+    },
+    {
+      "word": " third",
+      "start": 39.7,
+      "end": 39.96
+    },
+    {
+      "word": " clue.",
+      "start": 39.96,
+      "end": 40.4
+    },
+    {
+      "word": " Clue",
+      "start": 40.78,
+      "end": 40.94
+    },
+    {
+      "word": " one,",
+      "start": 40.94,
+      "end": 41.2
+    },
+    {
+      "word": " I",
+      "start": 41.64,
+      "end": 41.7
+    },
+    {
+      "word": " have",
+      "start": 41.7,
+      "end": 41.88
+    },
+    {
+      "word": " two",
+      "start": 41.88,
+      "end": 42.12
+    },
+    {
+      "word": " blades,",
+      "start": 42.12,
+      "end": 42.48
+    },
+    {
+      "word": " but",
+      "start": 42.62,
+      "end": 42.76
+    },
+    {
+      "word": " I",
+      "start": 42.76,
+      "end": 42.9
+    },
+    {
+      "word": " never",
+      "start": 42.9,
+      "end": 43.1
+    },
+    {
+      "word": " cut",
+      "start": 43.1,
+      "end": 43.28
+    },
+    {
+      "word": " myself.",
+      "start": 43.28,
+      "end": 43.84
+    },
+    {
+      "word": " Clue",
+      "start": 44.32,
+      "end": 44.5
+    },
+    {
+      "word": " two,",
+      "start": 44.5,
+      "end": 44.82
+    },
+    {
+      "word": " I",
+      "start": 45.0,
+      "end": 45.08
+    },
+    {
+      "word": " need",
+      "start": 45.08,
+      "end": 45.24
+    },
+    {
+      "word": " two",
+      "start": 45.24,
+      "end": 45.46
+    },
+    {
+      "word": " fingers",
+      "start": 45.46,
+      "end": 45.72
+    },
+    {
+      "word": " to",
+      "start": 45.72,
+      "end": 45.98
+    },
+    {
+      "word": " work,",
+      "start": 45.98,
+      "end": 46.28
+    },
+    {
+      "word": " but",
+      "start": 46.5,
+      "end": 46.64
+    },
+    {
+      "word": " I",
+      "start": 46.64,
+      "end": 46.76
+    },
+    {
+      "word": " have",
+      "start": 46.76,
+      "end": 46.94
+    },
+    {
+      "word": " no",
+      "start": 46.94,
+      "end": 47.22
+    },
+    {
+      "word": " hands.",
+      "start": 47.22,
+      "end": 47.58
+    },
+    {
+      "word": " Clue",
+      "start": 48.1,
+      "end": 48.28
+    },
+    {
+      "word": " three,",
+      "start": 48.28,
+      "end": 48.62
+    },
+    {
+      "word": " I",
+      "start": 48.8,
+      "end": 48.98
+    },
+    {
+      "word": " cut",
+      "start": 48.98,
+      "end": 49.14
+    },
+    {
+      "word": " paper",
+      "start": 49.14,
+      "end": 49.48
+    },
+    {
+      "word": " all",
+      "start": 49.48,
+      "end": 49.72
+    },
+    {
+      "word": " day,",
+      "start": 49.72,
+      "end": 49.94
+    },
+    {
+      "word": " but",
+      "start": 50.06,
+      "end": 50.2
+    },
+    {
+      "word": " I",
+      "start": 50.2,
+      "end": 50.4
+    },
+    {
+      "word": " never",
+      "start": 50.4,
+      "end": 50.56
+    },
+    {
+      "word": " get",
+      "start": 50.56,
+      "end": 50.82
+    },
+    {
+      "word": " tired.",
+      "start": 50.82,
+      "end": 51.12
+    },
+    {
+      "word": " 10",
+      "start": 51.12,
+      "end": 51.88
+    },
+    {
+      "word": " seconds",
+      "start": 51.88,
+      "end": 52.38
+    },
+    {
+      "word": " go.",
+      "start": 52.38,
+      "end": 53.00000000000001
+    },
+    {
+      "word": " Clue",
+      "start": 73.88,
+      "end": 74.36
+    },
+    {
+      "word": " two,",
+      "start": 74.36,
+      "end": 74.84
+    },
+    {
+      "word": " I",
+      "start": 75.48,
+      "end": 75.64
+    },
+    {
+      "word": " keep",
+      "start": 75.64,
+      "end": 75.76
+    },
+    {
+      "word": " your",
+      "start": 75.76,
+      "end": 75.96
+    },
+    {
+      "word": " food",
+      "start": 75.96,
+      "end": 76.18
+    },
+    {
+      "word": " cold,",
+      "start": 76.18,
+      "end": 76.44
+    },
+    {
+      "word": " but",
+      "start": 76.68,
+      "end": 76.82
+    },
+    {
+      "word": " I",
+      "start": 76.82,
+      "end": 76.96
+    },
+    {
+      "word": " never",
+      "start": 76.96,
+      "end": 77.18
+    },
+    {
+      "word": " feel",
+      "start": 77.18,
+      "end": 77.48
+    },
+    {
+      "word": " cold.",
+      "start": 77.48,
+      "end": 77.9
+    },
+    {
+      "word": " Clue",
+      "start": 78.54,
+      "end": 78.54
+    },
+    {
+      "word": " three,",
+      "start": 78.54,
+      "end": 78.96
+    },
+    {
+      "word": " open",
+      "start": 79.2,
+      "end": 79.26
+    },
+    {
+      "word": " me",
+      "start": 79.26,
+      "end": 79.42
+    },
+    {
+      "word": " at",
+      "start": 79.42,
+      "end": 79.64
+    },
+    {
+      "word": " midnight",
+      "start": 79.64,
+      "end": 79.88
+    },
+    {
+      "word": " and",
+      "start": 79.88,
+      "end": 80.08
+    },
+    {
+      "word": " I",
+      "start": 80.08,
+      "end": 80.24
+    },
+    {
+      "word": " light",
+      "start": 80.24,
+      "end": 80.4
+    },
+    {
+      "word": " up.",
+      "start": 80.4,
+      "end": 80.76
+    },
+    {
+      "word": " 10",
+      "start": 80.76,
+      "end": 81.32
+    },
+    {
+      "word": " seconds",
+      "start": 81.32,
+      "end": 81.72
+    },
+    {
+      "word": " go.",
+      "start": 81.72,
+      "end": 90.0
+    },
+    {
+      "word": " A",
+      "start": 92.72,
+      "end": 93.2
+    },
+    {
+      "word": " refrigerator,",
+      "start": 93.2,
+      "end": 93.68
+    },
+    {
+      "word": " it",
+      "start": 94.3,
+      "end": 94.4
+    },
+    {
+      "word": " hums",
+      "start": 94.4,
+      "end": 94.64
+    },
+    {
+      "word": " all",
+      "start": 94.64,
+      "end": 94.94
+    },
+    {
+      "word": " day",
+      "start": 94.94,
+      "end": 95.14
+    },
+    {
+      "word": " but",
+      "start": 95.14,
+      "end": 95.32
+    },
+    {
+      "word": " never",
+      "start": 95.32,
+      "end": 95.62
+    },
+    {
+      "word": " sings.",
+      "start": 95.62,
+      "end": 96.1
+    },
+    {
+      "word": " How",
+      "start": 98.16,
+      "end": 98.28
+    },
+    {
+      "word": " many",
+      "start": 98.28,
+      "end": 98.46
+    },
+    {
+      "word": " did",
+      "start": 98.46,
+      "end": 98.62
+    },
+    {
+      "word": " you",
+      "start": 98.62,
+      "end": 98.78
+    },
+    {
+      "word": " solve?",
+      "start": 98.78,
+      "end": 99.12
+    },
+    {
+      "word": " Drop",
+      "start": 99.54,
+      "end": 99.74
+    },
+    {
+      "word": " your",
+      "start": 99.74,
+      "end": 99.98
+    },
+    {
+      "word": " score",
+      "start": 99.98,
+      "end": 100.18
+    },
+    {
+      "word": " in",
+      "start": 100.18,
+      "end": 100.32
+    },
+    {
+      "word": " the",
+      "start": 100.32,
+      "end": 100.54
+    },
+    {
+      "word": " comments",
+      "start": 100.54,
+      "end": 100.8
+    },
+    {
+      "word": " and",
+      "start": 100.8,
+      "end": 101.26
+    },
+    {
+      "word": " follow",
+      "start": 101.26,
+      "end": 101.52
+    },
+    {
+      "word": " for",
+      "start": 101.52,
+      "end": 101.76
+    },
+    {
+      "word": " round",
+      "start": 101.76,
+      "end": 102.0
+    },
+    {
+      "word": " six.",
+      "start": 102.0,
+      "end": 102.24
+    }
+  ],
+  "peak_rss_mb": 298.84765625
+}

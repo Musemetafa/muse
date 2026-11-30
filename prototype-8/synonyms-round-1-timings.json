@@ -1,0 +1,442 @@
+{
+  "id": "synonyms-round-1",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 133.8611249999999,
+  "total_synth_seconds": 64.26389336585999,
+  "total_words": 157,
+  "mix_peak": 0.5160861611366272,
+  "mix_rms": 0.04608754813671112,
+  "peak_rss_mb": 623.015625,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Ten words, ten synonyms \u2014 and one of them tricks almost everyone. Can you find them all?",
+          "dur": 5.177125,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 5.177125
+        }
+      ],
+      "start": 0.0,
+      "end": 5.177125
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one. What is the synonym of brave?",
+          "dur": 2.671708333333333,
+          "seg": "beat01_part0.wav",
+          "start": 5.527125,
+          "end": 8.198833333333333
+        }
+      ],
+      "n": 1,
+      "total": 10,
+      "start": 5.527125,
+      "end": 8.198833333333333
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 8.548833333333333,
+      "end": 13.548833333333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Courageous. Both mean facing danger without fear.",
+          "dur": 3.2917916666666667,
+          "seg": "beat03_part0.wav",
+          "start": 13.898833333333332,
+          "end": 17.190624999999997
+        }
+      ],
+      "n": 1,
+      "total": 10,
+      "start": 13.898833333333332,
+      "end": 18.690624999999997,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number two. Happy.",
+          "dur": 1.6059583333333334,
+          "seg": "beat04_part0.wav",
+          "start": 19.040625,
+          "end": 20.646583333333332
+        }
+      ],
+      "n": 2,
+      "total": 10,
+      "start": 19.040625,
+      "end": 20.646583333333332
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 20.996583333333334,
+      "end": 25.996583333333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Joyful. Both mean full of pleasure.",
+          "dur": 2.161125,
+          "seg": "beat06_part0.wav",
+          "start": 26.346583333333335,
+          "end": 28.507708333333333
+        }
+      ],
+      "n": 2,
+      "total": 10,
+      "start": 26.346583333333335,
+      "end": 30.007708333333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number three. Rapid.",
+          "dur": 1.685625,
+          "seg": "beat07_part0.wav",
+          "start": 30.357708333333335,
+          "end": 32.04333333333334
+        }
+      ],
+      "n": 3,
+      "total": 10,
+      "start": 30.357708333333335,
+      "end": 32.04333333333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 32.39333333333334,
+      "end": 37.39333333333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Swift. Both mean moving very fast.",
+          "dur": 2.4610416666666666,
+          "seg": "beat09_part0.wav",
+          "start": 37.74333333333334,
+          "end": 40.204375000000006
+        }
+      ],
+      "n": 3,
+      "total": 10,
+      "start": 37.74333333333334,
+      "end": 41.704375000000006,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number four. Enormous.",
+          "dur": 1.7176666666666667,
+          "seg": "beat10_part0.wav",
+          "start": 42.05437500000001,
+          "end": 43.772041666666674
+        }
+      ],
+      "n": 4,
+      "total": 10,
+      "start": 42.05437500000001,
+      "end": 43.772041666666674
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 44.122041666666675,
+      "end": 49.122041666666675
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Huge. Both mean very large.",
+          "dur": 2.0935,
+          "seg": "beat12_part0.wav",
+          "start": 49.47204166666668,
+          "end": 51.565541666666675
+        }
+      ],
+      "n": 4,
+      "total": 10,
+      "start": 49.47204166666668,
+      "end": 53.065541666666675,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number five. Begin.",
+          "dur": 1.664,
+          "seg": "beat13_part0.wav",
+          "start": 53.41554166666668,
+          "end": 55.07954166666668
+        }
+      ],
+      "n": 5,
+      "total": 10,
+      "start": 53.41554166666668,
+      "end": 55.07954166666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 55.42954166666668,
+      "end": 60.42954166666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Commence. Both mean to start something.",
+          "dur": 2.323,
+          "seg": "beat15_part0.wav",
+          "start": 60.77954166666668,
+          "end": 63.10254166666668
+        }
+      ],
+      "n": 5,
+      "total": 10,
+      "start": 60.77954166666668,
+      "end": 64.60254166666668,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number six. Deceive.",
+          "dur": 1.8029583333333334,
+          "seg": "beat16_part0.wav",
+          "start": 64.95254166666668,
+          "end": 66.75550000000001
+        }
+      ],
+      "n": 6,
+      "total": 10,
+      "start": 64.95254166666668,
+      "end": 66.75550000000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 67.1055,
+      "end": 72.1055
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mislead. Both mean making someone believe what is false.",
+          "dur": 3.3935416666666667,
+          "seg": "beat18_part0.wav",
+          "start": 72.4555,
+          "end": 75.84904166666666
+        }
+      ],
+      "n": 6,
+      "total": 10,
+      "start": 72.4555,
+      "end": 77.34904166666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number seven, the trap. Inflammable.",
+          "dur": 2.302583333333333,
+          "seg": "beat19_part0.wav",
+          "start": 77.69904166666666,
+          "end": 80.00162499999999
+        }
+      ],
+      "n": 7,
+      "total": 10,
+      "start": 77.69904166666666,
+      "end": 80.00162499999999
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 80.35162499999998,
+      "end": 85.35162499999998
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Flammable. The in here does not mean not \u2014 both mean able to burn.",
+          "dur": 3.83325,
+          "seg": "beat21_part0.wav",
+          "start": 85.70162499999998,
+          "end": 89.53487499999999
+        }
+      ],
+      "n": 7,
+      "total": 10,
+      "start": 85.70162499999998,
+      "end": 91.03487499999999,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number eight. Wealthy.",
+          "dur": 1.6761666666666666,
+          "seg": "beat22_part0.wav",
+          "start": 91.38487499999998,
+          "end": 93.06104166666664
+        }
+      ],
+      "n": 8,
+      "total": 10,
+      "start": 91.38487499999998,
+      "end": 93.06104166666664
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 93.41104166666663,
+      "end": 98.41104166666663
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Affluent. Both mean having a lot of money.",
+          "dur": 2.5633333333333335,
+          "seg": "beat24_part0.wav",
+          "start": 98.76104166666663,
+          "end": 101.32437499999996
+        }
+      ],
+      "n": 8,
+      "total": 10,
+      "start": 98.76104166666663,
+      "end": 102.82437499999996,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number nine. Obstinate.",
+          "dur": 1.8100416666666668,
+          "seg": "beat25_part0.wav",
+          "start": 103.17437499999996,
+          "end": 104.98441666666662
+        }
+      ],
+      "n": 9,
+      "total": 10,
+      "start": 103.17437499999996,
+      "end": 104.98441666666662
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 105.33441666666661,
+      "end": 110.33441666666661
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Stubborn. Both mean refusing to change your mind.",
+          "dur": 2.886,
+          "seg": "beat27_part0.wav",
+          "start": 110.6844166666666,
+          "end": 113.5704166666666
+        }
+      ],
+      "n": 9,
+      "total": 10,
+      "start": 110.6844166666666,
+      "end": 115.0704166666666,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Number ten, the hardest. Ephemeral.",
+          "dur": 2.2384583333333334,
+          "seg": "beat28_part0.wav",
+          "start": 115.4204166666666,
+          "end": 117.65887499999992
+        }
+      ],
+      "n": 10,
+      "total": 10,
+      "start": 115.4204166666666,
+      "end": 117.65887499999992
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 118.00887499999992,
+      "end": 123.00887499999992
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Fleeting. Both mean lasting only a very short time.",
+          "dur": 3.09525,
+          "seg": "beat30_part0.wav",
+          "start": 123.35887499999991,
+          "end": 126.45412499999992
+        }
+      ],
+      "n": 10,
+      "total": 10,
+      "start": 123.35887499999991,
+      "end": 127.95412499999992,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of ten. Did the trap catch you? Tell me in the comments \u2014 and follow for round two.",
+          "dur": 5.557,
+          "seg": "beat31_part0.wav",
+          "start": 128.3041249999999,
+          "end": 133.8611249999999
+        }
+      ],
+      "start": 128.3041249999999,
+      "end": 133.8611249999999
+    }
+  ]
+}

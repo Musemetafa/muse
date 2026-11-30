@@ -1,0 +1,242 @@
+{
+  "id": "trivia-quiz-round-2",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 105.96712499999997,
+  "total_synth_seconds": 71.03977918624878,
+  "total_words": 210,
+  "mix_peak": 0.5554375052452087,
+  "mix_rms": 0.05192553624510765,
+  "peak_rss_mb": 714.1953125,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "Five questions. One of them catches almost everyone \u2014 most people answer it wrong. See how many you can get right, and drop your score in the comments when you are done.",
+          "dur": 9.9475,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 9.9475
+        }
+      ],
+      "start": 0.0,
+      "end": 9.9475
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question one, and this one is a warm-up. Which animal is the largest land animal in the world?",
+          "dur": 5.825958333333333,
+          "seg": "beat01_part0.wav",
+          "start": 10.2975,
+          "end": 16.123458333333332
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 10.2975,
+      "end": 16.123458333333332
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 16.473458333333333,
+      "end": 21.473458333333333
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The African elephant. A big male can weigh up to seven tons.",
+          "dur": 3.7685416666666667,
+          "seg": "beat03_part0.wav",
+          "start": 21.823458333333335,
+          "end": 25.592000000000002
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 21.823458333333335,
+      "end": 27.092000000000002,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question two. One planet in our solar system does not spin like the others. Which planet spins on its side?",
+          "dur": 6.460166666666667,
+          "seg": "beat04_part0.wav",
+          "start": 27.442000000000004,
+          "end": 33.90216666666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 27.442000000000004,
+      "end": 33.90216666666667
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 34.252166666666675,
+      "end": 39.252166666666675
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Uranus. It is tilted ninety-eight degrees, so it rolls around the Sun on its side.",
+          "dur": 5.161458333333333,
+          "seg": "beat06_part0.wav",
+          "start": 39.602166666666676,
+          "end": 44.76362500000001
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 39.602166666666676,
+      "end": 46.26362500000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question three. Africa's highest peak \u2014 do you know its name? What is the tallest mountain in Africa?",
+          "dur": 6.128,
+          "seg": "beat07_part0.wav",
+          "start": 46.61362500000001,
+          "end": 52.74162500000001
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 46.61362500000001,
+      "end": 52.74162500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 53.091625000000015,
+      "end": 58.091625000000015
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Mount Kilimanjaro, in Tanzania. It stands nearly six thousand meters tall.",
+          "dur": 4.962,
+          "seg": "beat09_part0.wav",
+          "start": 58.441625000000016,
+          "end": 63.40362500000002
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 58.441625000000016,
+      "end": 64.90362500000002,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question four \u2014 and this one catches almost everyone. What is the largest desert in the world?",
+          "dur": 5.549041666666667,
+          "seg": "beat10_part0.wav",
+          "start": 65.25362500000001,
+          "end": 70.80266666666668
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 65.25362500000001,
+      "end": 70.80266666666668
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 71.15266666666668,
+      "end": 76.15266666666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "The Antarctic desert. Not the Sahara \u2014 a desert means dry, not hot.",
+          "dur": 4.508791666666666,
+          "seg": "beat12_part0.wav",
+          "start": 76.50266666666667,
+          "end": 81.01145833333334
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 76.50266666666667,
+      "end": 82.51145833333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Question five, the last one \u2014 and the hardest. How many hearts does an octopus have?",
+          "dur": 4.966708333333333,
+          "seg": "beat13_part0.wav",
+          "start": 82.86145833333333,
+          "end": 87.82816666666666
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 82.86145833333333,
+      "end": 87.82816666666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 88.17816666666666,
+      "end": 93.17816666666666
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "Three. Two pump blood to the gills, and one pumps it around the body.",
+          "dur": 4.1634166666666665,
+          "seg": "beat15_part0.wav",
+          "start": 93.52816666666665,
+          "end": 97.69158333333331
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 93.52816666666665,
+      "end": 99.19158333333331,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the desert question catch you? Tell me in the comments \u2014 and follow for round three.",
+          "dur": 6.425541666666667,
+          "seg": "beat16_part0.wav",
+          "start": 99.5415833333333,
+          "end": 105.96712499999997
+        }
+      ],
+      "start": 99.5415833333333,
+      "end": 105.96712499999997
+    }
+  ]
+}

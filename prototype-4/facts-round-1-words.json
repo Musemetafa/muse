@@ -1,0 +1,851 @@
+{
+  "id": "facts-round-1",
+  "model": "tiny.en",
+  "load_seconds": 2.0648045539855957,
+  "transcribe_seconds": 5.01837158203125,
+  "detected_language": "en",
+  "language_probability": 1.0,
+  "transcript": "These are, did you know, facts?  Five facts that sound made up.  Four of them are true, and one is a myth.  Can you spot the fake?  Fact one, true or false.  Honey never goes bad.  True, sealed honey can last for thousands of years.  Fact two, true or false.  Bananas are berries, but strawberries are not.  True, by botany, a banana is a berry, and a strawberry is not.  Fact three, and this one catches almost everyone.  True or false.  Goldfish only remember things for three seconds.  False, goldfish remember for months, not three seconds.  Fact four, true or false.  The Eiffel Tower grows taller in summer.  True, heat makes the iron expand by about six inches.  Fact five, the last one and the hardest.  True or false, sharks are older than trees.  True, sharks came first by tens of millions of years.  That is your score out of five.  Did the goldfish myth catch you?  Tell me in the comments and follow for round five.",
+  "reference_words": 167,
+  "hypothesis_words": 167,
+  "wer": 0.0,
+  "wer_edits": 0,
+  "words": [
+    {
+      "word": " These",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": " are,",
+      "start": 0.28,
+      "end": 0.46
+    },
+    {
+      "word": " did",
+      "start": 0.56,
+      "end": 0.56
+    },
+    {
+      "word": " you",
+      "start": 0.56,
+      "end": 0.7
+    },
+    {
+      "word": " know,",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": " facts?",
+      "start": 0.94,
+      "end": 1.32
+    },
+    {
+      "word": " Five",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "word": " facts",
+      "start": 1.92,
+      "end": 2.2
+    },
+    {
+      "word": " that",
+      "start": 2.2,
+      "end": 2.5
+    },
+    {
+      "word": " sound",
+      "start": 2.5,
+      "end": 2.8
+    },
+    {
+      "word": " made",
+      "start": 2.8,
+      "end": 3.06
+    },
+    {
+      "word": " up.",
+      "start": 3.06,
+      "end": 3.44
+    },
+    {
+      "word": " Four",
+      "start": 3.84,
+      "end": 3.9
+    },
+    {
+      "word": " of",
+      "start": 3.9,
+      "end": 4.06
+    },
+    {
+      "word": " them",
+      "start": 4.06,
+      "end": 4.14
+    },
+    {
+      "word": " are",
+      "start": 4.14,
+      "end": 4.36
+    },
+    {
+      "word": " true,",
+      "start": 4.36,
+      "end": 4.76
+    },
+    {
+      "word": " and",
+      "start": 4.84,
+      "end": 5.04
+    },
+    {
+      "word": " one",
+      "start": 5.04,
+      "end": 5.2
+    },
+    {
+      "word": " is",
+      "start": 5.2,
+      "end": 5.34
+    },
+    {
+      "word": " a",
+      "start": 5.34,
+      "end": 5.52
+    },
+    {
+      "word": " myth.",
+      "start": 5.52,
+      "end": 5.82
+    },
+    {
+      "word": " Can",
+      "start": 6.34,
+      "end": 6.34
+    },
+    {
+      "word": " you",
+      "start": 6.34,
+      "end": 6.52
+    },
+    {
+      "word": " spot",
+      "start": 6.52,
+      "end": 6.7
+    },
+    {
+      "word": " the",
+      "start": 6.7,
+      "end": 6.96
+    },
+    {
+      "word": " fake?",
+      "start": 6.96,
+      "end": 7.16
+    },
+    {
+      "word": " Fact",
+      "start": 7.76,
+      "end": 8.06
+    },
+    {
+      "word": " one,",
+      "start": 8.06,
+      "end": 8.44
+    },
+    {
+      "word": " true",
+      "start": 8.7,
+      "end": 8.94
+    },
+    {
+      "word": " or",
+      "start": 8.94,
+      "end": 9.16
+    },
+    {
+      "word": " false.",
+      "start": 9.16,
+      "end": 9.54
+    },
+    {
+      "word": " Honey",
+      "start": 10.02,
+      "end": 10.02
+    },
+    {
+      "word": " never",
+      "start": 10.02,
+      "end": 10.28
+    },
+    {
+      "word": " goes",
+      "start": 10.28,
+      "end": 10.56
+    },
+    {
+      "word": " bad.",
+      "start": 10.56,
+      "end": 11.26
+    },
+    {
+      "word": " True,",
+      "start": 16.440000000000005,
+      "end": 17.0
+    },
+    {
+      "word": " sealed",
+      "start": 17.48,
+      "end": 17.7
+    },
+    {
+      "word": " honey",
+      "start": 17.7,
+      "end": 17.94
+    },
+    {
+      "word": " can",
+      "start": 17.94,
+      "end": 18.22
+    },
+    {
+      "word": " last",
+      "start": 18.22,
+      "end": 18.52
+    },
+    {
+      "word": " for",
+      "start": 18.52,
+      "end": 18.74
+    },
+    {
+      "word": " thousands",
+      "start": 18.74,
+      "end": 19.08
+    },
+    {
+      "word": " of",
+      "start": 19.08,
+      "end": 19.3
+    },
+    {
+      "word": " years.",
+      "start": 19.3,
+      "end": 19.92
+    },
+    {
+      "word": " Fact",
+      "start": 21.74,
+      "end": 22.0
+    },
+    {
+      "word": " two,",
+      "start": 22.0,
+      "end": 22.28
+    },
+    {
+      "word": " true",
+      "start": 22.6,
+      "end": 22.88
+    },
+    {
+      "word": " or",
+      "start": 22.88,
+      "end": 23.08
+    },
+    {
+      "word": " false.",
+      "start": 23.08,
+      "end": 23.48
+    },
+    {
+      "word": " Bananas",
+      "start": 23.96,
+      "end": 24.24
+    },
+    {
+      "word": " are",
+      "start": 24.24,
+      "end": 24.48
+    },
+    {
+      "word": " berries,",
+      "start": 24.48,
+      "end": 24.8
+    },
+    {
+      "word": " but",
+      "start": 24.94,
+      "end": 25.2
+    },
+    {
+      "word": " strawberries",
+      "start": 25.2,
+      "end": 25.5
+    },
+    {
+      "word": " are",
+      "start": 25.5,
+      "end": 25.8
+    },
+    {
+      "word": " not.",
+      "start": 25.8,
+      "end": 26.16
+    },
+    {
+      "word": " True,",
+      "start": 31.740000000000002,
+      "end": 32.38
+    },
+    {
+      "word": " by",
+      "start": 32.66,
+      "end": 32.8
+    },
+    {
+      "word": " botany,",
+      "start": 32.8,
+      "end": 33.42
+    },
+    {
+      "word": " a",
+      "start": 33.54,
+      "end": 33.64
+    },
+    {
+      "word": " banana",
+      "start": 33.64,
+      "end": 33.9
+    },
+    {
+      "word": " is",
+      "start": 33.9,
+      "end": 34.16
+    },
+    {
+      "word": " a",
+      "start": 34.16,
+      "end": 34.3
+    },
+    {
+      "word": " berry,",
+      "start": 34.3,
+      "end": 34.5
+    },
+    {
+      "word": " and",
+      "start": 34.84,
+      "end": 35.06
+    },
+    {
+      "word": " a",
+      "start": 35.06,
+      "end": 35.12
+    },
+    {
+      "word": " strawberry",
+      "start": 35.12,
+      "end": 35.42
+    },
+    {
+      "word": " is",
+      "start": 35.42,
+      "end": 35.72
+    },
+    {
+      "word": " not.",
+      "start": 35.72,
+      "end": 36.04
+    },
+    {
+      "word": " Fact",
+      "start": 38.12,
+      "end": 38.36
+    },
+    {
+      "word": " three,",
+      "start": 38.36,
+      "end": 38.8
+    },
+    {
+      "word": " and",
+      "start": 38.92,
+      "end": 39.0
+    },
+    {
+      "word": " this",
+      "start": 39.0,
+      "end": 39.16
+    },
+    {
+      "word": " one",
+      "start": 39.16,
+      "end": 39.38
+    },
+    {
+      "word": " catches",
+      "start": 39.38,
+      "end": 39.7
+    },
+    {
+      "word": " almost",
+      "start": 39.7,
+      "end": 40.22
+    },
+    {
+      "word": " everyone.",
+      "start": 40.22,
+      "end": 40.8
+    },
+    {
+      "word": " True",
+      "start": 41.24,
+      "end": 41.58
+    },
+    {
+      "word": " or",
+      "start": 41.58,
+      "end": 41.92
+    },
+    {
+      "word": " false.",
+      "start": 41.92,
+      "end": 42.34
+    },
+    {
+      "word": " Goldfish",
+      "start": 42.8,
+      "end": 43.3
+    },
+    {
+      "word": " only",
+      "start": 43.3,
+      "end": 43.68
+    },
+    {
+      "word": " remember",
+      "start": 43.68,
+      "end": 44.04
+    },
+    {
+      "word": " things",
+      "start": 44.04,
+      "end": 44.38
+    },
+    {
+      "word": " for",
+      "start": 44.38,
+      "end": 44.58
+    },
+    {
+      "word": " three",
+      "start": 44.58,
+      "end": 44.84
+    },
+    {
+      "word": " seconds.",
+      "start": 44.84,
+      "end": 45.58
+    },
+    {
+      "word": " False,",
+      "start": 50.88,
+      "end": 51.52
+    },
+    {
+      "word": " goldfish",
+      "start": 51.96,
+      "end": 52.46
+    },
+    {
+      "word": " remember",
+      "start": 52.46,
+      "end": 52.78
+    },
+    {
+      "word": " for",
+      "start": 52.78,
+      "end": 53.02
+    },
+    {
+      "word": " months,",
+      "start": 53.02,
+      "end": 53.34
+    },
+    {
+      "word": " not",
+      "start": 53.6,
+      "end": 53.84
+    },
+    {
+      "word": " three",
+      "start": 53.84,
+      "end": 54.08
+    },
+    {
+      "word": " seconds.",
+      "start": 54.08,
+      "end": 54.56
+    },
+    {
+      "word": " Fact",
+      "start": 56.58,
+      "end": 56.86
+    },
+    {
+      "word": " four,",
+      "start": 56.86,
+      "end": 57.22
+    },
+    {
+      "word": " true",
+      "start": 57.5,
+      "end": 57.76
+    },
+    {
+      "word": " or",
+      "start": 57.76,
+      "end": 57.98
+    },
+    {
+      "word": " false.",
+      "start": 57.98,
+      "end": 58.36
+    },
+    {
+      "word": " The",
+      "start": 58.36,
+      "end": 58.84
+    },
+    {
+      "word": " Eiffel",
+      "start": 58.84,
+      "end": 59.2
+    },
+    {
+      "word": " Tower",
+      "start": 59.2,
+      "end": 59.52
+    },
+    {
+      "word": " grows",
+      "start": 59.52,
+      "end": 59.84
+    },
+    {
+      "word": " taller",
+      "start": 59.84,
+      "end": 60.14
+    },
+    {
+      "word": " in",
+      "start": 60.14,
+      "end": 63.22
+    },
+    {
+      "word": " summer.",
+      "start": 63.22,
+      "end": 63.54
+    },
+    {
+      "word": " True,",
+      "start": 66.18,
+      "end": 66.8
+    },
+    {
+      "word": " heat",
+      "start": 67.22,
+      "end": 67.38
+    },
+    {
+      "word": " makes",
+      "start": 67.38,
+      "end": 67.62
+    },
+    {
+      "word": " the",
+      "start": 67.62,
+      "end": 67.86
+    },
+    {
+      "word": " iron",
+      "start": 67.86,
+      "end": 68.0
+    },
+    {
+      "word": " expand",
+      "start": 68.0,
+      "end": 68.52
+    },
+    {
+      "word": " by",
+      "start": 68.52,
+      "end": 68.8
+    },
+    {
+      "word": " about",
+      "start": 68.8,
+      "end": 69.08
+    },
+    {
+      "word": " six",
+      "start": 69.08,
+      "end": 69.3
+    },
+    {
+      "word": " inches.",
+      "start": 69.3,
+      "end": 70.02
+    },
+    {
+      "word": " Fact",
+      "start": 71.84,
+      "end": 72.06
+    },
+    {
+      "word": " five,",
+      "start": 72.06,
+      "end": 72.4
+    },
+    {
+      "word": " the",
+      "start": 72.52,
+      "end": 72.56
+    },
+    {
+      "word": " last",
+      "start": 72.56,
+      "end": 72.86
+    },
+    {
+      "word": " one",
+      "start": 72.86,
+      "end": 73.08
+    },
+    {
+      "word": " and",
+      "start": 73.08,
+      "end": 73.26
+    },
+    {
+      "word": " the",
+      "start": 73.26,
+      "end": 73.42
+    },
+    {
+      "word": " hardest.",
+      "start": 73.42,
+      "end": 73.76
+    },
+    {
+      "word": " True",
+      "start": 74.52,
+      "end": 74.52
+    },
+    {
+      "word": " or",
+      "start": 74.52,
+      "end": 74.74
+    },
+    {
+      "word": " false,",
+      "start": 74.74,
+      "end": 75.14
+    },
+    {
+      "word": " sharks",
+      "start": 75.46,
+      "end": 75.7
+    },
+    {
+      "word": " are",
+      "start": 75.7,
+      "end": 76.0
+    },
+    {
+      "word": " older",
+      "start": 76.0,
+      "end": 76.26
+    },
+    {
+      "word": " than",
+      "start": 76.26,
+      "end": 77.94
+    },
+    {
+      "word": " trees.",
+      "start": 77.94,
+      "end": 77.94
+    },
+    {
+      "word": " True,",
+      "start": 82.66,
+      "end": 83.1
+    },
+    {
+      "word": " sharks",
+      "start": 83.76,
+      "end": 83.82
+    },
+    {
+      "word": " came",
+      "start": 83.82,
+      "end": 84.1
+    },
+    {
+      "word": " first",
+      "start": 84.1,
+      "end": 84.56
+    },
+    {
+      "word": " by",
+      "start": 84.56,
+      "end": 85.0
+    },
+    {
+      "word": " tens",
+      "start": 85.0,
+      "end": 85.18
+    },
+    {
+      "word": " of",
+      "start": 85.18,
+      "end": 85.42
+    },
+    {
+      "word": " millions",
+      "start": 85.42,
+      "end": 85.62
+    },
+    {
+      "word": " of",
+      "start": 85.62,
+      "end": 85.84
+    },
+    {
+      "word": " years.",
+      "start": 85.84,
+      "end": 86.46
+    },
+    {
+      "word": " That",
+      "start": 87.94,
+      "end": 88.42
+    },
+    {
+      "word": " is",
+      "start": 88.42,
+      "end": 88.58
+    },
+    {
+      "word": " your",
+      "start": 88.58,
+      "end": 88.84
+    },
+    {
+      "word": " score",
+      "start": 88.84,
+      "end": 89.08
+    },
+    {
+      "word": " out",
+      "start": 89.08,
+      "end": 89.26
+    },
+    {
+      "word": " of",
+      "start": 89.26,
+      "end": 89.42
+    },
+    {
+      "word": " five.",
+      "start": 89.42,
+      "end": 89.78
+    },
+    {
+      "word": " Did",
+      "start": 90.1,
+      "end": 90.2
+    },
+    {
+      "word": " the",
+      "start": 90.2,
+      "end": 90.38
+    },
+    {
+      "word": " goldfish",
+      "start": 90.38,
+      "end": 90.84
+    },
+    {
+      "word": " myth",
+      "start": 90.84,
+      "end": 91.08
+    },
+    {
+      "word": " catch",
+      "start": 91.08,
+      "end": 91.36
+    },
+    {
+      "word": " you?",
+      "start": 91.36,
+      "end": 91.6
+    },
+    {
+      "word": " Tell",
+      "start": 91.98,
+      "end": 92.16
+    },
+    {
+      "word": " me",
+      "start": 92.16,
+      "end": 92.32
+    },
+    {
+      "word": " in",
+      "start": 92.32,
+      "end": 92.4
+    },
+    {
+      "word": " the",
+      "start": 92.4,
+      "end": 92.62
+    },
+    {
+      "word": " comments",
+      "start": 92.62,
+      "end": 92.9
+    },
+    {
+      "word": " and",
+      "start": 92.9,
+      "end": 93.36
+    },
+    {
+      "word": " follow",
+      "start": 93.36,
+      "end": 93.58
+    },
+    {
+      "word": " for",
+      "start": 93.58,
+      "end": 93.88
+    },
+    {
+      "word": " round",
+      "start": 93.88,
+      "end": 94.12
+    },
+    {
+      "word": " five.",
+      "start": 94.12,
+      "end": 94.52
+    }
+  ],
+  "peak_rss_mb": 301.50390625
+}

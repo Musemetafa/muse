@@ -1,0 +1,204 @@
+{
+  "id": "riddle-round-3",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 97.13524999999998,
+  "total_synth_seconds": 55.58654022216797,
+  "total_words": 200,
+  "mix_peak": 0.5834913849830627,
+  "mix_rms": 0.04977833852171898,
+  "peak_rss_mb": 639.69921875,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "These are riddles with answers \u2014 three riddles, ten seconds each. Pause the video and try each one before I reveal it.",
+          "dur": 6.999375,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 6.999375
+        }
+      ],
+      "start": 0.0,
+      "end": 6.999375
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle one. Clue one: I have hands, but I never clap.",
+          "dur": 3.256875,
+          "seg": "beat01_part0.wav",
+          "start": 7.349374999999999,
+          "end": 10.60625
+        },
+        {
+          "speak": "Clue two: I have a face, but I never smile.",
+          "dur": 2.5917083333333335,
+          "seg": "beat01_part1.wav",
+          "start": 10.85625,
+          "end": 13.447958333333332
+        },
+        {
+          "speak": "Clue three: I tick all day, but I never speak. Ten seconds, go.",
+          "dur": 3.931208333333333,
+          "seg": "beat01_part2.wav",
+          "start": 13.697958333333332,
+          "end": 17.629166666666666
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 7.349374999999999,
+      "end": 17.629166666666666
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 17.979166666666668,
+      "end": 27.979166666666668
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A clock. It has hands, but it never claps.",
+          "dur": 2.76475,
+          "seg": "beat03_part0.wav",
+          "start": 28.32916666666667,
+          "end": 31.09391666666667
+        }
+      ],
+      "n": 1,
+      "total": 3,
+      "start": 28.32916666666667,
+      "end": 32.59391666666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle two \u2014 this one looks easy until the third clue. Clue one: I open doors, but I never walk through them.",
+          "dur": 6.189583333333333,
+          "seg": "beat04_part0.wav",
+          "start": 32.943916666666674,
+          "end": 39.133500000000005
+        },
+        {
+          "speak": "Clue two: I have teeth, but I never bite.",
+          "dur": 2.5481666666666665,
+          "seg": "beat04_part1.wav",
+          "start": 39.383500000000005,
+          "end": 41.93166666666667
+        },
+        {
+          "speak": "Clue three: lose me, and you are locked out. Ten seconds, go.",
+          "dur": 3.7627916666666668,
+          "seg": "beat04_part2.wav",
+          "start": 42.18166666666667,
+          "end": 45.94445833333334
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 32.943916666666674,
+      "end": 45.94445833333334
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 46.29445833333334,
+      "end": 56.29445833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A key. It opens doors, but it never walks through them.",
+          "dur": 3.144,
+          "seg": "beat06_part0.wav",
+          "start": 56.64445833333334,
+          "end": 59.78845833333334
+        }
+      ],
+      "n": 2,
+      "total": 3,
+      "start": 56.64445833333334,
+      "end": 61.28845833333334,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Riddle three, the last one \u2014 the trickiest of the three. Clue one: I show your face, but I have no face of my own.",
+          "dur": 6.625125,
+          "seg": "beat07_part0.wav",
+          "start": 61.63845833333334,
+          "end": 68.26358333333334
+        },
+        {
+          "speak": "Clue two: I copy your every move, but backwards.",
+          "dur": 2.834041666666667,
+          "seg": "beat07_part1.wav",
+          "start": 68.51358333333334,
+          "end": 71.34762500000001
+        },
+        {
+          "speak": "Clue three: I hang on the wall and watch you get ready every morning. Ten seconds, go.",
+          "dur": 5.12725,
+          "seg": "beat07_part2.wav",
+          "start": 71.59762500000001,
+          "end": 76.72487500000001
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 61.63845833333334,
+      "end": 76.72487500000001
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 10,
+      "start": 77.074875,
+      "end": 87.074875
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "A mirror. It shows your face, but it has no face of its own.",
+          "dur": 3.53675,
+          "seg": "beat09_part0.wav",
+          "start": 87.424875,
+          "end": 90.961625
+        }
+      ],
+      "n": 3,
+      "total": 3,
+      "start": 87.424875,
+      "end": 92.461625,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "How many did you get? Drop your score in the comments, and follow for round four.",
+          "dur": 4.323625,
+          "seg": "beat10_part0.wav",
+          "start": 92.81162499999999,
+          "end": 97.13524999999998
+        }
+      ],
+      "start": 92.81162499999999,
+      "end": 97.13524999999998
+    }
+  ]
+}

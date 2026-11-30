@@ -1,0 +1,242 @@
+{
+  "id": "facts-round-1",
+  "voice": "af_heart",
+  "voice_provisional": true,
+  "sample_rate": 24000,
+  "total_duration": 94.68191666666664,
+  "total_synth_seconds": 187.44824290275574,
+  "total_words": 171,
+  "mix_peak": 0.573993444442749,
+  "mix_rms": 0.05046467483043671,
+  "peak_rss_mb": 631.25,
+  "beats": [
+    {
+      "kind": "intro",
+      "parts": [
+        {
+          "speak": "These are did you know facts \u2014 five facts that sound made up. Four of them are true, and one is a myth. Can you spot the fake?",
+          "dur": 7.306375,
+          "seg": "beat00_part0.wav",
+          "start": 0.0,
+          "end": 7.306375
+        }
+      ],
+      "start": 0.0,
+      "end": 7.306375
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact one. True or false: honey never goes bad?",
+          "dur": 3.294125,
+          "seg": "beat01_part0.wav",
+          "start": 7.656375,
+          "end": 10.9505
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 7.656375,
+      "end": 10.9505
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 11.3005,
+      "end": 16.3005
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Sealed honey can last for thousands of years.",
+          "dur": 3.0756666666666668,
+          "seg": "beat03_part0.wav",
+          "start": 16.6505,
+          "end": 19.726166666666668
+        }
+      ],
+      "n": 1,
+      "total": 5,
+      "start": 16.6505,
+      "end": 21.226166666666668,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact two. True or false: bananas are berries, but strawberries are not?",
+          "dur": 4.619083333333333,
+          "seg": "beat04_part0.wav",
+          "start": 21.57616666666667,
+          "end": 26.19525
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 21.57616666666667,
+      "end": 26.19525
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 26.545250000000003,
+      "end": 31.545250000000003
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. By botany, a banana is a berry, and a strawberry is not.",
+          "dur": 4.238791666666667,
+          "seg": "beat06_part0.wav",
+          "start": 31.895250000000004,
+          "end": 36.13404166666667
+        }
+      ],
+      "n": 2,
+      "total": 5,
+      "start": 31.895250000000004,
+      "end": 37.63404166666667,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact three \u2014 and this one catches almost everyone. True or false: goldfish only remember things for three seconds?",
+          "dur": 7.3802916666666665,
+          "seg": "beat07_part0.wav",
+          "start": 37.98404166666667,
+          "end": 45.364333333333335
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 37.98404166666667,
+      "end": 45.364333333333335
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 45.714333333333336,
+      "end": 50.714333333333336
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "False. Goldfish remember for months, not three seconds.",
+          "dur": 3.5480416666666668,
+          "seg": "beat09_part0.wav",
+          "start": 51.06433333333334,
+          "end": 54.61237500000001
+        }
+      ],
+      "n": 3,
+      "total": 5,
+      "start": 51.06433333333334,
+      "end": 56.11237500000001,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact four. True or false: the Eiffel Tower grows taller in summer?",
+          "dur": 4.303583333333333,
+          "seg": "beat10_part0.wav",
+          "start": 56.46237500000001,
+          "end": 60.765958333333344
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 56.46237500000001,
+      "end": 60.765958333333344
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 61.115958333333346,
+      "end": 66.11595833333334
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Heat makes the iron expand by about six inches.",
+          "dur": 3.380625,
+          "seg": "beat12_part0.wav",
+          "start": 66.46595833333333,
+          "end": 69.84658333333333
+        }
+      ],
+      "n": 4,
+      "total": 5,
+      "start": 66.46595833333333,
+      "end": 71.34658333333333,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "ask",
+      "parts": [
+        {
+          "speak": "Fact five, the last one \u2014 and the hardest. True or false: sharks are older than trees?",
+          "dur": 5.347166666666666,
+          "seg": "beat13_part0.wav",
+          "start": 71.69658333333332,
+          "end": 77.04374999999999
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 71.69658333333332,
+      "end": 77.04374999999999
+    },
+    {
+      "kind": "think",
+      "parts": [],
+      "seconds": 5,
+      "start": 77.39374999999998,
+      "end": 82.39374999999998
+    },
+    {
+      "kind": "answer",
+      "parts": [
+        {
+          "speak": "True. Sharks came first, by tens of millions of years.",
+          "dur": 3.554125,
+          "seg": "beat15_part0.wav",
+          "start": 82.74374999999998,
+          "end": 86.29787499999998
+        }
+      ],
+      "n": 5,
+      "total": 5,
+      "start": 82.74374999999998,
+      "end": 87.79787499999998,
+      "hold_after": 1.5
+    },
+    {
+      "kind": "outro",
+      "parts": [
+        {
+          "speak": "That is your score out of five. Did the goldfish myth catch you? Tell me in the comments \u2014 and follow for round five.",
+          "dur": 6.534041666666667,
+          "seg": "beat16_part0.wav",
+          "start": 88.14787499999997,
+          "end": 94.68191666666664
+        }
+      ],
+      "start": 88.14787499999997,
+      "end": 94.68191666666664
+    }
+  ]
+}
